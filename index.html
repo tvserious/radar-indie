@@ -40,6 +40,8 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 .day i{font-style:normal;color:var(--mut)}
 .chip{display:block;background:var(--acbg);color:var(--tx);border-radius:4px;padding:1px 4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .empty{color:var(--mut);padding:20px;text-align:center}
+.card b a{color:inherit;text-decoration:none}
+.card b a:hover{text-decoration:underline}
 .off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
 .pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
 .pr s{color:var(--mut);font-size:13px}
@@ -55,7 +57,7 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 <div class="w">
 <h1>Radar Indie</h1>
 <p class="sub">Próximos lançamentos de jogos indie e as melhores promoções do momento.</p>
-<div class="demo">Protótipo: os jogos abaixo são fictícios, só para mostrar o layout. Na versão final, a coleta automática (IGDB, RAWG etc.) preenche tudo.</div>
+<div class="demo" id="demo">Mostrando dados de exemplo. Assim que o robô rodar pela primeira vez, os jogos e promoções reais aparecem aqui.</div>
 <div class="bar">
 <input id="q" type="search" placeholder="Buscar jogo ou estúdio…">
 <select id="pl"><option value="">Todas as plataformas</option></select>
@@ -63,9 +65,10 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 <div class="tabs"><button id="t1" class="on">Lista</button><button id="t2">Calendário</button><button id="t3">Promoções</button></div>
 </div>
 <div id="out"></div>
+<p class="sub" id="foot" style="margin-top:32px;font-size:13px">Dados de jogos: IGDB.com · Promoções: CheapShark (preços em dólar)</p>
 </div>
 <script>
-const G=[
+let G=[
 {n:"Cinder Hollow",s:"Estúdio Brasa",d:"2026-12-03",pr:"d",p:["PC","Switch"],g:"Roguelike"},
 {n:"Moss & Mirrors",s:"Lantern Pair",d:"2026-12-05",pr:"d",p:["PC"],g:"Puzzle"},
 {n:"Tidebreaker TD",s:"Nautilus Bits",d:"2026-12-10",pr:"d",p:["PC","PS5"],g:"Tower Defense"},
@@ -87,11 +90,11 @@ const fmM=new Intl.DateTimeFormat("pt-BR",{month:"long",year:"numeric",timeZone:
 const dl=g=>g.pr=="d"?fm.format(new Date(g.d+"T00:00:00Z")):g.pr=="m"?"Previsto para "+fmM.format(new Date(g.d+"-01T00:00:00Z")):"Previsto para "+g.d+" (sem data)";
 const sk=g=>g.d.length==10?g.d:g.d.length==7?g.d+"-99":g.d+"-99-99";
 let view="l",cy=2026,cm=11;
-[...new Set(G.flatMap(g=>g.p))].sort().forEach(x=>$("pl").add(new Option(x,x)));
-[...new Set(G.map(g=>g.g))].sort().forEach(x=>$("ge").add(new Option(x,x)));
 function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
 return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort((a,b)=>sk(a)<sk(b)?-1:1)}
-function card(g){const h=hue(g.n);return `<div class="card"><div class="cv" style="background:linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))">${g.g}</div><div><b>${g.n}</b><div class="meta">${g.s}</div><div class="dt">${dl(g)}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
+function card(g){const h=hue(g.n);const bg=g.c?`url('${esc(g.c)}') center/cover`:`linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))`;return `<div class="card"><div class="cv" style="background:${bg}">${g.c?"":esc(g.g)}</div><div><b>${nm(g)}</b><div class="meta">${esc(g.s||"")}</div><div class="dt">${dl(g)}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
 function rl(L){if(!L.length)return `<div class="empty">Nenhum jogo encontrado.</div>`;
 const gr={};L.forEach(g=>{const k=g.pr=="t"?"Sem data definida":fmM.format(new Date((g.d.length==10?g.d:g.d+"-01")+"T00:00:00Z"));(gr[k]=gr[k]||[]).push(g)});
 return Object.entries(gr).map(([k,a])=>`<h2>${k}</h2><div class="grid">${a.map(card).join("")}</div>`).join("")}
@@ -100,11 +103,11 @@ let h=`<div class="nav"><button id="pv">←</button><strong>${fmM.format(f)}</st
 ["dom","seg","ter","qua","qui","sex","sáb"].forEach(d=>h+=`<div class="dh">${d}</div>`);
 for(let i=0;i<off;i++)h+=`<div class="day out"></div>`;
 for(let d=1;d<=n;d++){const k=`${cy}-${String(cm+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
-h+=`<div class="day"><i>${d}</i>${L.filter(g=>g.d==k).map(g=>`<span class="chip" title="${g.n}">${g.n}</span>`).join("")}</div>`}
+h+=`<div class="day"><i>${d}</i>${L.filter(g=>g.d==k).map(g=>`<span class="chip" title="${esc(g.n)}">${esc(g.n)}</span>`).join("")}</div>`}
 h+=`</div>`;const km=`${cy}-${String(cm+1).padStart(2,"0")}`;
 const vg=L.filter(g=>g.d==km);if(vg.length)h+=`<h2>Sem dia definido neste mês</h2><div class="grid">${vg.map(card).join("")}</div>`;
 return h}
-const P=[
+let P=[
 {n:"Dusty Pixels",st:"Steam",o:70,a:49.9,u:"2026-12-04",p:["PC"],g:"Aventura"},
 {n:"Lumen Drift",st:"Epic",o:50,a:39.9,u:"2026-12-10",p:["PC"],g:"Corrida"},
 {n:"Coral Caverns",st:"Nuuvem",o:65,a:34.99,u:"2026-12-07",p:["PC"],g:"Roguelike"},
@@ -116,18 +119,21 @@ const P=[
 {n:"Tin Hearts TD",st:"Epic",o:60,a:19.9,u:"2026-12-05",p:["PC"],g:"Tower Defense"},
 {n:"Slime Foundry",st:"Steam",o:30,a:27.9,u:"2026-12-18",p:["PC","Xbox"],g:"Simulação"}];
 let ps="o";
-const money=v=>"R$ "+v.toFixed(2).replace(".",",");
+const money=v=>"US$ "+v.toFixed(2).replace(".",",");
 const fd=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",timeZone:"UTC"});
-function pc(g){const h=hue(g.n);return `<div class="card"><div class="off">-${g.o}%</div><div><b>${g.n}</b><div class="meta">${g.st} · ${g.g}</div><div class="pr"><s>${money(g.a/(1-g.o/100))}</s><strong>${money(g.a)}</strong></div><div class="end">Até ${fd.format(new Date(g.u+"T00:00:00Z"))}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
+function pc(g){return `<div class="card"><div class="off">-${g.o}%</div><div><b>${nm(g)}</b><div class="meta">${esc(g.st)}${g.g?" · "+esc(g.g):""}</div><div class="pr"><s>${money(g.b||g.a/(1-g.o/100))}</s><strong>${money(g.a)}</strong></div>${g.u?`<div class="end">Até ${fd.format(new Date(g.u+"T00:00:00Z"))}</div>`:""}${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
 function rp(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
-const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.u<b.u?-1:1);
-return `<div class="sort"><button class="${ps=="o"?"on":""}" data-s="o">Maior desconto</button><button class="${ps=="u"?"on":""}" data-s="u">Termina logo</button></div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada.</div>`)}
+const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.a-b.a);
+return `<div class="sort"><button class="${ps=="o"?"on":""}" data-s="o">Maior desconto</button><button class="${ps=="u"?"on":""}" data-s="u">Menor preço</button></div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada.</div>`)}
 function draw(){const L=list();$("out").innerHTML=view=="p"?rp():view=="l"?rl(L):rc(L);
 $("t1").className=view=="l"?"on":"";$("t2").className=view=="c"?"on":"";$("t3").className=view=="p"?"on":"";
 if(view=="p")document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{ps=b.dataset.s;draw()});
 if(view=="c"){$("pv").onclick=()=>{cm--;if(cm<0){cm=11;cy--}draw()};$("nx").onclick=()=>{cm++;if(cm>11){cm=0;cy++}draw()}}}
 ["q","pl","ge"].forEach(i=>$(i).addEventListener("input",draw));
 $("t1").onclick=()=>{view="l";draw()};$("t2").onclick=()=>{view="c";draw()};$("t3").onclick=()=>{view="p";draw()};
+function fill(){const a=[...new Set([...G,...P].flatMap(g=>g.p))].sort(),b=[...new Set([...G,...P].map(g=>g.g).filter(Boolean))].sort();$("pl").length=1;$("ge").length=1;a.forEach(x=>$("pl").add(new Option(x,x)));b.forEach(x=>$("ge").add(new Option(x,x)))}
+fill();
+fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.jogos&&d.jogos.length)G=d.jogos;if(d.promos&&d.promos.length)P=d.promos;$("demo").style.display="none";if(d.atualizado)$("foot").insertAdjacentText("afterbegin","Atualizado em "+d.atualizado+" · ");fill();draw()}).catch(()=>{});
 draw();
 </script>
 </body>
