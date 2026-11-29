@@ -1,0 +1,28 @@
+name: Atualizar dados
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar dados
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: python coletar.py
+      - name: Salvar dados
+        if: always()
+        run: |
+          git config user.name "robo-radar-indie"
+          git config user.email "robo@users.noreply.github.com"
+          git add dados.json
+          git diff --staged --quiet || git commit -m "Atualiza dados"
+          git push
