@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar Indie — lançamentos</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f5f1;--card:#fff;--tx:#1b1b1f;--mut:#6b6b76;--bd:#e2e0d9;--ac:#5b3df5;--acbg:#ece8ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121216;--card:#1c1c22;--tx:#f0eff5;--mut:#9a9aa8;--bd:#2d2d36;--ac:#9a86ff;--acbg:#2a2450}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121216;--card:#1c1c22;--tx:#f0eff5;--mut:#9a9aa8;--bd:#2d2d36;--ac:#9a86ff;--acbg:#2a2450}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;margin:0 0 2px;letter-spacing:-.5px}
+.sub{color:var(--mut);margin:0 0 16px}
+.demo{background:var(--acbg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+input,select{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;font:inherit}
+input{flex:1 1 180px}
+.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:3px}
+.tabs button{border:0;background:none;color:var(--mut);padding:6px 14px;border-radius:8px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--ac);color:#fff}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.card{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px}
+.cv{flex:0 0 64px;height:84px;border-radius:8px;display:flex;align-items:flex-end;padding:5px;color:#fff;font-weight:700;font-size:11px}
+.card b{display:block;font-size:15px}
+.meta{color:var(--mut);font-size:13px}
+.dt{color:var(--ac);font-weight:600;font-size:13px;margin:2px 0}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--bd);border-radius:99px;padding:1px 8px;margin:4px 4px 0 0;color:var(--mut)}
+.nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.nav button{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
+.nav strong{text-transform:capitalize;font-size:17px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dh{font-size:11px;color:var(--mut);text-align:center;text-transform:uppercase}
+.day{min-height:78px;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:4px;font-size:11px;overflow:hidden}
+.day.out{opacity:.35}
+.day i{font-style:normal;color:var(--mut)}
+.chip{display:block;background:var(--acbg);color:var(--tx);border-radius:4px;padding:1px 4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.empty{color:var(--mut);padding:20px;text-align:center}
+.off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
+.pr s{color:var(--mut);font-size:13px}
+.pr strong{font-size:17px}
+.end{font-size:12px;color:var(--mut)}
+.sort{display:flex;gap:6px;margin:4px 0 12px}
+.sort button{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:99px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.sort button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+@media(max-width:560px){.day{min-height:56px}.chip{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="w">
+<h1>Radar Indie</h1>
+<p class="sub">Próximos lançamentos de jogos indie e as melhores promoções do momento.</p>
+<div class="demo">Protótipo: os jogos abaixo são fictícios, só para mostrar o layout. Na versão final, a coleta automática (IGDB, RAWG etc.) preenche tudo.</div>
+<div class="bar">
+<input id="q" type="search" placeholder="Buscar jogo ou estúdio…">
+<select id="pl"><option value="">Todas as plataformas</option></select>
+<select id="ge"><option value="">Todos os gêneros</option></select>
+<div class="tabs"><button id="t1" class="on">Lista</button><button id="t2">Calendário</button><button id="t3">Promoções</button></div>
+</div>
+<div id="out"></div>
+</div>
+<script>
+const G=[
+{n:"Cinder Hollow",s:"Estúdio Brasa",d:"2026-12-03",pr:"d",p:["PC","Switch"],g:"Roguelike"},
+{n:"Moss & Mirrors",s:"Lantern Pair",d:"2026-12-05",pr:"d",p:["PC"],g:"Puzzle"},
+{n:"Tidebreaker TD",s:"Nautilus Bits",d:"2026-12-10",pr:"d",p:["PC","PS5"],g:"Tower Defense"},
+{n:"Paper Kingdoms",s:"Dobra Games",d:"2026-12-12",pr:"d",p:["Switch","PC"],g:"Estratégia"},
+{n:"Velvet Static",s:"Noise Floor",d:"2026-12-17",pr:"d",p:["PC","Xbox"],g:"Terror"},
+{n:"Little Ember",s:"Solstício",d:"2026-12-17",pr:"d",p:["Switch"],g:"Aventura"},
+{n:"Rustbelt Runners",s:"Ferrugem Co.",d:"2026-12-29",pr:"d",p:["PC","PS5","Xbox"],g:"Corrida"},
+{n:"Orbit Orchard",s:"Seedling",d:"2027-01-08",pr:"d",p:["PC"],g:"Simulação"},
+{n:"Hex Garden",s:"Lantern Pair",d:"2027-01-21",pr:"d",p:["PC","Switch"],g:"Puzzle"},
+{n:"Gloomwick",s:"Noise Floor",d:"2027-01-28",pr:"d",p:["PC","PS5"],g:"Terror"},
+{n:"Salt Road",s:"Estúdio Brasa",d:"2027-02-11",pr:"d",p:["PC","Switch","Xbox"],g:"Roguelike"},
+{n:"Quiet Lighthouse",s:"Solstício",d:"2027-02",pr:"m",p:["Switch","PC"],g:"Aventura"},
+{n:"Crown of Ash TD",s:"Nautilus Bits",d:"2027-03",pr:"m",p:["PC"],g:"Tower Defense"},
+{n:"Mochi Metro",s:"Dobra Games",d:"2027",pr:"t",p:["PC","Switch"],g:"Simulação"}];
+const $=id=>document.getElementById(id);
+const hue=s=>[...s].reduce((a,c)=>a+c.charCodeAt(0)*7,0)%360;
+const fm=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"long",weekday:"short",timeZone:"UTC"});
+const fmM=new Intl.DateTimeFormat("pt-BR",{month:"long",year:"numeric",timeZone:"UTC"});
+const dl=g=>g.pr=="d"?fm.format(new Date(g.d+"T00:00:00Z")):g.pr=="m"?"Previsto para "+fmM.format(new Date(g.d+"-01T00:00:00Z")):"Previsto para "+g.d+" (sem data)";
+const sk=g=>g.d.length==10?g.d:g.d.length==7?g.d+"-99":g.d+"-99-99";
+let view="l",cy=2026,cm=11;
+[...new Set(G.flatMap(g=>g.p))].sort().forEach(x=>$("pl").add(new Option(x,x)));
+[...new Set(G.map(g=>g.g))].sort().forEach(x=>$("ge").add(new Option(x,x)));
+function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
+return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort((a,b)=>sk(a)<sk(b)?-1:1)}
+function card(g){const h=hue(g.n);return `<div class="card"><div class="cv" style="background:linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))">${g.g}</div><div><b>${g.n}</b><div class="meta">${g.s}</div><div class="dt">${dl(g)}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
+function rl(L){if(!L.length)return `<div class="empty">Nenhum jogo encontrado.</div>`;
+const gr={};L.forEach(g=>{const k=g.pr=="t"?"Sem data definida":fmM.format(new Date((g.d.length==10?g.d:g.d+"-01")+"T00:00:00Z"));(gr[k]=gr[k]||[]).push(g)});
+return Object.entries(gr).map(([k,a])=>`<h2>${k}</h2><div class="grid">${a.map(card).join("")}</div>`).join("")}
+function rc(L){const f=new Date(Date.UTC(cy,cm,1)),off=f.getUTCDay(),n=new Date(Date.UTC(cy,cm+1,0)).getUTCDate();
+let h=`<div class="nav"><button id="pv">←</button><strong>${fmM.format(f)}</strong><button id="nx">→</button></div><div class="cal">`;
+["dom","seg","ter","qua","qui","sex","sáb"].forEach(d=>h+=`<div class="dh">${d}</div>`);
+for(let i=0;i<off;i++)h+=`<div class="day out"></div>`;
+for(let d=1;d<=n;d++){const k=`${cy}-${String(cm+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+h+=`<div class="day"><i>${d}</i>${L.filter(g=>g.d==k).map(g=>`<span class="chip" title="${g.n}">${g.n}</span>`).join("")}</div>`}
+h+=`</div>`;const km=`${cy}-${String(cm+1).padStart(2,"0")}`;
+const vg=L.filter(g=>g.d==km);if(vg.length)h+=`<h2>Sem dia definido neste mês</h2><div class="grid">${vg.map(card).join("")}</div>`;
+return h}
+const P=[
+{n:"Dusty Pixels",st:"Steam",o:70,a:49.9,u:"2026-12-04",p:["PC"],g:"Aventura"},
+{n:"Lumen Drift",st:"Epic",o:50,a:39.9,u:"2026-12-10",p:["PC"],g:"Corrida"},
+{n:"Coral Caverns",st:"Nuuvem",o:65,a:34.99,u:"2026-12-07",p:["PC"],g:"Roguelike"},
+{n:"Brass & Bones",st:"GOG",o:80,a:59.9,u:"2026-12-15",p:["PC"],g:"Estratégia"},
+{n:"Nightshift Diner",st:"eShop",o:40,a:29.9,u:"2026-12-06",p:["Switch"],g:"Simulação"},
+{n:"Pocket Kingdoms",st:"eShop",o:55,a:44.9,u:"2026-12-12",p:["Switch"],g:"Estratégia"},
+{n:"Echo Valley",st:"Steam",o:35,a:36.9,u:"2026-12-09",p:["PC","PS5"],g:"Terror"},
+{n:"Void Gardener",st:"Steam",o:75,a:24.9,u:"2026-12-20",p:["PC"],g:"Puzzle"},
+{n:"Tin Hearts TD",st:"Epic",o:60,a:19.9,u:"2026-12-05",p:["PC"],g:"Tower Defense"},
+{n:"Slime Foundry",st:"Steam",o:30,a:27.9,u:"2026-12-18",p:["PC","Xbox"],g:"Simulação"}];
+let ps="o";
+const money=v=>"R$ "+v.toFixed(2).replace(".",",");
+const fd=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",timeZone:"UTC"});
+function pc(g){const h=hue(g.n);return `<div class="card"><div class="off">-${g.o}%</div><div><b>${g.n}</b><div class="meta">${g.st} · ${g.g}</div><div class="pr"><s>${money(g.a/(1-g.o/100))}</s><strong>${money(g.a)}</strong></div><div class="end">Até ${fd.format(new Date(g.u+"T00:00:00Z"))}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
+function rp(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
+const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.u<b.u?-1:1);
+return `<div class="sort"><button class="${ps=="o"?"on":""}" data-s="o">Maior desconto</button><button class="${ps=="u"?"on":""}" data-s="u">Termina logo</button></div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada.</div>`)}
+function draw(){const L=list();$("out").innerHTML=view=="p"?rp():view=="l"?rl(L):rc(L);
+$("t1").className=view=="l"?"on":"";$("t2").className=view=="c"?"on":"";$("t3").className=view=="p"?"on":"";
+if(view=="p")document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{ps=b.dataset.s;draw()});
+if(view=="c"){$("pv").onclick=()=>{cm--;if(cm<0){cm=11;cy--}draw()};$("nx").onclick=()=>{cm++;if(cm>11){cm=0;cy++}draw()}}}
+["q","pl","ge"].forEach(i=>$(i).addEventListener("input",draw));
+$("t1").onclick=()=>{view="l";draw()};$("t2").onclick=()=>{view="c";draw()};$("t3").onclick=()=>{view="p";draw()};
+draw();
+</script>
+</body>
+</html>
