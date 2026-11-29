@@ -10,8 +10,8 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-CLIENT_ID = os.environ.get("TWITCH_CLIENT_ID", "")
-CLIENT_SECRET = os.environ.get("TWITCH_CLIENT_SECRET", "")
+CLIENT_ID = os.environ.get("TWITCH_CLIENT_ID", "").strip()
+CLIENT_SECRET = os.environ.get("TWITCH_CLIENT_SECRET", "").strip()
 ARQUIVO = "dados.json"
 UA = {"User-Agent": "radar-indie/1.0"}
 
@@ -138,7 +138,7 @@ def main():
         try:
             jogos = lancamentos()
         except Exception as e:
-            erros.append(f"IGDB: {e}")
+            erros.append(f"IGDB: {e} (diagnóstico: ID com {len(CLIENT_ID)} caracteres, Secret com {len(CLIENT_SECRET)} caracteres)")
     else:
         erros.append("Faltam as chaves da Twitch (TWITCH_CLIENT_ID e TWITCH_CLIENT_SECRET).")
     try:
