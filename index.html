@@ -42,6 +42,8 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 .empty{color:var(--mut);padding:20px;text-align:center}
 .card b a{color:inherit;text-decoration:none}
 .card b a:hover{text-decoration:underline}
+.wk{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 14px;font:inherit;cursor:pointer}
+.wk.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
 .pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
 .pr s{color:var(--mut);font-size:13px}
@@ -62,6 +64,7 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 <input id="q" type="search" placeholder="Buscar jogo ou estúdio…">
 <select id="pl"><option value="">Todas as plataformas</option></select>
 <select id="ge"><option value="">Todos os gêneros</option></select>
+<button id="wk" class="wk">Esta semana</button>
 <div class="tabs"><button id="t1" class="on">Lista</button><button id="t2">Calendário</button><button id="t3">Promoções</button></div>
 </div>
 <div id="out"></div>
@@ -90,13 +93,16 @@ const fmM=new Intl.DateTimeFormat("pt-BR",{month:"long",year:"numeric",timeZone:
 const dl=g=>g.pr=="d"?fm.format(new Date(g.d+"T00:00:00Z")):g.pr=="m"?"Previsto para "+fmM.format(new Date(g.d+"-01T00:00:00Z")):"Previsto para "+g.d+" (sem data)";
 const sk=g=>g.d.length==10?g.d:g.d.length==7?g.d+"-99":g.d+"-99-99";
 let view="l",cy=2026,cm=11;
+let sem=false;
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function inWeek(g){const h=new Date(),f=new Date();f.setDate(h.getDate()+6);return g.pr=="d"&&g.d>=iso(h)&&g.d<=iso(f)}
 function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
-return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort((a,b)=>sk(a)<sk(b)?-1:1)}
+return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1)}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
 function card(g){const h=hue(g.n);const bg=g.c?`url('${esc(g.c)}') center/cover`:`linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))`;return `<div class="card"><div class="cv" style="background:${bg}">${g.c?"":esc(g.g)}</div><div><b>${nm(g)}</b><div class="meta">${esc(g.s||"")}</div><div class="dt">${dl(g)}</div>${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
-function rl(L){if(!L.length)return `<div class="empty">Nenhum jogo encontrado.</div>`;
-const gr={};L.forEach(g=>{const k=g.pr=="t"?"Sem data definida":fmM.format(new Date((g.d.length==10?g.d:g.d+"-01")+"T00:00:00Z"));(gr[k]=gr[k]||[]).push(g)});
+function rl(L){if(!L.length)return `<div class="empty">${sem?"Nenhum lançamento nos próximos 7 dias com esses filtros.":"Nenhum jogo encontrado."}</div>`;
+const gr={};L.forEach(g=>{const k=sem?fm.format(new Date(g.d+"T00:00:00Z")):g.pr=="t"?"Sem data definida":fmM.format(new Date((g.d.length==10?g.d:g.d+"-01")+"T00:00:00Z"));(gr[k]=gr[k]||[]).push(g)});
 return Object.entries(gr).map(([k,a])=>`<h2>${k}</h2><div class="grid">${a.map(card).join("")}</div>`).join("")}
 function rc(L){const f=new Date(Date.UTC(cy,cm,1)),off=f.getUTCDay(),n=new Date(Date.UTC(cy,cm+1,0)).getUTCDate();
 let h=`<div class="nav"><button id="pv">←</button><strong>${fmM.format(f)}</strong><button id="nx">→</button></div><div class="cal">`;
@@ -126,11 +132,11 @@ function rp(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge
 const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.a-b.a);
 return `<div class="sort"><button class="${ps=="o"?"on":""}" data-s="o">Maior desconto</button><button class="${ps=="u"?"on":""}" data-s="u">Menor preço</button></div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada.</div>`)}
 function draw(){const L=list();$("out").innerHTML=view=="p"?rp():view=="l"?rl(L):rc(L);
-$("t1").className=view=="l"?"on":"";$("t2").className=view=="c"?"on":"";$("t3").className=view=="p"?"on":"";
+$("t1").className=view=="l"?"on":"";$("t2").className=view=="c"?"on":"";$("t3").className=view=="p"?"on":"";$("wk").className="wk"+(sem&&view=="l"?" on":"");
 if(view=="p")document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{ps=b.dataset.s;draw()});
 if(view=="c"){$("pv").onclick=()=>{cm--;if(cm<0){cm=11;cy--}draw()};$("nx").onclick=()=>{cm++;if(cm>11){cm=0;cy++}draw()}}}
 ["q","pl","ge"].forEach(i=>$(i).addEventListener("input",draw));
-$("t1").onclick=()=>{view="l";draw()};$("t2").onclick=()=>{view="c";draw()};$("t3").onclick=()=>{view="p";draw()};
+$("t1").onclick=()=>{view="l";draw()};$("t2").onclick=()=>{view="c";sem=false;draw()};$("t3").onclick=()=>{view="p";sem=false;draw()};$("wk").onclick=()=>{sem=!sem;if(sem)view="l";draw()};
 function fill(){const a=[...new Set([...G,...P].flatMap(g=>g.p))].sort(),b=[...new Set([...G,...P].map(g=>g.g).filter(Boolean))].sort();$("pl").length=1;$("ge").length=1;a.forEach(x=>$("pl").add(new Option(x,x)));b.forEach(x=>$("ge").add(new Option(x,x)))}
 fill();
 fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.jogos&&d.jogos.length)G=d.jogos;if(d.promos&&d.promos.length)P=d.promos;$("demo").style.display="none";if(d.atualizado)$("foot").insertAdjacentText("afterbegin","Atualizado em "+d.atualizado+" · ");fill();draw()}).catch(()=>{});

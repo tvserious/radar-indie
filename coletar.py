@@ -67,22 +67,33 @@ def interpretar(humano, ts):
     return datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d"), "d"
 
 
-def lancamentos():
-    token = token_twitch()
+LIMITE_JOGOS = 150  # quantos dos jogos mais aguardados manter na lista (mude aqui se quiser mais ou menos)
+
+
+def buscar_igdb(token, filtro, ordem, limite):
     agora = int(time.time())
     inicio, fim = agora - 3 * 86400, agora + 400 * 86400
     plats = ",".join(str(p) for p in PLATAFORMAS)
     consulta = (
-        "fields name,slug,first_release_date,platforms,genres.name,cover.image_id,"
+        "fields name,slug,first_release_date,hypes,platforms,genres.name,cover.image_id,"
         "release_dates.date,release_dates.human,"
         "involved_companies.developer,involved_companies.company.name; "
         f"where first_release_date > {inicio} & first_release_date < {fim} "
-        f"& genres = (32) & cover != null & platforms = ({plats}); "
-        "sort first_release_date asc; limit 500;"
+        f"& genres = (32) & cover != null & platforms = ({plats}){filtro}; "
+        f"sort {ordem}; limit {limite};"
     )
-    dados = pedir("https://api.igdb.com/v4/games", corpo=consulta.encode("utf-8"),
-                  cabecalhos={"Client-ID": CLIENT_ID, "Authorization": "Bearer " + token,
-                              "Accept": "application/json"})
+    return pedir("https://api.igdb.com/v4/games", corpo=consulta.encode("utf-8"),
+                 cabecalhos={"Client-ID": CLIENT_ID, "Authorization": "Bearer " + token,
+                             "Accept": "application/json"})
+
+
+def lancamentos():
+    token = token_twitch()
+    # Só os mais aguardados: jogos com "hypes" (seguidores antes do lançamento), do maior para o menor
+    dados = buscar_igdb(token, " & hypes > 0", "hypes desc", LIMITE_JOGOS)
+    if len(dados) < 20:
+        print("Poucos jogos com hypes; usando a lista completa por data.")
+        dados = buscar_igdb(token, "", "first_release_date asc", 500)
     saida = []
     for j in dados:
         ts = j.get("first_release_date")
@@ -99,7 +110,8 @@ def lancamentos():
         estudio = next((c["company"]["name"] for c in j.get("involved_companies", [])
                         if c.get("developer") and c.get("company")), "")
         item = {"n": j["name"], "s": estudio, "d": data, "pr": prec, "p": plataformas,
-                "g": genero, "l": "https://www.igdb.com/games/" + j.get("slug", "")}
+                "g": genero, "h": j.get("hypes", 0),
+                "l": "https://www.igdb.com/games/" + j.get("slug", "")}
         if j.get("cover") and j["cover"].get("image_id"):
             item["c"] = ("https://images.igdb.com/igdb/image/upload/t_cover_big/"
                          + j["cover"]["image_id"] + ".jpg")
