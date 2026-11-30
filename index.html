@@ -54,10 +54,11 @@ h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 .ht,.hp{position:relative;z-index:2}
 .ht{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
 .ht>*{animation:up .45s ease both}
-.ht>:nth-child(2){animation-delay:.05s}.ht>:nth-child(3){animation-delay:.1s}.ht>:nth-child(4){animation-delay:.15s}.ht>:nth-child(5){animation-delay:.2s}.ht>:nth-child(6){animation-delay:.25s}
+.ht>:nth-child(2){animation-delay:.05s}.ht>:nth-child(3){animation-delay:.1s}.ht>:nth-child(4){animation-delay:.15s}.ht>:nth-child(5){animation-delay:.2s}.ht>:nth-child(6){animation-delay:.25s}.ht>:nth-child(7){animation-delay:.3s}
 .kk{font-size:12px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
 .hn{font-size:34px;font-weight:800;line-height:1.05}
 .hm{font-size:14px}
+.hs{font-size:14px;line-height:1.45;max-width:54ch;color:#e8edf5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tg{display:inline-block;font-size:12px;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:1px 10px;margin:0 6px 4px 0}
 .bt{align-self:flex-start;background:var(--ac);color:#0f1724;font-weight:600;text-decoration:none;text-shadow:none;border-radius:8px;padding:10px 18px}
 .hp{height:210px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.5);align-self:center;flex:none;animation:pop .5s ease both}
@@ -140,11 +141,11 @@ const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))`};
 const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
 function heroHtml(g,i){const h=hue(g.n);
-return `<div class="hero${g.b?"":" ns"}" id="hero"><div class="hbg" style="background:${g.b?`url('${esc(g.b)}') center/cover`:`linear-gradient(120deg,hsl(${h} 70% 36%),hsl(${(h+50)%360} 60% 18%) 65%,#1b1038)`}"></div><div class="ht"><span class="kk">${i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span><div class="hn">${esc(g.n)}</div><div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div><div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}</div>`}
+return `<div class="hero${g.b?"":" ns"}" id="hero"><div class="hbg" style="background:${g.b?`url('${esc(g.b)}') center/cover`:`linear-gradient(120deg,hsl(${h} 70% 36%),hsl(${(h+50)%360} 60% 18%) 65%,#1b1038)`}"></div><div class="ht"><span class="kk">${g.m?"Seleção do Radar":i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span><div class="hn">${esc(g.n)}</div><div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div>${g.r?`<div class="hs">${esc(g.r)}</div>`:""}<div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}</div>`}
 function car(){if($("q").value||$("pl").value||$("ge").value)return "";
-const t=G.filter(inWeek).sort((a,b)=>(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
+const t=G.filter(inWeek).sort((a,b)=>(a.m||999)-(b.m||999)||(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
 W=t;if(!t.length)return "";if(typeof Image!="undefined")t.slice(0,4).forEach(x=>{if(x.b)new Image().src=x.b});if(sel>=t.length)sel=0;
-return `<div class="top">${heroHtml(t[sel],sel)}<div class="side"><div class="lb">Mais esperados da semana</div>${t.slice(0,4).map((x,i)=>mini(x,"r",i)).join("")}</div></div>`+(t.length>4?`<div class="lb" style="margin:16px 0 8px">Lançamentos da semana</div><div class="strip">${t.slice(4,9).map((x,i)=>mini(x,"c",i+4)).join("")}</div>`:"")}
+return `<div class="top">${heroHtml(t[sel],sel)}<div class="side"><div class="lb">Destaques da semana</div>${t.slice(0,4).map((x,i)=>mini(x,"r",i)).join("")}</div></div>`+(t.length>4?`<div class="lb" style="margin:16px 0 8px">Lançamentos da semana</div><div class="strip">${t.slice(4,9).map((x,i)=>mini(x,"c",i+4)).join("")}</div>`:"")}
 function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
 return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1)}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
