@@ -1,5 +1,5 @@
 {
- "atualizado": "30/11/2026 09:36",
+ "atualizado": "30/11/2026 09:44",
  "jogos": [
   {
    "n": "Ontos",
@@ -14,7 +14,8 @@
    "g": "Puzzle",
    "h": 82,
    "l": "https://www.igdb.com/games/ontos",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0f5.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0f5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10tc2.jpg"
   },
   {
    "n": "Witchbrook",
@@ -30,7 +31,8 @@
    "g": "RPG",
    "h": 74,
    "l": "https://www.igdb.com/games/witchbrook",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/izgkcqt4yazm0wziegfe.jpg"
   },
   {
    "n": "Squadron 42",
@@ -43,7 +45,8 @@
    "g": "Tiro",
    "h": 63,
    "l": "https://www.igdb.com/games/squadron-42",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3pg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3pg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvgzk.jpg"
   },
   {
    "n": "Acts of Blood",
@@ -58,7 +61,8 @@
    "g": "Luta",
    "h": 59,
    "l": "https://www.igdb.com/games/acts-of-blood",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6oq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6oq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scsv25.jpg"
   },
   {
    "n": "The Lost Wild",
@@ -72,7 +76,8 @@
    "g": "Tiro",
    "h": 49,
    "l": "https://www.igdb.com/games/the-lost-wild",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5xd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5xd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/schyx9.jpg"
   },
   {
    "n": "Grave Seasons",
@@ -88,7 +93,8 @@
    "g": "RPG",
    "h": 48,
    "l": "https://www.igdb.com/games/grave-seasons",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scso24.jpg"
   },
   {
    "n": "Neverway",
@@ -102,7 +108,8 @@
    "g": "RPG",
    "h": 43,
    "l": "https://www.igdb.com/games/neverway",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw8er.jpg"
   },
   {
    "n": "Bellum",
@@ -115,7 +122,8 @@
    "g": "Tiro",
    "h": 42,
    "l": "https://www.igdb.com/games/bellum",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan5y.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan5y.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16xho.jpg"
   },
   {
    "n": "Showa American Story",
@@ -129,7 +137,8 @@
    "g": "RPG",
    "h": 42,
    "l": "https://www.igdb.com/games/showa-american-story",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bv1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bv1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vpi.jpg"
   },
   {
    "n": "Threads of Time",
@@ -144,7 +153,8 @@
    "g": "RPG",
    "h": 38,
    "l": "https://www.igdb.com/games/threads-of-time--2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8uzi.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8uzi.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scu0l6.jpg"
   },
   {
    "n": "Kemuri",
@@ -158,7 +168,8 @@
    "g": "Aventura",
    "h": 37,
    "l": "https://www.igdb.com/games/kemuri",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5z7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5z7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15c9m.jpg"
   },
   {
    "n": "PVKK: Planetenverteidigungskanonenkommandant",
@@ -171,7 +182,8 @@
    "g": "Puzzle",
    "h": 34,
    "l": "https://www.igdb.com/games/pvkk-planetenverteidigungskanonenkommandant",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fj9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fj9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scszhs.jpg"
   },
   {
    "n": "Long Gone",
@@ -184,7 +196,8 @@
    "g": "Point-and-click",
    "h": 32,
    "l": "https://www.igdb.com/games/long-gone",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccdy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccdy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scir48.jpg"
   },
   {
    "n": "Ikuma: The Frozen Compass",
@@ -199,7 +212,8 @@
    "g": "Aventura",
    "h": 30,
    "l": "https://www.igdb.com/games/ikuma-the-frozen-compass",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw8fo.jpg"
   },
   {
    "n": "Militsioner",
@@ -213,7 +227,8 @@
    "g": "Puzzle",
    "h": 30,
    "l": "https://www.igdb.com/games/militsioner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadnd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadnd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91gs.jpg"
   },
   {
    "n": "Mariachi Legends",
@@ -229,7 +244,8 @@
    "g": "Plataforma",
    "h": 29,
    "l": "https://www.igdb.com/games/mariachi-legends",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93lp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93lp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scmwxy.jpg"
   },
   {
    "n": "The Free Shepherd",
@@ -243,7 +259,8 @@
    "g": "Puzzle",
    "h": 28,
    "l": "https://www.igdb.com/games/the-free-shepherd",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3l.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3l.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10taa.jpg"
   },
   {
    "n": "Blighted",
@@ -257,7 +274,8 @@
    "g": "RPG",
    "h": 25,
    "l": "https://www.igdb.com/games/blighted",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xhc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xhc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx9m8.jpg"
   },
   {
    "n": "Dark Mass",
@@ -272,7 +290,8 @@
    "g": "Simulação",
    "h": 24,
    "l": "https://www.igdb.com/games/dark-mass",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k1k.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k1k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw00y.jpg"
   },
   {
    "n": "At Fate's End",
@@ -287,7 +306,8 @@
    "g": "Aventura",
    "h": 23,
    "l": "https://www.igdb.com/games/at-fates-end",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxbbk.jpg"
   },
   {
    "n": "Liminal Point",
@@ -302,7 +322,8 @@
    "g": "Aventura",
    "h": 23,
    "l": "https://www.igdb.com/games/liminal-point",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3n.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3n.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scv9i6.jpg"
   },
   {
    "n": "Tenjutsu",
@@ -316,7 +337,8 @@
    "g": "RPG",
    "h": 23,
    "l": "https://www.igdb.com/games/tenjutsu",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8clt.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8clt.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scso12.jpg"
   },
   {
    "n": "SacriFire",
@@ -333,7 +355,8 @@
    "g": "RPG",
    "h": 23,
    "l": "https://www.igdb.com/games/sacrifire",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0wz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0wz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scahhe.jpg"
   },
   {
    "n": "Shadow of the Road",
@@ -346,7 +369,8 @@
    "g": "RPG",
    "h": 22,
    "l": "https://www.igdb.com/games/shadow-of-the-road",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wp1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wp1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1537q.jpg"
   },
   {
    "n": "Decrepit",
@@ -359,7 +383,8 @@
    "g": "Indie",
    "h": 20,
    "l": "https://www.igdb.com/games/decrepit--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0e2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0e2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10t9o.jpg"
   },
   {
    "n": "Hello Sunshine",
@@ -372,7 +397,8 @@
    "g": "RPG",
    "h": 20,
    "l": "https://www.igdb.com/games/hello-sunshine",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafx4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafx4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvr8m.jpg"
   },
   {
    "n": "Agni: Village of Calamity",
@@ -387,7 +413,8 @@
    "g": "Puzzle",
    "h": 20,
    "l": "https://www.igdb.com/games/agni-village-of-calamity",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95mt.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95mt.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctvba.jpg"
   },
   {
    "n": "SlashZero",
@@ -401,7 +428,8 @@
    "g": "RPG",
    "h": 18,
    "l": "https://www.igdb.com/games/slashzero",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctl9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctl9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12kmn.jpg"
   },
   {
    "n": "Out Fishing",
@@ -414,7 +442,8 @@
    "g": "Simulação",
    "h": 18,
    "l": "https://www.igdb.com/games/out-fishing",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9uc6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9uc6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwwwc.jpg"
   },
   {
    "n": "Enginefall",
@@ -427,7 +456,8 @@
    "g": "Tiro",
    "h": 18,
    "l": "https://www.igdb.com/games/enginefall",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtli.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtli.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10twy.jpg"
   },
   {
    "n": "Canyons",
@@ -442,7 +472,8 @@
    "g": "RPG",
    "h": 16,
    "l": "https://www.igdb.com/games/canyons",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafz7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafz7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scstw2.jpg"
   },
   {
    "n": "The Joy of Creation",
@@ -455,7 +486,8 @@
    "g": "Simulação",
    "h": 16,
    "l": "https://www.igdb.com/games/the-joy-of-creation--2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dd3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dd3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13ijd.jpg"
   },
   {
    "n": "Pony Island 2: Panda Circus",
@@ -468,7 +500,8 @@
    "g": "Puzzle",
    "h": 16,
    "l": "https://www.igdb.com/games/pony-island-2-panda-circus",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9g.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9g.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpuz1.jpg"
   },
   {
    "n": "Trine 6: Together in Time",
@@ -484,7 +517,8 @@
    "g": "Plataforma",
    "h": 15,
    "l": "https://www.igdb.com/games/trine-6-together-in-time",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6o3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6o3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nvv.jpg"
   },
   {
    "n": "The Florist",
@@ -499,7 +533,8 @@
    "g": "Aventura",
    "h": 15,
    "l": "https://www.igdb.com/games/the-florist",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarv1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarv1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1043d.jpg"
   },
   {
    "n": "Shutter Story",
@@ -512,7 +547,8 @@
    "g": "Simulação",
    "h": 15,
    "l": "https://www.igdb.com/games/shutter-story",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjhp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjhp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scyay9.jpg"
   },
   {
    "n": "Becrowned",
@@ -528,7 +564,8 @@
    "g": "Aventura",
    "h": 15,
    "l": "https://www.igdb.com/games/becrowned",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b6o.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b6o.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scrrd4.jpg"
   },
   {
    "n": "Elta: Defy All Gods",
@@ -543,7 +580,8 @@
    "g": "Plataforma",
    "h": 14,
    "l": "https://www.igdb.com/games/elta-defy-all-gods",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vfv.jpg"
   },
   {
    "n": "Animal Use Protocol",
@@ -556,7 +594,8 @@
    "g": "Aventura",
    "h": 14,
    "l": "https://www.igdb.com/games/animal-use-protocol",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zro.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zro.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuc6p.jpg"
   },
   {
    "n": "My Time at Evershine",
@@ -572,7 +611,8 @@
    "g": "RPG",
    "h": 14,
    "l": "https://www.igdb.com/games/my-time-at-evershine",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co997d.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co997d.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scv0ao.jpg"
   },
   {
    "n": "Prison of Husks",
@@ -586,7 +626,8 @@
    "g": "RPG",
    "h": 14,
    "l": "https://www.igdb.com/games/prison-of-husks",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3yw.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3yw.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scot4z.jpg"
   },
   {
    "n": "Wardens of Avalon",
@@ -599,7 +640,8 @@
    "g": "RPG",
    "h": 13,
    "l": "https://www.igdb.com/games/wardens-of-avalon",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77w.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77w.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13pga.jpg"
   },
   {
    "n": "Inkblood",
@@ -615,7 +657,8 @@
    "g": "Point-and-click",
    "h": 13,
    "l": "https://www.igdb.com/games/inkblood",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coay9l.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coay9l.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10oxl.jpg"
   },
   {
    "n": "Croak",
@@ -629,7 +672,8 @@
    "g": "Plataforma",
    "h": 13,
    "l": "https://www.igdb.com/games/croak--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pqa.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pqa.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctoxc.jpg"
   },
   {
    "n": "Haunted Paws",
@@ -646,7 +690,8 @@
    "g": "Aventura",
    "h": 13,
    "l": "https://www.igdb.com/games/haunted-paws",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7r.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7r.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scsk9z.jpg"
   },
   {
    "n": "Silent Planet: Elegy of a Dying World",
@@ -661,7 +706,8 @@
    "g": "Plataforma",
    "h": 13,
    "l": "https://www.igdb.com/games/silent-planet-elegy-of-a-dying-world",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9cs.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9cs.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13h1e.jpg"
   },
   {
    "n": "Rooted",
@@ -674,7 +720,8 @@
    "g": "Simulação",
    "h": 13,
    "l": "https://www.igdb.com/games/rooted",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4kop.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4kop.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scg8v8.jpg"
   },
   {
    "n": "Tempus Vitae",
@@ -689,7 +736,8 @@
    "g": "Aventura",
    "h": 12,
    "l": "https://www.igdb.com/games/tempus-vitae",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ca.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ca.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13mtm.jpg"
   },
   {
    "n": "The Road of Dust and Sorrow",
@@ -705,7 +753,8 @@
    "g": "Puzzle",
    "h": 12,
    "l": "https://www.igdb.com/games/the-road-of-dust-and-sorrow",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scyjx7.jpg"
   },
   {
    "n": "Bel's Fanfare",
@@ -721,7 +770,8 @@
    "g": "RPG",
    "h": 11,
    "l": "https://www.igdb.com/games/bels-fanfare",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobak5.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobak5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11bf1.jpg"
   },
   {
    "n": "Lost Hellden",
@@ -738,7 +788,8 @@
    "g": "RPG",
    "h": 11,
    "l": "https://www.igdb.com/games/lost-hellden",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4is.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4is.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scqgqh.jpg"
   },
   {
    "n": "Toxic Crusaders",
@@ -755,7 +806,8 @@
    "g": "Ação",
    "h": 11,
    "l": "https://www.igdb.com/games/toxic-crusaders--4",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lgy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lgy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scmv28.jpg"
   },
   {
    "n": "Warhammer Age of Sigmar: Deathmaster",
@@ -771,7 +823,8 @@
    "g": "Plataforma",
    "h": 10,
    "l": "https://www.igdb.com/games/warhammer-age-of-sigmar-deathmaster",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3jh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3jh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13f60.jpg"
   },
   {
    "n": "Demi and the Fractured Dream",
@@ -787,7 +840,8 @@
    "g": "Aventura",
    "h": 10,
    "l": "https://www.igdb.com/games/demi-and-the-fractured-dream",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajoq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajoq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczc0z.jpg"
   },
   {
    "n": "Arcane Eats",
@@ -800,7 +854,8 @@
    "g": "Estratégia",
    "h": 10,
    "l": "https://www.igdb.com/games/arcane-eats",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y0s.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y0s.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxbd1.jpg"
   },
   {
    "n": "Dandelion Void",
@@ -813,7 +868,8 @@
    "g": "RPG",
    "h": 10,
    "l": "https://www.igdb.com/games/dandelion-void",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9spc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9spc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwrw7.jpg"
   },
   {
    "n": "Demon Bluff",
@@ -826,7 +882,8 @@
    "g": "Puzzle",
    "h": 10,
    "l": "https://www.igdb.com/games/demon-bluff",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxv9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxv9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12zef.jpg"
   },
   {
    "n": "Psycho Dead",
@@ -840,7 +897,8 @@
    "g": "Puzzle",
    "h": 10,
    "l": "https://www.igdb.com/games/psycho-dead",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvt1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvt1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctpca.jpg"
   },
   {
    "n": "Crescent County",
@@ -855,7 +913,8 @@
    "g": "Corrida",
    "h": 10,
    "l": "https://www.igdb.com/games/crescent-county",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8buq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8buq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scsomk.jpg"
   },
   {
    "n": "Light Odyssey",
@@ -868,7 +927,8 @@
    "g": "Aventura",
    "h": 10,
    "l": "https://www.igdb.com/games/light-odyssey",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1s.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1s.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11mg7.jpg"
   },
   {
    "n": "Kitsune: The Journey of Adashino",
@@ -882,7 +942,8 @@
    "g": "Aventura",
    "h": 10,
    "l": "https://www.igdb.com/games/kitsune-the-journey-of-adashino",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6gvm.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6gvm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scitp4.jpg"
   },
   {
    "n": "Mr. Records",
@@ -898,7 +959,8 @@
    "g": "Plataforma",
    "h": 9,
    "l": "https://www.igdb.com/games/mr-records",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nru.jpg"
   },
   {
    "n": "Object Impermanence",
@@ -911,7 +973,8 @@
    "g": "Puzzle",
    "h": 9,
    "l": "https://www.igdb.com/games/object-impermanence",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1li.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1li.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1043h.jpg"
   },
   {
    "n": "My Femboy Roommate: Special Weekend",
@@ -924,7 +987,8 @@
    "g": "Simulação",
    "h": 9,
    "l": "https://www.igdb.com/games/my-femboy-roommate-special-weekend",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeg1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeg1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy6ih.jpg"
   },
   {
    "n": "Polyaris",
@@ -937,7 +1001,8 @@
    "g": "Simulação",
    "h": 9,
    "l": "https://www.igdb.com/games/polyaris",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f8a.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f8a.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scswx1.jpg"
   },
   {
    "n": "To Kill a God",
@@ -950,7 +1015,8 @@
    "g": "RPG",
    "h": 9,
    "l": "https://www.igdb.com/games/to-kill-a-god",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f56.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f56.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scsws7.jpg"
   },
   {
    "n": "Don't Fret",
@@ -965,7 +1031,8 @@
    "g": "Música",
    "h": 9,
    "l": "https://www.igdb.com/games/dont-fret",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scqwgh.jpg"
   },
   {
    "n": "Inferius",
@@ -978,7 +1045,8 @@
    "g": "Estratégia",
    "h": 9,
    "l": "https://www.igdb.com/games/inferius",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa6d.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa6d.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scp1h7.jpg"
   },
   {
    "n": "Tower of Tears",
@@ -991,7 +1059,8 @@
    "g": "Aventura",
    "h": 9,
    "l": "https://www.igdb.com/games/tower-of-tears",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob031.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob031.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scoost.jpg"
   },
   {
    "n": "Surviving Deponia",
@@ -1004,7 +1073,8 @@
    "g": "RPG",
    "h": 9,
    "l": "https://www.igdb.com/games/surviving-deponia",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lw1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lw1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scmwgx.jpg"
   },
   {
    "n": "WTF: Waifu Tactical Force",
@@ -1017,7 +1087,8 @@
    "g": "Tiro",
    "h": 9,
    "l": "https://www.igdb.com/games/wtf-waifu-tactical-force",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code5f.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code5f.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy3nh.jpg"
   },
   {
    "n": "Zwaard",
@@ -1030,7 +1101,8 @@
    "g": "Ação",
    "h": 9,
    "l": "https://www.igdb.com/games/zwaard",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9br.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9br.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scl22y.jpg"
   },
   {
    "n": "Murals",
@@ -1043,7 +1115,8 @@
    "g": "Aventura",
    "h": 8,
    "l": "https://www.igdb.com/games/murals",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vl3.jpg"
   },
   {
    "n": "Farsight",
@@ -1056,7 +1129,8 @@
    "g": "Aventura",
    "h": 8,
    "l": "https://www.igdb.com/games/farsight",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13kbj.jpg"
   },
   {
    "n": "Hoarder",
@@ -1072,7 +1146,8 @@
    "g": "Simulação",
    "h": 8,
    "l": "https://www.igdb.com/games/hoarder",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsve.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsve.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12n34.jpg"
   },
   {
    "n": "Satellite Odyssey: Jupiter",
@@ -1085,7 +1160,8 @@
    "g": "Aventura",
    "h": 8,
    "l": "https://www.igdb.com/games/satellite-odyssey-jupiter",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4cy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4cy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13hcy.jpg"
   },
   {
    "n": "Sublustrum",
@@ -1098,7 +1174,8 @@
    "g": "Puzzle",
    "h": 8,
    "l": "https://www.igdb.com/games/sublustrum",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawh1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawh1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10jdm.jpg"
   },
   {
    "n": "Prospice",
@@ -1113,7 +1190,8 @@
    "g": "Simulação",
    "h": 8,
    "l": "https://www.igdb.com/games/prospice",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqgp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqgp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc100te.jpg"
   },
   {
    "n": "Another Door",
@@ -1126,7 +1204,8 @@
    "g": "Estratégia",
    "h": 8,
    "l": "https://www.igdb.com/games/another-door",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7d8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7d8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scqagi.jpg"
   },
   {
    "n": "Goodbye Seoul",
@@ -1139,7 +1218,8 @@
    "g": "Aventura",
    "h": 8,
    "l": "https://www.igdb.com/games/goodbye-seoul",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1n.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1n.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sconzo.jpg"
   },
   {
    "n": "Touchstarved",
@@ -1153,7 +1233,8 @@
    "g": "Visual Novel",
    "h": 8,
    "l": "https://www.igdb.com/games/touchstarved--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7r22.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7r22.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sclrrr.jpg"
   },
   {
    "n": "Glaciered",
@@ -1167,7 +1248,8 @@
    "g": "Aventura",
    "h": 8,
    "l": "https://www.igdb.com/games/glaciered",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5doo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5doo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sci3z7.jpg"
   },
   {
    "n": "Hodka",
@@ -1193,7 +1275,8 @@
    "g": "Aventura",
    "h": 7,
    "l": "https://www.igdb.com/games/megagum",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5dz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5dz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13k5u.jpg"
   },
   {
    "n": "AGX GP",
@@ -1206,7 +1289,8 @@
    "g": "Corrida",
    "h": 7,
    "l": "https://www.igdb.com/games/agx-gp",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvnw.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvnw.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11j2l.jpg"
   },
   {
    "n": "HyperYuki: Snowboard Syndicate",
@@ -1223,7 +1307,8 @@
    "g": "Esporte",
    "h": 7,
    "l": "https://www.igdb.com/games/hyperyuki-snowboard-syndicate",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafs7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafs7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz2og.jpg"
   },
   {
    "n": "Postal 2 Redux",
@@ -1240,7 +1325,8 @@
    "g": "Tiro",
    "h": 7,
    "l": "https://www.igdb.com/games/postal-2-redux",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqp2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqp2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14us0.jpg"
   },
   {
    "n": "RockBeasts",
@@ -1256,7 +1342,8 @@
    "g": "RPG",
    "h": 7,
    "l": "https://www.igdb.com/games/rockbeasts",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvi5h.jpg"
   },
   {
    "n": "Muri: Wildwoods",
@@ -1269,7 +1356,8 @@
    "g": "Plataforma",
    "h": 7,
    "l": "https://www.igdb.com/games/muri-wildwoods",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94sn.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94sn.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuplr.jpg"
   },
   {
    "n": "Five Laps at Freddy's",
@@ -1282,7 +1370,8 @@
    "g": "Corrida",
    "h": 7,
    "l": "https://www.igdb.com/games/five-laps-at-freddys",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8p3l.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8p3l.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scthpk.jpg"
   },
   {
    "n": "Gummy Nightmares",
@@ -1295,7 +1384,8 @@
    "g": "Aventura",
    "h": 7,
    "l": "https://www.igdb.com/games/gummy-nightmares",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lc4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lc4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scsv2s.jpg"
   },
   {
    "n": "Deperson",
@@ -1308,7 +1398,8 @@
    "g": "Puzzle",
    "h": 7,
    "l": "https://www.igdb.com/games/deperson",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8kui.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8kui.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scta9b.jpg"
   },
   {
    "n": "The Backworld",
@@ -1321,7 +1412,8 @@
    "g": "RPG",
    "h": 7,
    "l": "https://www.igdb.com/games/the-backworld",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9vn6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9vn6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scviel.jpg"
   },
   {
    "n": "Island of Winds",
@@ -1337,7 +1429,8 @@
    "g": "Puzzle",
    "h": 7,
    "l": "https://www.igdb.com/games/island-of-winds",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3uji.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3uji.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scfn9f.jpg"
   },
   {
    "n": "Last Ditch Effort",
@@ -1350,7 +1443,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/last-ditch-effort--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrr7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrr7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wg7.jpg"
   },
   {
    "n": "Apple Crumble",
@@ -1363,7 +1457,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/apple-crumble",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6nw.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6nw.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nv7.jpg"
   },
   {
    "n": "Among Us Story: On Guard",
@@ -1377,7 +1472,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/among-us-story-on-guard",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nrf.jpg"
   },
   {
    "n": "Vale's Echo",
@@ -1390,7 +1486,8 @@
    "g": "Point-and-click",
    "h": 6,
    "l": "https://www.igdb.com/games/vales-echo",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaq5q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaq5q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scztat.jpg"
   },
   {
    "n": "Vanran",
@@ -1405,7 +1502,8 @@
    "g": "RPG",
    "h": 6,
    "l": "https://www.igdb.com/games/vanran",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocb35.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocb35.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc119yd.jpg"
   },
   {
    "n": "Grindworm",
@@ -1418,7 +1516,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/grindworm",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2d3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2d3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15kn3.jpg"
   },
   {
    "n": "Frieda is Changing",
@@ -1431,7 +1530,8 @@
    "g": "Point-and-click",
    "h": 6,
    "l": "https://www.igdb.com/games/frieda-is-changing",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6fy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6fy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy5v6.jpg"
   },
   {
    "n": "Mr Magpie's Harmless Card Game",
@@ -1447,7 +1547,8 @@
    "g": "Estratégia",
    "h": 6,
    "l": "https://www.igdb.com/games/mr-magpies-harmless-card-game",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxg2v.jpg"
   },
   {
    "n": "Deep Pixel Melancholy",
@@ -1460,7 +1561,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/deep-pixel-melancholy",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wyg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wyg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx7hb.jpg"
   },
   {
    "n": "Drownlight",
@@ -1473,7 +1575,8 @@
    "g": "Simulação",
    "h": 6,
    "l": "https://www.igdb.com/games/drownlight",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coargk.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coargk.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw3kj.jpg"
   },
   {
    "n": "Golf With Your Friends 2",
@@ -1489,7 +1592,8 @@
    "g": "Esporte",
    "h": 6,
    "l": "https://www.igdb.com/games/golf-with-your-friends-2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyw1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyw1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scusuh.jpg"
   },
   {
    "n": "Rover's Tale",
@@ -1505,7 +1609,8 @@
    "g": "Simulação",
    "h": 6,
    "l": "https://www.igdb.com/games/rovers-tale",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobr1a.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobr1a.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scu7lc.jpg"
   },
   {
    "n": "My Arms Are Longer Now",
@@ -1521,7 +1626,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/my-arms-are-longer-now",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u0b.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u0b.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scu680.jpg"
   },
   {
    "n": "Barkour",
@@ -1536,7 +1642,8 @@
    "g": "Plataforma",
    "h": 6,
    "l": "https://www.igdb.com/games/barkour--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctopm.jpg"
   },
   {
    "n": "Children of Saturn",
@@ -1549,7 +1656,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/children-of-saturn",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99j1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99j1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctgvt.jpg"
   },
   {
    "n": "13Z: The Zodiac Trials",
@@ -1565,7 +1673,8 @@
    "g": "Ação",
    "h": 6,
    "l": "https://www.igdb.com/games/13z-the-zodiac-trials",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocszg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocszg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16b7f.jpg"
   },
   {
    "n": "Forgery Craft",
@@ -1578,7 +1687,8 @@
    "g": "Simulação",
    "h": 6,
    "l": "https://www.igdb.com/games/forgery-craft",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g0k.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g0k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpgvk.jpg"
   },
   {
    "n": "Water Me & You",
@@ -1591,7 +1701,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/water-me-and-you",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vp8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vp8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scnrj0.jpg"
   },
   {
    "n": "Portabellows",
@@ -1604,7 +1715,8 @@
    "g": "Plataforma",
    "h": 6,
    "l": "https://www.igdb.com/games/portabellows",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wwk.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wwk.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx7bp.jpg"
   },
   {
    "n": "Littlelands",
@@ -1617,7 +1729,8 @@
    "g": "Aventura",
    "h": 6,
    "l": "https://www.igdb.com/games/littlelands",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co84bx.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co84bx.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scj7y0.jpg"
   },
   {
    "n": "Demon Spore",
@@ -1630,7 +1743,8 @@
    "g": "Tiro",
    "h": 6,
    "l": "https://www.igdb.com/games/demon-spore",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tf2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tf2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scfopk.jpg"
   },
   {
    "n": "Townseek",
@@ -1643,7 +1757,8 @@
    "g": "Simulação",
    "h": 6,
    "l": "https://www.igdb.com/games/townseek",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65f9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65f9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scl9zh.jpg"
   },
   {
    "n": "Wild Life",
@@ -1656,7 +1771,8 @@
    "g": "RPG",
    "h": 6,
    "l": "https://www.igdb.com/games/wild-life",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4w9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4w9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91n5.jpg"
   },
   {
    "n": "Sale a Devolver",
@@ -1669,7 +1785,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/sale-a-devolver",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd18.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd18.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16lde.jpg"
   },
   {
    "n": "Magenta Down",
@@ -1683,7 +1800,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/magenta-down",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6wp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6wp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160s2.jpg"
   },
   {
    "n": "Greak 2: Alliance of the Storms",
@@ -1699,7 +1817,8 @@
    "g": "Puzzle",
    "h": 5,
    "l": "https://www.igdb.com/games/greak-2-alliance-of-the-storms",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrq7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrq7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hjm.jpg"
   },
   {
    "n": "Dear Passengers",
@@ -1712,7 +1831,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/dear-passengers",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cociej.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cociej.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14adr.jpg"
   },
   {
    "n": "Burn-9",
@@ -1725,7 +1845,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/burn-9",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6u8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6u8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13oh7.jpg"
   },
   {
    "n": "Drunken Goddess Reflux",
@@ -1738,7 +1859,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/drunken-goddess-reflux",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz6d.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz6d.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc132r2.jpg"
   },
   {
    "n": "Guns 'n Goblins",
@@ -1751,7 +1873,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/guns-n-goblins",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobywk.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobywk.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc131yv.jpg"
   },
   {
    "n": "Become",
@@ -1764,7 +1887,8 @@
    "g": "Corrida",
    "h": 5,
    "l": "https://www.igdb.com/games/become",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjws.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjws.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc120mf.jpg"
   },
   {
    "n": "Fourleaf Fields",
@@ -1780,7 +1904,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/fourleaf-fields",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau7w.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau7w.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10d2x.jpg"
   },
   {
    "n": "Donut Panic",
@@ -1793,7 +1918,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/donut-panic",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv77.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv77.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12kni.jpg"
   },
   {
    "n": "Zozo and the Lost Dreams",
@@ -1807,7 +1933,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/zozo-and-the-lost-dreams",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc49y.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc49y.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz9n2.jpg"
   },
   {
    "n": "DDoD",
@@ -1820,7 +1947,8 @@
    "g": "Tiro",
    "h": 5,
    "l": "https://www.igdb.com/games/ddod",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalyn.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalyn.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scyjuj.jpg"
   },
   {
    "n": "Starfinder: Afterlight",
@@ -1833,7 +1961,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/starfinder-afterlight",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pl.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pl.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scydwq.jpg"
   },
   {
    "n": "Trainwatch",
@@ -1846,7 +1975,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/trainwatch",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa51x.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa51x.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy0ri.jpg"
   },
   {
    "n": "Stories of Somnia",
@@ -1859,7 +1989,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/stories-of-somnia",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4qj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4qj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxuxh.jpg"
   },
   {
    "n": "The Regreening",
@@ -1872,7 +2003,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/the-regreening",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160wf.jpg"
   },
   {
    "n": "Humblets",
@@ -1885,7 +2017,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/humblets",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9zb0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9zb0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxirz.jpg"
   },
   {
    "n": "Parasensor",
@@ -1898,7 +2031,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/parasensor",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xyx.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xyx.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxaki.jpg"
   },
   {
    "n": "Dead Watch",
@@ -1911,7 +2045,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/dead-watch",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y31.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y31.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxakp.jpg"
   },
   {
    "n": "Necrofane",
@@ -1924,7 +2059,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/necrofane",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeq0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeq0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx7lu.jpg"
   },
   {
    "n": "Rain98",
@@ -1937,7 +2073,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/rain98",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ns6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ns6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw921.jpg"
   },
   {
    "n": "Don't Wake the Beast",
@@ -1950,7 +2087,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/dont-wake-the-beast",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92a1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92a1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scui4r.jpg"
   },
   {
    "n": "Nonolith",
@@ -1963,7 +2101,8 @@
    "g": "Plataforma",
    "h": 5,
    "l": "https://www.igdb.com/games/nonolith",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zxt.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zxt.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuckb.jpg"
   },
   {
    "n": "Spook-A-Boo",
@@ -1979,7 +2118,8 @@
    "g": "Indie",
    "h": 5,
    "l": "https://www.igdb.com/games/spook-a-boo",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cm5.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cm5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scv89u.jpg"
   },
   {
    "n": "Tempus Triad",
@@ -1992,7 +2132,8 @@
    "g": "Indie",
    "h": 5,
    "l": "https://www.igdb.com/games/tempus-triad",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8u11.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8u11.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sct739.jpg"
   },
   {
    "n": "Revelation of Decay",
@@ -2005,7 +2146,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/revelation-of-decay",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaidm.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaidm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scs8zl.jpg"
   },
   {
    "n": "Lost in the Roots",
@@ -2018,7 +2160,8 @@
    "g": "Point-and-click",
    "h": 5,
    "l": "https://www.igdb.com/games/lost-in-the-roots",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaabm.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaabm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scrzxy.jpg"
   },
   {
    "n": "Dungeons Deep",
@@ -2031,7 +2174,8 @@
    "g": "RPG",
    "h": 5,
    "l": "https://www.igdb.com/games/dungeons-deep",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7caq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7caq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpf1b.jpg"
   },
   {
    "n": "Kidbash: Super Legend",
@@ -2046,7 +2190,8 @@
    "g": "Simulação",
    "h": 5,
    "l": "https://www.igdb.com/games/kidbash-super-legend",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co98ab.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co98ab.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpezj.jpg"
   },
   {
    "n": "Mik",
@@ -2059,7 +2204,8 @@
    "g": "Aventura",
    "h": 5,
    "l": "https://www.igdb.com/games/mik",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao9n.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao9n.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163de.jpg"
   },
   {
    "n": "Nine Rounds Rapid",
@@ -2074,7 +2220,8 @@
    "g": "Tiro",
    "h": 5,
    "l": "https://www.igdb.com/games/nine-rounds-rapid",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak4h.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak4h.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scleqk.jpg"
   },
   {
    "n": "Winds of Viridia",
@@ -2088,7 +2235,8 @@
    "g": "Aventura",
    "h": 4,
    "l": "https://www.igdb.com/games/winds-of-viridia",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8yv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8yv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc168ij.jpg"
   },
   {
    "n": "Kingdom III: Rising Realms",
@@ -2104,7 +2252,8 @@
    "g": "Simulação",
    "h": 4,
    "l": "https://www.igdb.com/games/kingdom-iii-rising-realms",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrr4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrr4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wl7.jpg"
   },
   {
    "n": "RoadHouse Manager",
@@ -2117,7 +2266,8 @@
    "g": "RPG",
    "h": 1,
    "l": "https://www.igdb.com/games/roadhouse-manager",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxlo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxlo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scr5kl.jpg"
   },
   {
    "n": "Xenotech Arena",
@@ -2130,7 +2280,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/xenotech-arena",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vfd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vfd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvyj4.jpg"
   },
   {
    "n": "GrimKeep",
@@ -2144,7 +2295,8 @@
    "g": "RPG",
    "h": 3,
    "l": "https://www.igdb.com/games/grimkeep",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15b66.jpg"
   },
   {
    "n": "Insanitation",
@@ -2157,7 +2309,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/insanitation",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan1i.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan1i.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx3my.jpg"
   },
   {
    "n": "Paradise Beyond the Nightmare",
@@ -2170,7 +2323,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/paradise-beyond-the-nightmare",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coail7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coail7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz91i.jpg"
   },
   {
    "n": "Magic Kingdom",
@@ -2183,7 +2337,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/magic-kingdom--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar1h.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar1h.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczru6.jpg"
   },
   {
    "n": "Naishitai: The parts I'm missing.",
@@ -2196,7 +2351,8 @@
    "g": "Visual Novel",
    "h": 0,
    "l": "https://www.igdb.com/games/naishitai-the-parts-im-missing",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaol0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaol0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczsom.jpg"
   },
   {
    "n": "In Time",
@@ -2209,7 +2365,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/in-time",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaz74.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaz74.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10qmj.jpg"
   },
   {
    "n": "Shmandala",
@@ -2222,7 +2379,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/shmandala",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9vi.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9vi.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1165u.jpg"
   },
   {
    "n": "Fearwoods",
@@ -2235,7 +2393,8 @@
    "g": "Aventura",
    "h": 1,
    "l": "https://www.igdb.com/games/fearwoods",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcw9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcw9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11m1g.jpg"
   },
   {
    "n": "Everlasting Curse",
@@ -2248,7 +2407,8 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/everlasting-curse",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0ia.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0ia.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ypc.jpg"
   },
   {
    "n": "Pastry Pile Up",
@@ -2261,7 +2421,8 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/pastry-pile-up",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobuud.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobuud.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12rum.jpg"
   },
   {
    "n": "Hakoniwa Electric",
@@ -2274,7 +2435,8 @@
    "g": "Puzzle",
    "h": 1,
    "l": "https://www.igdb.com/games/hakoniwa-electric",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7lb.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7lb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc133uf.jpg"
   },
   {
    "n": "State Z",
@@ -2287,7 +2449,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/state-z",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9bv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9bv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13wzc.jpg"
   },
   {
    "n": "The Brave Few",
@@ -2300,7 +2463,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/the-brave-few--3",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfbv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfbv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13z4t.jpg"
   },
   {
    "n": "HypnoFish Inc.",
@@ -2313,7 +2477,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/hypnofish-inc",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnrv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnrv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14n0e.jpg"
   },
   {
    "n": "Worm Capitalist",
@@ -2326,7 +2491,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/worm-capitalist",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod212.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod212.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14q9j.jpg"
   },
   {
    "n": "Desert Echo",
@@ -2339,7 +2505,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/desert-echo",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod52r.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod52r.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159jb.jpg"
   },
   {
    "n": "Haunted House Hellshift",
@@ -2352,7 +2519,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/haunted-house-hellshift",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxiq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxiq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16wbb.jpg"
   },
   {
    "n": "PixelHeroScramble Plus",
@@ -2366,7 +2534,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/pixelheroscramble-plus",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxmo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxmo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159sk.jpg"
   },
   {
    "n": "Paint Gang",
@@ -2379,7 +2548,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/paint-gang",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1zl.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1zl.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15jme.jpg"
   },
   {
    "n": "Dude, Trust Me",
@@ -2392,7 +2562,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/dude-trust-me",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1v4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1v4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15jog.jpg"
   },
   {
    "n": "Perfectly Folded",
@@ -2405,7 +2576,8 @@
    "g": "Puzzle",
    "h": 1,
    "l": "https://www.igdb.com/games/perfectly-folded",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codahf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codahf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15jxj.jpg"
   },
   {
    "n": "Ashen Swarm",
@@ -2418,7 +2590,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/ashen-swarm",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3u4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3u4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15rx9.jpg"
   },
   {
    "n": "The Previous Owner",
@@ -2431,7 +2604,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/the-previous-owner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43g.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43g.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15pom.jpg"
   },
   {
    "n": "What Was Lost",
@@ -2444,7 +2618,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/what-was-lost",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod47x.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod47x.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15q51.jpg"
   },
   {
    "n": "Idle Raiders: Second Run",
@@ -2457,7 +2632,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/idle-raiders-second-run",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4ko.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4ko.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15t8r.jpg"
   },
   {
    "n": "Soul of Slime",
@@ -2470,7 +2646,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/soul-of-slime",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod54o.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod54o.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15tws.jpg"
   },
   {
    "n": "All Those Dungeons in Alva's Head",
@@ -2483,7 +2660,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/all-those-dungeons-in-alvas-head",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod59l.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod59l.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ucx.jpg"
   },
   {
    "n": "Collapsle",
@@ -2496,7 +2674,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/collapsle",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7rf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7rf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ypp.jpg"
   },
   {
    "n": "Barn Rush",
@@ -2509,7 +2688,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/barn-rush",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7sc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7sc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1643j.jpg"
   },
   {
    "n": "Punch Through",
@@ -2522,7 +2702,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/punch-through",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod87a.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod87a.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc165f7.jpg"
   },
   {
    "n": "Altitude Zero",
@@ -2535,7 +2716,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/altitude-zero",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod894.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod894.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc165m5.jpg"
   },
   {
    "n": "Null Vector",
@@ -2548,7 +2730,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/null-vector--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod91c.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod91c.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc168po.jpg"
   },
   {
    "n": "Impersonal",
@@ -2561,7 +2744,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/impersonal--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codl5v.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codl5v.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16dyo.jpg"
   },
   {
    "n": "Ayakashi Profile",
@@ -2574,7 +2758,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/ayakashi-profile",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codar9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codar9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16eku.jpg"
   },
   {
    "n": "Iris's Idle Log",
@@ -2587,7 +2772,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/iriss-idle-log",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codaxf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codaxf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16fad.jpg"
   },
   {
    "n": "Sort Till You Sleep",
@@ -2600,7 +2786,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/sort-till-you-sleep",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codca4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codca4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16jn2.jpg"
   },
   {
    "n": "Shelves and Sorcery: Too Many Weapons!",
@@ -2613,7 +2800,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/shelves-and-sorcery-too-many-weapons",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddfd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddfd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16mqf.jpg"
   },
   {
    "n": "Bibliopyre",
@@ -2626,7 +2814,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/bibliopyre",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddxj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddxj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16och.jpg"
   },
   {
    "n": "Sort of Paradise",
@@ -2639,7 +2828,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/sort-of-paradise",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddnb.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddnb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16nle.jpg"
   },
   {
    "n": "Too. Many. Socks.",
@@ -2652,7 +2842,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/too-many-socks",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddnf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddnf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16nm4.jpg"
   },
   {
    "n": "Defender of Darkness",
@@ -2678,7 +2869,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/neverending-check-in-the-hotel-stories",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nzp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nzp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scmzsx.jpg"
   },
   {
    "n": "Shadow Mate",
@@ -2691,7 +2883,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/shadow-mate",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73lx.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73lx.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scolps.jpg"
   },
   {
    "n": "Damashi Game",
@@ -2704,7 +2897,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/damashi-game",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9105.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9105.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scueh7.jpg"
   },
   {
    "n": "Former Dawn",
@@ -2717,7 +2911,8 @@
    "g": "RPG",
    "h": 1,
    "l": "https://www.igdb.com/games/former-dawn--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9214.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9214.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuhfl.jpg"
   },
   {
    "n": "UnderMire",
@@ -2730,7 +2925,8 @@
    "g": "Aventura",
    "h": 1,
    "l": "https://www.igdb.com/games/undermire",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd31.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd31.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwy0q.jpg"
   },
   {
    "n": "Rise of Fati",
@@ -2743,7 +2939,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/rise-of-fati",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9uqq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9uqq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwy32.jpg"
   },
   {
    "n": "SweetCanvas",
@@ -2756,7 +2953,8 @@
    "g": "Visual Novel",
    "h": 0,
    "l": "https://www.igdb.com/games/sweetcanvas",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4f2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4f2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxymw.jpg"
   },
   {
    "n": "Silicone Heart",
@@ -2769,7 +2967,8 @@
    "g": "RPG",
    "h": 1,
    "l": "https://www.igdb.com/games/silicone-heart",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7ax.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7ax.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy9va.jpg"
   },
   {
    "n": "Slide Soldiers",
@@ -2782,7 +2981,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/slide-soldiers",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0u0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0u0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15hl1.jpg"
   },
   {
    "n": "One More Tower",
@@ -2795,7 +2995,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/one-more-tower--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv71.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv71.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15434.jpg"
   },
   {
    "n": "Patricide",
@@ -2808,7 +3009,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/patricide",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocszv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocszv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15022.jpg"
   },
   {
    "n": "Legal Beagll: Justice is Argued",
@@ -2821,7 +3023,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/legal-beagll-justice-is-argued",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxgg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxgg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczh5o.jpg"
   },
   {
    "n": "Omertà: Mafia Novel",
@@ -2834,7 +3037,8 @@
    "g": "Aventura",
    "h": 1,
    "l": "https://www.igdb.com/games/omerta-mafia-novel",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxqr.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxqr.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15zz3.jpg"
   },
   {
    "n": "Eurekas",
@@ -2847,7 +3051,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/eurekas",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf09.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf09.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczzms.jpg"
   },
   {
    "n": "Celestial Lumina",
@@ -2860,7 +3065,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/celestial-lumina",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobku9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobku9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1262d.jpg"
   },
   {
    "n": "Swifty",
@@ -2873,7 +3079,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/swifty",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobob8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobob8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc129sy.jpg"
   },
   {
    "n": "They Are Rising",
@@ -2886,7 +3093,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/they-are-rising",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coboa6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coboa6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12arg.jpg"
   },
   {
    "n": "Liminal Cage: Gin no Youkakutei",
@@ -2912,7 +3120,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/void-nebula",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc153ki.jpg"
   },
   {
    "n": "You Will Fall",
@@ -2925,7 +3134,8 @@
    "g": "Plataforma",
    "h": 1,
    "l": "https://www.igdb.com/games/you-will-fall--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczri.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczri.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12t4x.jpg"
   },
   {
    "n": "Bold: Networked Newt Action",
@@ -2938,7 +3148,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/bold-networked-newt-action",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwhu.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwhu.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12vw9.jpg"
   },
   {
    "n": "Gogo 11-ji, Boku ha Koi to ha Yobenai Koi wo Shita: First Part",
@@ -2951,7 +3162,8 @@
    "g": "Visual Novel",
    "h": 0,
    "l": "https://www.igdb.com/games/gogo-11-ji-boku-ha-koi-to-ha-yobenai-koi-wo-shita-first-part",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn0r.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn0r.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12wij.jpg"
   },
   {
    "n": "Oogies Chicken Quest",
@@ -2964,7 +3176,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/oogies-chicken-quest",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobypl.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobypl.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc131i4.jpg"
   },
   {
    "n": "Fishing Fever",
@@ -2977,7 +3190,8 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/fishing-fever",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu1q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu1q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc151i2.jpg"
   },
   {
    "n": "Moto Trial Turbo",
@@ -2990,7 +3204,8 @@
    "g": "Corrida",
    "h": 0,
    "l": "https://www.igdb.com/games/moto-trial-turbo",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3ps.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3ps.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13frr.jpg"
   },
   {
    "n": "Salmon",
@@ -3003,7 +3218,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/salmon",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocp0s.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocp0s.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14ply.jpg"
   },
   {
    "n": "Planks Wars",
@@ -3016,7 +3232,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/planks-wars",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeqs.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeqs.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13lx9.jpg"
   },
   {
    "n": "Book Nook",
@@ -3030,7 +3247,8 @@
    "g": "Puzzle",
    "h": 2,
    "l": "https://www.igdb.com/games/book-nook--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6t3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6t3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13odj.jpg"
   },
   {
    "n": "Pistol Cat",
@@ -3043,7 +3261,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/pistol-cat",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6v6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6v6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13oif.jpg"
   },
   {
    "n": "D-Extinction",
@@ -3056,7 +3275,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/d-extinction",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9br.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9br.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13rpg.jpg"
   },
   {
    "n": "Going My Way?",
@@ -3069,7 +3289,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/going-my-way",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh5n.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh5n.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13wpy.jpg"
   },
   {
    "n": "SpringTale",
@@ -3082,7 +3303,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/springtale--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc143n6.jpg"
   },
   {
    "n": "Anhedonia: Sanctuary of Ash",
@@ -3095,7 +3317,8 @@
    "g": "RPG",
    "h": 1,
    "l": "https://www.igdb.com/games/anhedonia-sanctuary-of-ash",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccnz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccnz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc145uo.jpg"
   },
   {
    "n": "Affictionate",
@@ -3108,7 +3331,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/affictionate",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccwq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccwq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc146fu.jpg"
   },
   {
    "n": "No Elevator",
@@ -3121,7 +3345,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/no-elevator",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjvl.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjvl.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14dy8.jpg"
   },
   {
    "n": "Wizalign",
@@ -3134,7 +3359,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/wizalign",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclxf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclxf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14it9.jpg"
   },
   {
    "n": "Hacking Into Erebus",
@@ -3147,7 +3373,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/hacking-into-erebus",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmxy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmxy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14km7.jpg"
   },
   {
    "n": "Kaperfahrt",
@@ -3160,7 +3387,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/kaperfahrt",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqbg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqbg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14t1s.jpg"
   },
   {
    "n": "Groundwork",
@@ -3173,7 +3401,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/groundwork",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1gv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1gv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15iu9.jpg"
   },
   {
    "n": "Tinker's Nook",
@@ -3186,7 +3415,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/tinkers-nook",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocydv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocydv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16u7u.jpg"
   },
   {
    "n": "Last Train to Yotsuya",
@@ -3199,7 +3429,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/last-train-to-yotsuya",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy4c.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy4c.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc161nm.jpg"
   },
   {
    "n": "The Sky Project: Land of Noris",
@@ -3213,7 +3444,8 @@
    "g": "RPG",
    "h": 1,
    "l": "https://www.igdb.com/games/the-sky-project-land-of-noris",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxeh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxeh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159bf.jpg"
   },
   {
    "n": "Books & Blood",
@@ -3226,7 +3458,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/books-and-blood",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy0j.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy0j.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15alh.jpg"
   },
   {
    "n": "Void Skirmisher",
@@ -3239,7 +3472,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/void-skirmisher",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1vg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1vg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15d5u.jpg"
   },
   {
    "n": "Crumbeats",
@@ -3252,7 +3486,8 @@
    "g": "Música",
    "h": 0,
    "l": "https://www.igdb.com/games/crumbeats",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczci.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczci.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15die.jpg"
   },
   {
    "n": "Roll for Order: Sort Every Set!",
@@ -3265,7 +3500,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/roll-for-order-sort-every-set",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczzz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczzz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15f88.jpg"
   },
   {
    "n": "Elf Shift",
@@ -3278,7 +3514,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/elf-shift",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0kp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0kp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16567.jpg"
   },
   {
    "n": "Desktop Rave",
@@ -3291,7 +3528,8 @@
    "g": "Música",
    "h": 1,
    "l": "https://www.igdb.com/games/desktop-rave",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2no.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2no.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15leb.jpg"
   },
   {
    "n": "That Corridor in the Backrooms",
@@ -3317,7 +3555,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/zaploopa-4040",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod61b.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod61b.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ihj.jpg"
   },
   {
    "n": "Just Fly",
@@ -3330,7 +3569,8 @@
    "g": "Corrida",
    "h": 0,
    "l": "https://www.igdb.com/games/just-fly",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2rr.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2rr.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15lq4.jpg"
   },
   {
    "n": "Echoes of Another Sky",
@@ -3343,7 +3583,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/echoes-of-another-sky",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod54n.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod54n.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15twq.jpg"
   },
   {
    "n": "Tin Coffins",
@@ -3356,20 +3597,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/tin-coffins",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4tx.jpg"
-  },
-  {
-   "n": "Ink and Lore",
-   "s": "Shintaro Higashi",
-   "d": "2026-12",
-   "pr": "m",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/ink-and-lore",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4oe.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4tx.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15oqu.jpg"
   },
   {
    "n": "GigaStriker",
@@ -3382,7 +3611,8 @@
    "g": "Esporte",
    "h": 0,
    "l": "https://www.igdb.com/games/gigastriker",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4p2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4p2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15sc7.jpg"
   },
   {
    "n": "Hacker: The Dark Shadow",
@@ -3395,7 +3625,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/hacker-the-dark-shadow",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbto.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbto.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15qmb.jpg"
   },
   {
    "n": "The First Pixel",
@@ -3408,7 +3639,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/the-first-pixel",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6tz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6tz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15uic.jpg"
   },
   {
    "n": "Room Movers",
@@ -3421,7 +3653,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/room-movers",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7in.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7in.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15x21.jpg"
   },
   {
    "n": "Glaring Flaw",
@@ -3447,7 +3680,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/my-snake-likes-apples",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163js.jpg"
   },
   {
    "n": "Neon & Bones",
@@ -3460,7 +3694,8 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/neon-and-bones",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8hg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8hg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc166uw.jpg"
   },
   {
    "n": "Carrot Count Sheep",
@@ -3473,7 +3708,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/carrot-count-sheep",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8ka.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8ka.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1675h.jpg"
   },
   {
    "n": "Abandoned Below",
@@ -3486,7 +3722,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/abandoned-below",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8kh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8kh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1676h.jpg"
   },
   {
    "n": "Minato Shokudo: Mirage of the Great Clam",
@@ -3499,7 +3736,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/minato-shokudo-mirage-of-the-great-clam",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8nv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8nv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc167f8.jpg"
   },
   {
    "n": "AI Empire Tycoon",
@@ -3512,7 +3750,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/ai-empire-tycoon",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9m6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9m6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16aki.jpg"
   },
   {
    "n": "Heal Me Faster",
@@ -3525,7 +3764,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/heal-me-faster",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2f.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2f.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16iz5.jpg"
   },
   {
    "n": "Hanafuda Solitaire",
@@ -3538,7 +3778,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/hanafuda-solitaire",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcg0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcg0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16k8g.jpg"
   },
   {
    "n": "Sort of the Apocalypse",
@@ -3551,7 +3792,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/sort-of-the-apocalypse",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codckn.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codckn.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ko0.jpg"
   },
   {
    "n": "Rank Risk: Guess the Order",
@@ -3564,7 +3806,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/rank-risk-guess-the-order",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd5k.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd5k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16m3f.jpg"
   },
   {
    "n": "Last Spin: Survive",
@@ -3577,7 +3820,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/last-spin-survive",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd78.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd78.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16m6m.jpg"
   },
   {
    "n": "Sus Squad",
@@ -3590,7 +3834,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/sus-squad",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddjy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddjy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16nf2.jpg"
   },
   {
    "n": "Fullbokko Kindergarten: Classic Remaster",
@@ -3603,7 +3848,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/fullbokko-kindergarten-classic-remaster",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddlg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddlg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16o5s.jpg"
   },
   {
    "n": "IAFT Fear Diagnosis",
@@ -3616,7 +3862,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/iaft-fear-diagnosis",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code9f.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code9f.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16pai.jpg"
   },
   {
    "n": "Catharsis: The Last of Atelier",
@@ -3629,7 +3876,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/catharsis-the-last-of-atelier",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code9m.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/code9m.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16pvj.jpg"
   },
   {
    "n": "Starwake: Echoes of Time",
@@ -3642,7 +3890,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/starwake-echoes-of-time",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codecq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codecq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16pi1.jpg"
   },
   {
    "n": "High Tide",
@@ -3655,7 +3904,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/high-tide",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeeg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeeg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16pq3.jpg"
   },
   {
    "n": "The Artisan of Glimmith: Lunar Lights",
@@ -3681,7 +3931,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/sorted-by-christmas",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf2l.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf2l.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16t7q.jpg"
   },
   {
    "n": "Clear the Snow",
@@ -3707,7 +3958,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/kitten-wool-cup",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfrh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfrh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16uxw.jpg"
   },
   {
    "n": "Sanatorium of Evil",
@@ -3720,7 +3972,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/sanatorium-of-evil",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfyg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfyg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16uyo.jpg"
   },
   {
    "n": "SuperReap",
@@ -3733,7 +3986,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/superreap",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codj1h.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codj1h.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w4i.jpg"
   },
   {
    "n": "The Gloaming Hand",
@@ -3746,7 +4000,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/the-gloaming-hand",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgdh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgdh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w1z.jpg"
   },
   {
    "n": "Conflicto Armado",
@@ -3759,7 +4014,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/conflicto-armado",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfs.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfs.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w7l.jpg"
   },
   {
    "n": "Dungoku",
@@ -3772,7 +4028,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/dungoku",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgxo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgxo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16wyq.jpg"
   },
   {
    "n": "Can We Cook?",
@@ -3785,7 +4042,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/can-we-cook",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codk1q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codk1q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16xjn.jpg"
   },
   {
    "n": "I Found A Vault Full Of Gems So Now I'm Stealing Every Single One",
@@ -3798,7 +4056,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/i-found-a-vault-full-of-gems-so-now-im-stealing-every-single-one",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codmbv.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codmbv.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16xu0.jpg"
   },
   {
    "n": "Night Lab",
@@ -3811,7 +4070,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/night-lab",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpiy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpiy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ye0.jpg"
   },
   {
    "n": "SpellFray",
@@ -3824,7 +4084,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/spellfray",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpjf.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpjf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yez.jpg"
   },
   {
    "n": "Night Machine",
@@ -3837,7 +4098,8 @@
    "g": "Estratégia",
    "h": 3,
    "l": "https://www.igdb.com/games/night-machine",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod32s.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod32s.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10la1.jpg"
   },
   {
    "n": "Sheeple",
@@ -3850,7 +4112,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/sheeple",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lj9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lj9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc105xf.jpg"
   },
   {
    "n": "Manifesto",
@@ -3863,7 +4126,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/manifesto",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobftp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobftp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11loo.jpg"
   },
   {
    "n": "Soulcery: Deck of Shadows",
@@ -3876,7 +4140,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/soulcery-deck-of-shadows",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcy1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcy1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc127d7.jpg"
   },
   {
    "n": "Deeper Still",
@@ -3889,7 +4154,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/deeper-still",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobww5.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobww5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12wz1.jpg"
   },
   {
    "n": "Airskipper",
@@ -3902,7 +4168,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/airskipper",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2rp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2rp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13bz7.jpg"
   },
   {
    "n": "Cielle Is Not Happy",
@@ -3915,7 +4182,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/cielle-is-not-happy",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc37b.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc37b.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16t5k.jpg"
   },
   {
    "n": "System 21",
@@ -3928,7 +4196,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/system-21",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs80.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs80.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15gip.jpg"
   },
   {
    "n": "Tidy Wizard: A Place For Every Plate",
@@ -3941,7 +4210,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/tidy-wizard-a-place-for-every-plate",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclyo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclyo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14ihs.jpg"
   },
   {
    "n": "Tidy up the Backrooms",
@@ -3967,7 +4237,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/slickwave",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcag.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcag.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15udc.jpg"
   },
   {
    "n": "Fieldmade",
@@ -3980,7 +4251,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/fieldmade",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod64z.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod64z.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15x7y.jpg"
   },
   {
    "n": "The Veil Express",
@@ -3993,7 +4265,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/the-veil-express",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9xp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9xp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16bng.jpg"
   },
   {
    "n": "Sam, We Talked About This",
@@ -4006,7 +4279,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/sam-we-talked-about-this",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codch8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codch8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16kbf.jpg"
   },
   {
    "n": "Outlier",
@@ -4019,7 +4293,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/outlier--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfou.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfou.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16tj9.jpg"
   },
   {
    "n": "Eight Legs, Seven Nights",
@@ -4032,7 +4307,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/eight-legs-seven-nights",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfsd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfsd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16u6d.jpg"
   },
   {
    "n": "Too Fun",
@@ -4045,7 +4321,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/too-fun",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfsj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfsj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16u1t.jpg"
   },
   {
    "n": "Buy the Dip, Milady",
@@ -4058,7 +4335,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/buy-the-dip-milady",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codftb.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codftb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16uix.jpg"
   },
   {
    "n": "Ski Lines: Trail Map",
@@ -4071,7 +4349,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/ski-lines-trail-map",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfz4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfz4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ums.jpg"
   },
   {
    "n": "Pistara",
@@ -4084,7 +4363,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/pistara",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgcb.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgcb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16vw1.jpg"
   },
   {
    "n": "Cecilia",
@@ -4097,7 +4377,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/cecilia",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpji.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpji.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yfd.jpg"
   },
   {
    "n": "Aeterna Lucis",
@@ -4113,7 +4394,8 @@
    "g": "Plataforma",
    "h": 4,
    "l": "https://www.igdb.com/games/aeterna-lucis",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpyrj.jpg"
   },
   {
    "n": "CitaDrill",
@@ -4128,7 +4410,8 @@
    "g": "Estratégia",
    "h": 2,
    "l": "https://www.igdb.com/games/citadrill",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1ct.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1ct.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ipx.jpg"
   },
   {
    "n": "While 1:",
@@ -4141,7 +4424,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/while-1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codceh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codceh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14yko.jpg"
   },
   {
    "n": "Bloomies",
@@ -4154,7 +4438,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/bloomies--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobgg5.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobgg5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11n0k.jpg"
   },
   {
    "n": "Vanguard Valiants",
@@ -4167,7 +4452,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/vanguard-valiants",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5f3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5f3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12qzn.jpg"
   },
   {
    "n": "Step Theater",
@@ -4181,7 +4467,8 @@
    "g": "Música",
    "h": 1,
    "l": "https://www.igdb.com/games/step-theater",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12ls3.jpg"
   },
   {
    "n": "Hammer & Harvest: Dwarven Roots",
@@ -4194,7 +4481,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/hammer-and-harvest-dwarven-roots",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobv3r.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobv3r.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15mmg.jpg"
   },
   {
    "n": "The Cup: Creature Card Battler",
@@ -4207,7 +4495,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/the-cup-creature-card-battler",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5wg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5wg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15wf3.jpg"
   },
   {
    "n": "Dumpster Gang",
@@ -4223,7 +4512,8 @@
    "g": "Simulação",
    "h": 4,
    "l": "https://www.igdb.com/games/dumpster-gang",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wcr.jpg"
   },
   {
    "n": "Quadrillion Carrots",
@@ -4236,7 +4526,8 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/quadrillion-carrots",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ho.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ho.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16a4p.jpg"
   },
   {
    "n": "PowerWash Simulator 2: Barbie Pack",
@@ -4252,7 +4543,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/powerwash-simulator-2-barbie-pack",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocx4q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocx4q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ch5.jpg"
   },
   {
    "n": "Click Bait",
@@ -4265,7 +4557,8 @@
    "g": "Música",
    "h": 0,
    "l": "https://www.igdb.com/games/click-bait",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1we.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1we.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15jqc.jpg"
   },
   {
    "n": "Defenders of Cinderkeep",
@@ -4278,7 +4571,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/defenders-of-cinderkeep",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3y2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3y2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15okk.jpg"
   },
   {
    "n": "Chief? About That File...",
@@ -4291,7 +4585,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/chief-about-that-file-dot-dot-dot",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7uo.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7uo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc164gt.jpg"
   },
   {
    "n": "E.S.D.E.",
@@ -4307,7 +4602,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/esde",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod961.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod961.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16766.jpg"
   },
   {
    "n": "Polish Liquor Store Tidy Up",
@@ -4320,7 +4616,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/polish-liquor-store-tidy-up",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codanh.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codanh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16dad.jpg"
   },
   {
    "n": "Mystical II: Forgotten Knowledge",
@@ -4333,7 +4630,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/mystical-ii-forgotten-knowledge",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbc0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbc0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16h0d.jpg"
   },
   {
    "n": "Toñita",
@@ -4346,7 +4644,8 @@
    "g": "Corrida",
    "h": 0,
    "l": "https://www.igdb.com/games/tonita",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbe6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbe6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16har.jpg"
   },
   {
    "n": "Sort the Magic Potions: Tidy Up and Shelve",
@@ -4359,7 +4658,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/sort-the-magic-potions-tidy-up-and-shelve",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbm4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbm4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16oea.jpg"
   },
   {
    "n": "Bounty Hunters",
@@ -4372,7 +4672,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/bounty-hunters--2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbm.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16jrg.jpg"
   },
   {
    "n": "Love Locks",
@@ -4385,7 +4686,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/love-locks",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codefr.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codefr.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16put.jpg"
   },
   {
    "n": "Rip Me!",
@@ -4398,7 +4700,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/rip-me",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfve.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfve.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16uy5.jpg"
   },
   {
    "n": "Holy Nest",
@@ -4411,7 +4714,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/holy-nest",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfzc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfzc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16uy0.jpg"
   },
   {
    "n": "Baggage Belt",
@@ -4424,7 +4728,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/baggage-belt",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgao.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgao.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16vl5.jpg"
   },
   {
    "n": "Packfish",
@@ -4437,7 +4742,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/packfish",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgbc.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgbc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16vs0.jpg"
   },
   {
    "n": "Click the Stone",
@@ -4450,7 +4756,8 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/click-the-stone",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgk9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgk9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16wm6.jpg"
   },
   {
    "n": "Heidi's Legacy: Mountains Calling",
@@ -4464,7 +4771,8 @@
    "g": "Simulação",
    "h": 4,
    "l": "https://www.igdb.com/games/heidis-legacy-mountains-calling",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc157c5.jpg"
   },
   {
    "n": "Death and Tactics",
@@ -4477,7 +4785,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/death-and-tactics--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccy0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccy0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc146kx.jpg"
   },
   {
    "n": "King's Haven",
@@ -4490,7 +4799,8 @@
    "g": "Estratégia",
    "h": 1,
    "l": "https://www.igdb.com/games/kings-haven",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwb3.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwb3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc156jc.jpg"
   },
   {
    "n": "North Pole Workshop",
@@ -4503,7 +4813,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/north-pole-workshop",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockel.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockel.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14ejc.jpg"
   },
   {
    "n": "My Own Hero Party",
@@ -4516,7 +4827,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/my-own-hero-party",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnno.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnno.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14mub.jpg"
   },
   {
    "n": "Space Industry",
@@ -4529,7 +4841,8 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/space-industry",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs3j.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs3j.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14xmx.jpg"
   },
   {
    "n": "Check Please",
@@ -4542,7 +4855,8 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/check-please",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcx.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcx.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc154bv.jpg"
   },
   {
    "n": "Venture Pals",
@@ -4555,7 +4869,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/venture-pals",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczf1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczf1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15dn7.jpg"
   },
   {
    "n": "Goblinfall: Defend Da Fort",
@@ -4568,7 +4883,8 @@
    "g": "Luta",
    "h": 0,
    "l": "https://www.igdb.com/games/goblinfall-defend-da-fort",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codadg.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codadg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15dth.jpg"
   },
   {
    "n": "Trash to Trees: Tidy Up the Forest!",
@@ -4581,7 +4897,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/trash-to-trees-tidy-up-the-forest",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9s1.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9s1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15k8r.jpg"
   },
   {
    "n": "Aery: Four Seasons",
@@ -4594,7 +4911,8 @@
    "g": "Corrida",
    "h": 0,
    "l": "https://www.igdb.com/games/aery-four-seasons",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2dy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2dy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15kop.jpg"
   },
   {
    "n": "Gemheart Valley",
@@ -4607,7 +4925,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/gemheart-valley",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43a.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43a.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15phm.jpg"
   },
   {
    "n": "Cult Crasher",
@@ -4620,7 +4939,8 @@
    "g": "Aventura",
    "h": 0,
    "l": "https://www.igdb.com/games/cult-crasher",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43k.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod43k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ppu.jpg"
   },
   {
    "n": "Sneak & Snitch",
@@ -4633,7 +4953,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/sneak-and-snitch",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8il.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8il.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15s6x.jpg"
   },
   {
    "n": "Bleeding Nightmare",
@@ -4648,7 +4969,8 @@
    "g": "Aventura",
    "h": 1,
    "l": "https://www.igdb.com/games/bleeding-nightmare",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16m12.jpg"
   },
   {
    "n": "Apple Picker",
@@ -4661,7 +4983,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/apple-picker",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod902.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod902.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc168m5.jpg"
   },
   {
    "n": "Sooooooooooo: Strike, Scream, Run!",
@@ -4674,7 +4997,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/sooooooooooo-strike-scream-run",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codndl.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codndl.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16drh.jpg"
   },
   {
    "n": "Odd Haul",
@@ -4687,7 +5011,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/odd-haul",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddai.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddai.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16met.jpg"
   },
   {
    "n": "Dirt Town",
@@ -4700,7 +5025,8 @@
    "g": "Simulação",
    "h": 2,
    "l": "https://www.igdb.com/games/dirt-town",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codemz.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codemz.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16pbn.jpg"
   },
   {
    "n": "Paper Tanks: Doodle Warzone",
@@ -4714,7 +5040,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/paper-tanks-doodle-warzone",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codge4.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codge4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w1h.jpg"
   },
   {
    "n": "Laureate",
@@ -4727,7 +5054,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/laureate",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi2.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yel.jpg"
   },
   {
    "n": "ASCII Realms",
@@ -4740,7 +5068,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/ascii-realms",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codspd.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codspd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ymi.jpg"
   },
   {
    "n": "Pink Light",
@@ -4753,7 +5082,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/pink-light",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqns.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqns.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14mh3.jpg"
   },
   {
    "n": "Oomi's Nook",
@@ -4766,7 +5096,8 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/oomis-nook",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjub.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjub.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14dvf.jpg"
   },
   {
    "n": "Mouse Work",
@@ -4779,7 +5110,8 @@
    "g": "Point-and-click",
    "h": 4,
    "l": "https://www.igdb.com/games/mouse-work",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9n48.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9n48.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxrn1.jpg"
   },
   {
    "n": "Witch War I",
@@ -4792,7 +5124,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/witch-war-i",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2yp.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2yp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15s3j.jpg"
   },
   {
    "n": "Team Buddies",
@@ -4805,7 +5138,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/team-buddies--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazgy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazgy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10rdj.jpg"
   },
   {
    "n": "Mermaids Are Seafood",
@@ -4818,7 +5152,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/mermaids-are-seafood",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10t65.jpg"
   },
   {
    "n": "Sushi on Wheels",
@@ -4831,7 +5166,8 @@
    "g": "Simulação",
    "h": 2,
    "l": "https://www.igdb.com/games/sushi-on-wheels",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhyy.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhyy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc11dtl.jpg"
   },
   {
    "n": "The Comyths",
@@ -4844,7 +5180,8 @@
    "g": "Tiro",
    "h": 1,
    "l": "https://www.igdb.com/games/the-comyths",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvi8.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvi8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12thn.jpg"
   },
   {
    "n": "Squid Hunt 1923",
@@ -4857,7 +5194,8 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/squid-hunt-1923",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc852.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc852.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13ppp.jpg"
   },
   {
    "n": "Abductables",
@@ -4870,7 +5208,8 @@
    "g": "Arcade",
    "h": 0,
    "l": "https://www.igdb.com/games/abductables",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyor.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyor.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15rgk.jpg"
   },
   {
    "n": "shatAAAAp!",
@@ -4883,7 +5222,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/shataaaap",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod04q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod04q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15fqm.jpg"
   },
   {
    "n": "Cozy Island Cleaner",
@@ -4896,7 +5236,8 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/cozy-island-cleaner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nq.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nq.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15y9y.jpg"
   },
   {
    "n": "The Edutainment Vortex Diner",
@@ -4909,7 +5250,8 @@
    "g": "Visual Novel",
    "h": 0,
    "l": "https://www.igdb.com/games/the-edutainment-vortex-diner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod66h.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod66h.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15xel.jpg"
   },
   {
    "n": "Tidy Town",
@@ -4922,7 +5264,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/tidy-town",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nm.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163kd.jpg"
   },
   {
    "n": "Ragdoll Ranch",
@@ -4935,7 +5278,8 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/ragdoll-ranch",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddrt.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddrt.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16oac.jpg"
   },
   {
    "n": "Cozy Holiday 2",
@@ -4948,7 +5292,8 @@
    "g": "Corrida",
    "h": 0,
    "l": "https://www.igdb.com/games/cozy-holiday-2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codg2y.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codg2y.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16usg.jpg"
   },
   {
    "n": "Detonumber!",
@@ -4961,7 +5306,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/detonumber",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgf0.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgf0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w5y.jpg"
   },
   {
    "n": "Don't Splat!",
@@ -4974,7 +5320,8 @@
    "g": "Puzzle",
    "h": 1,
    "l": "https://www.igdb.com/games/dont-splat",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codk1i.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codk1i.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16xj1.jpg"
   },
   {
    "n": "Zombie Brain",
@@ -5004,7 +5351,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/elements-destiny",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scivnc.jpg"
   },
   {
    "n": "Flowerbots",
@@ -5017,7 +5365,22 @@
    "g": "Point-and-click",
    "h": 0,
    "l": "https://www.igdb.com/games/flowerbots",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcvj.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcvj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13504.jpg"
+  },
+  {
+   "n": "Immortum",
+   "s": "Quantomuse",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/immortum",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarax.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwws3.jpg"
   },
   {
    "n": "The Glued",
@@ -5030,7 +5393,8 @@
    "g": "Aventura",
    "h": 1,
    "l": "https://www.igdb.com/games/the-glued",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob06m.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob06m.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwy9d.jpg"
   },
   {
    "n": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
@@ -5045,7 +5409,8 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/warhammer-40000-rogue-trader-processional-of-the-damned--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codb9a.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codb9a.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16gua.jpg"
   },
   {
    "n": "Giri-Jump Star Rush",
@@ -5058,7 +5423,8 @@
    "g": "Plataforma",
    "h": 0,
    "l": "https://www.igdb.com/games/giri-jump-star-rush",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock77.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock77.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14eso.jpg"
   },
   {
    "n": "Little Bettas",
@@ -5071,7 +5437,22 @@
    "g": "Simulação",
    "h": 1,
    "l": "https://www.igdb.com/games/little-bettas",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfw7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfw7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vx3.jpg"
+  },
+  {
+   "n": "Fish Them All!",
+   "s": "",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Esporte",
+   "h": 0,
+   "l": "https://www.igdb.com/games/fish-them-all",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxou.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc152hg.jpg"
   },
   {
    "n": "The Cardian: Light the Shrines",
@@ -5084,7 +5465,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/the-cardian-light-the-shrines--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy5e.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy5e.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159wl.jpg"
   },
   {
    "n": "Diorama Tactics",
@@ -5097,7 +5479,22 @@
    "g": "Estratégia",
    "h": 2,
    "l": "https://www.igdb.com/games/diorama-tactics",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1jn.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1jn.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15izf.jpg"
+  },
+  {
+   "n": "Ink and Lore",
+   "s": "Shintaro Higashi",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/ink-and-lore",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4oe.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15s81.jpg"
   },
   {
    "n": "Go Long!",
@@ -5110,7 +5507,8 @@
    "g": "Esporte",
    "h": 0,
    "l": "https://www.igdb.com/games/go-long--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgv6.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgv6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16cuv.jpg"
   },
   {
    "n": "The Last Grave Job",
@@ -5123,7 +5521,8 @@
    "g": "Indie",
    "h": 0,
    "l": "https://www.igdb.com/games/the-last-grave-job",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbf7.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbf7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hdk.jpg"
   },
   {
    "n": "Scrap Slot Arena",
@@ -5136,7 +5535,8 @@
    "g": "Estratégia",
    "h": 0,
    "l": "https://www.igdb.com/games/scrap-slot-arena",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc8q.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc8q.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16jgq.jpg"
   },
   {
    "n": "Duskcrawler Minesweeper RPG",
@@ -5149,7 +5549,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/duskcrawler-minesweeper-rpg",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc8t.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc8t.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16jh8.jpg"
   },
   {
    "n": "Waddle Detour",
@@ -5162,7 +5563,8 @@
    "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/waddle-detour",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpq9.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpq9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yfl.jpg"
   }
  ],
  "promos": [
