@@ -70,9 +70,9 @@ def interpretar(humano, ts):
 LIMITE_JOGOS = 150  # quantos dos jogos mais aguardados manter na lista (mude aqui se quiser mais ou menos)
 
 
-def buscar_igdb(token, filtro, ordem, limite):
+def buscar_igdb(token, filtro, ordem, limite, dias_antes=3, dias_depois=400):
     agora = int(time.time())
-    inicio, fim = agora - 3 * 86400, agora + 400 * 86400
+    inicio, fim = agora - dias_antes * 86400, agora + dias_depois * 86400
     plats = ",".join(str(p) for p in PLATAFORMAS)
     consulta = (
         "fields name,slug,first_release_date,hypes,platforms,genres.name,cover.image_id,"
@@ -94,6 +94,11 @@ def lancamentos():
     if len(dados) < 20:
         print("Poucos jogos com hypes; usando a lista completa por data.")
         dados = buscar_igdb(token, "", "first_release_date asc", 500)
+    # Todos os lançamentos da semana entram, mesmo os pouco conhecidos (sem corte de relevância)
+    semana = buscar_igdb(token, "", "first_release_date asc", 300, dias_antes=1, dias_depois=8)
+    vistos = {j.get("slug") for j in dados}
+    dados = dados + [j for j in semana if j.get("slug") not in vistos]
+    print(f"Mais aguardados: {len(dados) - len([j for j in semana if j.get('slug') not in vistos])} | Da semana (extras): {len([j for j in semana if j.get('slug') not in vistos])}")
     saida = []
     for j in dados:
         ts = j.get("first_release_date")
