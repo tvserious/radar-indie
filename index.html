@@ -47,7 +47,11 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 .tabs button.on,.wk.on,.sort button.on{color:#0f1724}
 .top{display:flex;gap:16px;margin:4px 0 8px}
-.hero{flex:2;border-radius:14px;min-height:260px;padding:24px;display:flex;gap:16px;align-items:flex-end;overflow:hidden;animation:fade .4s ease}
+.hero{flex:2;border-radius:14px;min-height:260px;padding:24px;display:flex;gap:16px;align-items:flex-end;overflow:hidden;animation:fade .4s ease;position:relative;isolation:isolate;background:#0b1220}
+.hbg{position:absolute;inset:0;z-index:0;animation:kb 16s ease-out both}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,18,32,.95) 0%,rgba(11,18,32,.85) 45%,rgba(11,18,32,.4) 100%),linear-gradient(0deg,rgba(11,18,32,.75) 0%,rgba(11,18,32,0) 55%)}
+.ns::before{display:none}
+.ht,.hp{position:relative;z-index:2}
 .ht{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
 .ht>*{animation:up .45s ease both}
 .ht>:nth-child(2){animation-delay:.05s}.ht>:nth-child(3){animation-delay:.1s}.ht>:nth-child(4){animation-delay:.15s}.ht>:nth-child(5){animation-delay:.2s}.ht>:nth-child(6){animation-delay:.25s}
@@ -73,9 +77,10 @@ h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 .c .im{width:100%;height:170px;border-radius:0}
 .c .tx{padding:10px}
 @keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
 @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:translateX(18px) scale(.94)}to{opacity:1;transform:none}}
-@media(max-width:760px){.top{flex-direction:column}.hero{flex-direction:column;align-items:flex-start;min-height:0}.hp{align-self:flex-start;height:160px}}
+@media(max-width:760px){.top{flex-direction:column}.hero{flex-direction:column;align-items:flex-start;min-height:0}.hp{align-self:flex-start;height:160px}.hero::before{background:linear-gradient(0deg,rgba(11,18,32,.95) 0%,rgba(11,18,32,.82) 60%,rgba(11,18,32,.55) 100%)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
 .pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
@@ -135,10 +140,10 @@ const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))`};
 const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
 function heroHtml(g,i){const h=hue(g.n);
-return `<div class="hero" id="hero" style="background:linear-gradient(120deg,hsl(${h} 70% 36%),hsl(${(h+50)%360} 60% 18%) 65%,#1b1038)"><div class="ht"><span class="kk">${i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span><div class="hn">${esc(g.n)}</div><div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div><div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}</div>`}
+return `<div class="hero${g.b?"":" ns"}" id="hero"><div class="hbg" style="background:${g.b?`url('${esc(g.b)}') center/cover`:`linear-gradient(120deg,hsl(${h} 70% 36%),hsl(${(h+50)%360} 60% 18%) 65%,#1b1038)`}"></div><div class="ht"><span class="kk">${i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span><div class="hn">${esc(g.n)}</div><div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div><div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}</div>`}
 function car(){if($("q").value||$("pl").value||$("ge").value)return "";
 const t=G.filter(inWeek).sort((a,b)=>(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
-W=t;if(!t.length)return "";if(sel>=t.length)sel=0;
+W=t;if(!t.length)return "";if(typeof Image!="undefined")t.slice(0,4).forEach(x=>{if(x.b)new Image().src=x.b});if(sel>=t.length)sel=0;
 return `<div class="top">${heroHtml(t[sel],sel)}<div class="side"><div class="lb">Mais esperados da semana</div>${t.slice(0,4).map((x,i)=>mini(x,"r",i)).join("")}</div></div>`+(t.length>4?`<div class="lb" style="margin:16px 0 8px">Lançamentos da semana</div><div class="strip">${t.slice(4,9).map((x,i)=>mini(x,"c",i+4)).join("")}</div>`:"")}
 function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
 return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1)}

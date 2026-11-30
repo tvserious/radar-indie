@@ -75,7 +75,7 @@ def buscar_igdb(token, filtro, ordem, limite, dias_antes=3, dias_depois=400):
     inicio, fim = agora - dias_antes * 86400, agora + dias_depois * 86400
     plats = ",".join(str(p) for p in PLATAFORMAS)
     consulta = (
-        "fields name,slug,first_release_date,hypes,platforms,genres.name,cover.image_id,"
+        "fields name,slug,first_release_date,hypes,platforms,genres.name,cover.image_id,screenshots.image_id,"
         "release_dates.date,release_dates.human,"
         "involved_companies.developer,involved_companies.company.name; "
         f"where first_release_date > {inicio} & first_release_date < {fim} "
@@ -120,6 +120,10 @@ def lancamentos():
         if j.get("cover") and j["cover"].get("image_id"):
             item["c"] = ("https://images.igdb.com/igdb/image/upload/t_cover_big/"
                          + j["cover"]["image_id"] + ".jpg")
+        capturas = j.get("screenshots") or []
+        if capturas and capturas[0].get("image_id"):
+            item["b"] = ("https://images.igdb.com/igdb/image/upload/t_screenshot_huge/"
+                         + capturas[0]["image_id"] + ".jpg")
         saida.append(item)
     return saida
 
