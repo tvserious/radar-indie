@@ -1,5 +1,5 @@
 {
- "atualizado": "30/11/2026 10:03",
+ "atualizado": "30/11/2026 10:05",
  "jogos": [
   {
    "n": "Ontos",
@@ -4408,6 +4408,7 @@
    "l": "https://www.igdb.com/games/aeterna-lucis",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpyrj.jpg",
+   "m": 1,
    "r": "Aeterna Lucis é um metroidvania puro e a sequência de Aeterna Noctis. Torne-se a Rainha da Luz, explore um vasto mundo interconectado desenhado à mão, desperte novos poderes e enfrente chefes épicos para impedir o Deus Supremo do Caos.",
    "ra": 1
   },
@@ -4527,9 +4528,7 @@
    "h": 4,
    "l": "https://www.igdb.com/games/dumpster-gang",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wcr.jpg",
-   "r": "Jogue como uma gangue de guaxinins travessos neste sandbox cooperativo caótico para 1 a 4 jogadores. Conclua missões ridículas, roube tudo o que conseguir carregar e supere um Exterminador implacável, determinado a colocar sua gangue atrás das grades.",
-   "ra": 1
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wcr.jpg"
   },
   {
    "n": "Quadrillion Carrots",
@@ -4788,9 +4787,7 @@
    "h": 4,
    "l": "https://www.igdb.com/games/heidis-legacy-mountains-calling",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv6.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc157c5.jpg",
-   "r": "Heidi's Legacy é um simulador narrativo aconchegante em que você cuida de cabras, fabrica produtos de montanha e ajuda os moradores a reconstruir suas vidas. Viva uma vida pastoril tranquila, inspirada nos romances de Heidi, celebrando a natureza, a cura, a comunidade e a autodescoberta.",
-   "ra": 1
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc157c5.jpg"
   },
   {
    "n": "Death and Tactics",
@@ -5639,6 +5636,59 @@
    "l": "https://www.igdb.com/games/waddle-detour",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpq9.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yfl.jpg"
+  },
+  {
+   "n": "Edge of Memories",
+   "s": "Midgar Studio",
+   "d": "2026-12-03",
+   "pr": "d",
+   "p": [
+    "PC",
+    "PS5",
+    "Xbox"
+   ],
+   "g": "RPG",
+   "h": 19,
+   "l": "https://www.igdb.com/games/edge-of-memories",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gem.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scviub.jpg",
+   "m": 2,
+   "r": "A Corrosão, uma praga de proporções incomparáveis, já devastou o continente Astryano. Do outro lado do mundo, o continente de Avaris e seus povos nômades — até agora poupados dos horrores gerados por essa abominação — agora estão à beira da extinção.",
+   "ra": 1
+  },
+  {
+   "n": "Emery Hearts",
+   "s": "",
+   "d": "2026-11-05",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 3,
+   "l": "https://www.igdb.com/games/emery-hearts",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4q9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scyyyu.jpg",
+   "m": 3
+  },
+  {
+   "n": "Waltz and Jam",
+   "s": "Flyway Games",
+   "d": "2026-12-03",
+   "pr": "d",
+   "p": [
+    "PC",
+    "PS5",
+    "Switch"
+   ],
+   "g": "Puzzle",
+   "h": 6,
+   "l": "https://www.igdb.com/games/waltz-and-jam",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15l8e.jpg",
+   "m": 4,
+   "r": "Waltz é uma alma pura e inocente que acordou no Centro, e Jam é o cão adorável que estava lá esperando. Junte-se a eles nesta jornada incrível e comovente.",
+   "ra": 1
   }
  ],
  "promos": [
