@@ -1,5 +1,5 @@
 {
- "atualizado": "30/11/2026 10:05",
+ "atualizado": "30/11/2026 10:28",
  "jogos": [
   {
    "n": "Ontos",
@@ -3682,20 +3682,6 @@
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codewz.jpg"
   },
   {
-   "n": "My Snake Likes Apples",
-   "s": "A Day of Europa",
-   "d": "2026-12",
-   "pr": "m",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/my-snake-likes-apples",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nj.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163js.jpg"
-  },
-  {
    "n": "Neon & Bones",
    "s": "One Lamp Forge",
    "d": "2026-12",
@@ -5115,6 +5101,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14dvf.jpg"
   },
   {
+   "n": "FFS: Football Freekick Simulator",
+   "s": "",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/ffs-football-freekick-simulator",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobe22.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scti6o.jpg"
+  },
+  {
    "n": "Mouse Work",
    "s": "Nitrome",
    "d": "2026-12-07",
@@ -5568,6 +5568,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15s81.jpg"
   },
   {
+   "n": "My Snake Likes Apples",
+   "s": "A Day of Europa",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 0,
+   "l": "https://www.igdb.com/games/my-snake-likes-apples",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7nj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163js.jpg"
+  },
+  {
    "n": "Go Long!",
    "s": "Comet Goblin",
    "d": "2026-12-08",
@@ -5622,6 +5636,20 @@
    "l": "https://www.igdb.com/games/duskcrawler-minesweeper-rpg",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc8t.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16jh8.jpg"
+  },
+  {
+   "n": "Pickle Factory",
+   "s": "",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/pickle-factory",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfb1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16s9i.jpg"
   },
   {
    "n": "Waddle Detour",
