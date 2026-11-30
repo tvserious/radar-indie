@@ -1,5 +1,5 @@
 {
- "atualizado": "29/11/2026 19:03",
+ "atualizado": "30/11/2026 07:16",
  "jogos": [
   {
    "n": "Ontos",
@@ -885,19 +885,6 @@
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6gvm.jpg"
   },
   {
-   "n": "Our Life: Now & Forever",
-   "s": "GB Patch Games",
-   "d": "2026-11-27",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 10,
-   "l": "https://www.igdb.com/games/our-life-now-and-forever",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6qng.jpg"
-  },
-  {
    "n": "Mr. Records",
    "s": "Glee-Cheese Studio",
    "d": "2027",
@@ -938,19 +925,6 @@
    "h": 9,
    "l": "https://www.igdb.com/games/my-femboy-roommate-special-weekend",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeg1.jpg"
-  },
-  {
-   "n": "Am I Nima",
-   "s": "Ho! Games",
-   "d": "2026-11-27",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Point-and-click",
-   "h": 9,
-   "l": "https://www.igdb.com/games/am-i-nima",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y2g.jpg"
   },
   {
    "n": "Polyaris",
@@ -2101,6 +2075,36 @@
    "h": 5,
    "l": "https://www.igdb.com/games/nine-rounds-rapid",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak4h.jpg"
+  },
+  {
+   "n": "Winds of Viridia",
+   "s": "",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "Switch"
+   ],
+   "g": "Aventura",
+   "h": 4,
+   "l": "https://www.igdb.com/games/winds-of-viridia",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8yv.jpg"
+  },
+  {
+   "n": "Kingdom III: Rising Realms",
+   "s": "Fury Studios",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "PS5",
+    "Switch",
+    "Xbox"
+   ],
+   "g": "Simulação",
+   "h": 4,
+   "l": "https://www.igdb.com/games/kingdom-iii-rising-realms",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrr4.jpg"
   }
  ],
  "promos": [
@@ -2201,6 +2205,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D"
   },
   {
+   "n": "SteamWorld Dig 2",
+   "st": "Steam",
+   "o": 90,
+   "a": 1.99,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D"
+  },
+  {
    "n": "Sid Meier's Civilization V",
    "st": "WinGameStore",
    "o": 93,
@@ -2235,6 +2251,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D"
+  },
+  {
+   "n": "Mortal Kombat 11 Ultimate",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 9.0,
+   "b": 59.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=cXykklbia0CGeK3o2p7LaMayjx8xAwPfNzMfIzF1xMA%3D"
   },
   {
    "n": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
@@ -2273,6 +2301,42 @@
    "l": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
   },
   {
+   "n": "Joe Danger 2: The Movie",
+   "st": "IndieGala",
+   "o": 90,
+   "a": 1.49,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=ih6ZMi6QQVMOj5%2F4dcy7eocX2YRbdpQONEKY7%2BUGCmY%3D"
+  },
+  {
+   "n": "Joe Danger 2: The Movie",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.5,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=B0ejVy1cY3y74eUICxyYs7QS%2Fe75GVAOPw2e44TcWrE%3D"
+  },
+  {
+   "n": "SteamWorld Heist",
+   "st": "Steam",
+   "o": 90,
+   "a": 1.49,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=7v8eMWiU1mHorPOUtLlAi91DMIWhCoquw7wSDBg%2FzkI%3D"
+  },
+  {
    "n": "Rogue Legacy",
    "st": "Steam",
    "o": 90,
@@ -2309,16 +2373,52 @@
    "l": "https://www.cheapshark.com/redirect?dealID=%2F%2BAE6cH6NTYWBu0J7b5KaG1seT0IN9hqLBjdEFxq1Cs%3D"
   },
   {
-   "n": "Valfaris",
-   "st": "GameBillet",
+   "n": "The Last Campfire",
+   "st": "IndieGala",
    "o": 90,
-   "a": 2.5,
-   "b": 24.99,
+   "a": 1.49,
+   "b": 14.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=EAncLXxxDsVE2hrh%2BFFgDckxLVAUBLKQTY7D%2BdKh8gM%3D"
+  },
+  {
+   "n": "The Last Campfire",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.5,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=zDQPkXVddeOg8zloTVckTrAoOynDatGfcum504jbIrk%3D"
+  },
+  {
+   "n": "Hogwarts Legacy",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 6.0,
+   "b": 59.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=KBgHEP3ZYW%2FJx0Hbo0Q%2B355ugND5EIlyu%2BsR3KcD3h4%3D"
+  },
+  {
+   "n": "Mortal Kombat11",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 5.0,
+   "b": 49.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=QVa6fsPHIH6S7980jAhPzTPIqc2r%2FYRqV1A5bqapxuo%3D"
   },
   {
    "n": "Dishonored Complete Collection",
@@ -2331,6 +2431,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=Cq2W0ecormrYsbGDN4r6Bl%2BRAubgkI52W%2FniF1jHPNU%3D"
+  },
+  {
+   "n": "Beyond: Two Souls",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 1.66,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=u2h8o9JLuY30KPZWQep6Ok5UBHjScGRsbgEbj%2FUjIz4%3D"
   },
   {
    "n": "The Witcher 3: Wild Hunt  Remastered",
@@ -2369,6 +2481,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=pAfqTQTgW4JQm9pqTpHAKz1rBq2EEX15RRdPEOdaDt0%3D"
   },
   {
+   "n": "Zombie Army 4: Dead War",
+   "st": "GamersGate",
+   "o": 95,
+   "a": 2.5,
+   "b": 49.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=%2B1lYrWi6PnDHiT1JAiTAvEuPgYhT0LA%2FEYnm2EAoOkQ%3D"
+  },
+  {
+   "n": "Heavy Rain",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 1.66,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=PvKhXMZCYp2YxMMqyL42uiYhdlbNHKZXhYRTat8zCms%3D"
+  },
+  {
    "n": "Unity of Command II",
    "st": "Steam",
    "o": 90,
@@ -2393,6 +2529,42 @@
    "l": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
   },
   {
+   "n": "Riders Republic",
+   "st": "GreenManGaming",
+   "o": 90,
+   "a": 4.0,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
+  },
+  {
+   "n": "Frostpunk",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 4.5,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=HxI0Pp31DVKtI%2FSVXqOI8afUZWqMsJCFNcbL7dF%2BUUQ%3D"
+  },
+  {
+   "n": "This War of Mine",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 3.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=PlGC%2FOJipeSjdgI%2BK8wSwyGGRdGY2%2BQfKPhP3OQdxtI%3D"
+  },
+  {
    "n": "The Witcher 2: Assassins of Kings Enhanced Edition",
    "st": "Steam",
    "o": 85,
@@ -2403,6 +2575,30 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=8JWQ51DVapSJnGVviMI0Hgu4YFqxme2sBdLD3vh6dZw%3D"
+  },
+  {
+   "n": "Warhammer: End Times - Vermintide",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 3.0,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=uaGn7QnwkWLL4BWs9NzuaQsgteqy9UZZbur8SN5M6aQ%3D"
+  },
+  {
+   "n": "LEGO Star Wars: The Skywalker Saga",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 5.0,
+   "b": 49.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=Y%2BirmJ2mR3KDi%2FEZoGSd%2FOrWzpjoYcAHuNBxY2fYp4g%3D"
   },
   {
    "n": "Hogwarts Legacy",
@@ -2439,6 +2635,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=mGKKM0YlaEPhCdpF9ggTLKXz4w4yqq57%2F%2BBOwAyLlzY%3D"
+  },
+  {
+   "n": "Warhammer 40,000: Mechanicus",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 3.0,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=0DS2nGlvPnY0ay8Q2i4iVSOfYaPb%2F3CkEF853q3wdnA%3D"
   },
   {
    "n": "SteamWorld Dig",
@@ -2489,18 +2697,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=XvdAVEU9b7gYQqsNjJB6TCQtxN8qpubzIpJWMLvEVsQ%3D"
   },
   {
-   "n": "Riders Republic",
-   "st": "GreenManGaming",
-   "o": 90,
-   "a": 4.0,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
-  },
-  {
    "n": "A Plague Tale: Innocence",
    "st": "Gamesplanet",
    "o": 91,
@@ -2525,18 +2721,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=dKEChl4oge1iERtCeaxD2Pq7SCbFHVCAeNBMa341tV8%3D"
   },
   {
-   "n": "Beyond: Two Souls",
-   "st": "GameBillet",
-   "o": 90,
-   "a": 2.0,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=u2h8o9JLuY30KPZWQep6Ok5UBHjScGRsbgEbj%2FUjIz4%3D"
-  },
-  {
    "n": "Psychonauts",
    "st": "WinGameStore",
    "o": 89,
@@ -2547,6 +2731,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=TlMffj7LN9gRhMMPOqlrPFy%2FrOXAILcc1XvYVckSvs8%3D"
+  },
+  {
+   "n": "Evil Genius",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=vmydbmuACqN%2F3of4T7uMGKKTF3M0Ihhj5MTS2A%2FM7mk%3D"
   },
   {
    "n": "The Witcher 3: Wild Hunt  Remastered",
@@ -2585,8 +2781,8 @@
    "l": "https://www.cheapshark.com/redirect?dealID=%2Fn%2F5x2ClvrvzThtgmxBpOUqhfG1owwHqQE%2FQLlEqczY%3D"
   },
   {
-   "n": "Heavy Rain",
-   "st": "GameBillet",
+   "n": "Battlezone 98 Redux",
+   "st": "GamersGate",
    "o": 90,
    "a": 2.0,
    "b": 19.99,
@@ -2594,235 +2790,43 @@
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=PvKhXMZCYp2YxMMqyL42uiYhdlbNHKZXhYRTat8zCms%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=j9%2Fci4HAo8v0h271bMjMin9SXMqTGoJm%2BuV5Pr%2FKMa8%3D"
   },
   {
-   "n": "Biped",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.49,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=RpaI73PFb%2Bp3svQNV95XlcRwlwnAhkLjGrzp98fU8YM%3D"
-  },
-  {
-   "n": "Lair of the Clockwork God",
-   "st": "GOG",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=ebEo%2FlhXRjW44hk5Xv51cvGo6a%2BwsRg1QKvrPjZZFXY%3D"
-  },
-  {
-   "n": "Warhammer 40,000: Mechanicus",
-   "st": "Gamesplanet",
-   "o": 92,
-   "a": 2.53,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=5M7myEfqMN%2FDHTgI3Z7W1BtwOwFb4zHx%2BgyzEKr8jhI%3D"
-  },
-  {
-   "n": "Shadow Tactics: Blades of the Shogun",
-   "st": "GOG",
-   "o": 90,
-   "a": 3.99,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=evPHVt7ofnWKB48WqFd8YaqH6sGGEZO6%2FaJ5%2F80L1YU%3D"
-  },
-  {
-   "n": "Shadow Tactics: Blades of the Shogun",
-   "st": "Steam",
-   "o": 90,
-   "a": 3.99,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D"
-  },
-  {
-   "n": "Valfaris",
-   "st": "IndieGala",
-   "o": 92,
-   "a": 2.09,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
-  },
-  {
-   "n": "Fell Seal: Arbiter's Mark",
-   "st": "WinGameStore",
-   "o": 92,
-   "a": 2.49,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=dbl55sw%2FjK4SaOCteKbuxKAzLAIeg8lqm1bHtbDxJZA%3D"
-  },
-  {
-   "n": "Warhammer: Vermintide 2",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.99,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=WsGdr8u7VzKVcEhPy%2BuEqhvHQegMgCeyKlIthyE7rWI%3D"
-  },
-  {
-   "n": "Frostpunk",
-   "st": "GOG",
-   "o": 90,
-   "a": 2.99,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=MdJHeKC7Lj9k1uZ%2FTOB3JGzx0t%2Bka09IznD%2F64rfZY4%3D"
-  },
-  {
-   "n": "This War of Mine",
-   "st": "GOG",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=lmP7iMltl9w2CM1BHd7Tc%2BGdBLqxR7mEzE3pUNtFuoQ%3D"
-  },
-  {
-   "n": "The Witcher 2: Assassins of Kings Enhanced Edition",
-   "st": "GOG",
+   "n": "LEGO City Undercover",
+   "st": "GamersGate",
    "o": 85,
-   "a": 2.99,
+   "a": 3.0,
    "b": 19.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=wbwSwOEEf%2FXwtxjY8CVuiEfXM4NXhJq6i8wy%2FJbS5aY%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=mX7ecHWunQheatcbTTvIyuGvg%2FyeV6uln%2Fol4rZem8s%3D"
   },
   {
-   "n": "Fly'N",
-   "st": "Steam",
-   "o": 90,
-   "a": 0.99,
-   "b": 9.99,
+   "n": "LEGO Harry Potter: Years 5-7",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 3.0,
+   "b": 19.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=opvRO6EmojLMoFINeyLgNxW3s7OiHJDIJ5OsYI2Zb%2BU%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=2Pql7PQK1Hl4yqgLa3FHG9fjjpdyOMETMz%2Bu4rKuhNE%3D"
   },
   {
-   "n": "Alan Wake",
-   "st": "WinGameStore",
-   "o": 91,
-   "a": 1.29,
-   "b": 14.99,
+   "n": "LEGO Batman: The Videogame",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 3.0,
+   "b": 19.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=%2FgNU7XVq4DEanFxQxG8ibD2kJl9EHuEY%2Bw%2FQHcgRYfc%3D"
-  },
-  {
-   "n": "Stacking",
-   "st": "WinGameStore",
-   "o": 92,
-   "a": 1.19,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=xOi%2B6LB4mikEim10GPL%2BEMGUM5F%2BdCxeCXw%2FdguccIM%3D"
-  },
-  {
-   "n": "Hitman: Blood Money",
-   "st": "GOG",
-   "o": 90,
-   "a": 0.99,
-   "b": 9.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=hz69tD7igaue5tPP9YlHRZTYhYSKEIubJSTVR3Sa2NA%3D"
-  },
-  {
-   "n": "The Book of Unwritten Tales",
-   "st": "WinGameStore",
-   "o": 91,
-   "a": 1.89,
-   "b": 19.95,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=OG1okG416yQbtUMpD5YoiTsRioEUWjW6MLkn%2BglL1lc%3D"
-  },
-  {
-   "n": "Men of War: Assault Squad",
-   "st": "Epic Games Store",
-   "o": 90,
-   "a": 0.99,
-   "b": 9.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=gv9oypK%2FqIMO3rsUyKAUIexu9ncnoPiDUUzFlGXDRpI%3D"
-  },
-  {
-   "n": "Syberia",
-   "st": "GOG",
-   "o": 90,
-   "a": 1.29,
-   "b": 12.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=M5b%2FDiEWDxXSYqvNDZ7biX5wozFqClpyKEgtWuyXkeM%3D"
-  },
-  {
-   "n": "Hogwarts Legacy",
-   "st": "GreenManGaming",
-   "o": 90,
-   "a": 6.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=usDA47O7I9nrlt8zbEbYAp0IA2Kl7WpoU8fdZoJJ2x4%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=AFRULH%2F6Y3RS0cDesDZ452hseW%2B7Y2I08pl2cXE39qg%3D"
   }
  ]
 }
