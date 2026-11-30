@@ -1,5 +1,5 @@
 {
- "atualizado": "30/11/2026 09:44",
+ "atualizado": "30/11/2026 10:03",
  "jogos": [
   {
    "n": "Ontos",
@@ -1032,7 +1032,9 @@
    "h": 9,
    "l": "https://www.igdb.com/games/dont-fret",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scqwgh.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scqwgh.jpg",
+   "r": "Don't! Fret é um jogo estilizado de terror psicológico com mascote em primeira pessoa, ambientado em um mundo com temática musical. Jogue como um violão chamado Fret para resolver enigmas, escapar de inimigos e desvendar o mistério por trás de Harmonic Heights.",
+   "ra": 1
   },
   {
    "n": "Inferius",
@@ -1357,7 +1359,9 @@
    "h": 7,
    "l": "https://www.igdb.com/games/muri-wildwoods",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94sn.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuplr.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuplr.jpg",
+   "r": "Explore as misteriosas Wildwoods repletas de criaturas como um Muri. Descubra segredos, resolva enigmas, faça amizade com criaturas e elimine a corrupção. Restaure a beleza do mundo nesta aventura aconchegante!",
+   "ra": 1
   },
   {
    "n": "Five Laps at Freddy's",
@@ -1458,7 +1462,9 @@
    "h": 6,
    "l": "https://www.igdb.com/games/apple-crumble",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6nw.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nv7.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nv7.jpg",
+   "r": "É a festa de 84 anos da sua avó e ninguém está tentando matá-la. Pare de suspeitar dos seus familiares e não se preocupe com o homem estranho no seu quarto. Um novo thriller de mistério assustador e aconchegante dos criadores de Duck Detective.",
+   "ra": 1
   },
   {
    "n": "Among Us Story: On Guard",
@@ -1860,7 +1866,9 @@
    "h": 5,
    "l": "https://www.igdb.com/games/drunken-goddess-reflux",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz6d.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc132r2.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc132r2.jpg",
+   "r": "Enfrente uma roleta russa de sobrevivência alcoólica com um demônio que mataria por você — ou mataria você — onde você precisa vomitar ou ser vomitado para salvar sua alma. Quanto mais você bebe, mais as regras são quebradas, até que tudo se transforma em uma noite infernal que você nunca vai esquecer.",
+   "ra": 1
   },
   {
    "n": "Guns 'n Goblins",
@@ -2004,7 +2012,9 @@
    "h": 5,
    "l": "https://www.igdb.com/games/the-regreening",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160wf.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160wf.jpg",
+   "r": "Restaure um mundo deserto em uma aconchegante simulação soilpunk. Cultive plantas, reconstrua habitats de vida selvagem e revitalize ecossistemas inteiros. Transforme lixo abandonado em ferramentas e decorações, faça amizade com antigos espíritos da natureza e abrace todos os animais enquanto transforma um mundo esquecido em um paraíso próspero.",
+   "ra": 1
   },
   {
    "n": "Humblets",
@@ -2205,7 +2215,9 @@
    "h": 5,
    "l": "https://www.igdb.com/games/mik",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao9n.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163de.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163de.jpg",
+   "r": "Um jogo de plataforma narrativo em primeira pessoa que se passa dentro de uma megaestrutura em ruínas. Atravesse construções em ruínas, resolva quebra-cabeças ambientais e desça às profundezas de um mundo moribundo para descobrir uma verdade perturbadora.",
+   "ra": 1
   },
   {
    "n": "Nine Rounds Rapid",
@@ -4395,7 +4407,9 @@
    "h": 4,
    "l": "https://www.igdb.com/games/aeterna-lucis",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpyrj.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scpyrj.jpg",
+   "r": "Aeterna Lucis é um metroidvania puro e a sequência de Aeterna Noctis. Torne-se a Rainha da Luz, explore um vasto mundo interconectado desenhado à mão, desperte novos poderes e enfrente chefes épicos para impedir o Deus Supremo do Caos.",
+   "ra": 1
   },
   {
    "n": "CitaDrill",
@@ -4513,7 +4527,9 @@
    "h": 4,
    "l": "https://www.igdb.com/games/dumpster-gang",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wcr.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wcr.jpg",
+   "r": "Jogue como uma gangue de guaxinins travessos neste sandbox cooperativo caótico para 1 a 4 jogadores. Conclua missões ridículas, roube tudo o que conseguir carregar e supere um Exterminador implacável, determinado a colocar sua gangue atrás das grades.",
+   "ra": 1
   },
   {
    "n": "Quadrillion Carrots",
@@ -4772,7 +4788,9 @@
    "h": 4,
    "l": "https://www.igdb.com/games/heidis-legacy-mountains-calling",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv6.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc157c5.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc157c5.jpg",
+   "r": "Heidi's Legacy é um simulador narrativo aconchegante em que você cuida de cabras, fabrica produtos de montanha e ajuda os moradores a reconstruir suas vidas. Viva uma vida pastoril tranquila, inspirada nos romances de Heidi, celebrando a natureza, a cura, a comunidade e a autodescoberta.",
+   "ra": 1
   },
   {
    "n": "Death and Tactics",
@@ -5455,6 +5473,34 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc152hg.jpg"
   },
   {
+   "n": "Midnight Toybox",
+   "s": "",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/midnight-toybox",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocztm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc152je.jpg"
+  },
+  {
+   "n": "Mithril",
+   "s": "Agentic Games",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/mithril",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2l1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15lwf.jpg"
+  },
+  {
    "n": "The Cardian: Light the Shrines",
    "s": "Offmoon",
    "d": "2026-12-08",
@@ -5469,6 +5515,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159wl.jpg"
   },
   {
+   "n": "Siege of Akanor",
+   "s": "North Sun Games",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 0,
+   "l": "https://www.igdb.com/games/siege-of-akanor",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyfr.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15bev.jpg"
+  },
+  {
    "n": "Diorama Tactics",
    "s": "Jumi Interactive",
    "d": "2026-12-08",
@@ -5481,6 +5541,20 @@
    "l": "https://www.igdb.com/games/diorama-tactics",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1jn.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15izf.jpg"
+  },
+  {
+   "n": "Dead Hand",
+   "s": "Hauteroche Studio",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/dead-hand--2",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3s3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15sir.jpg"
   },
   {
    "n": "Ink and Lore",
