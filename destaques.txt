@@ -1,0 +1,15 @@
+# DESTAQUES DA SEMANA — arquivo do Radar Indie
+#
+# Linhas que começam com # são comentários e são ignoradas.
+#
+# Escreva um jogo por linha, em ordem: o primeiro aparece primeiro no destaque.
+#   Exemplo:  Nome do Jogo
+#
+# Para escrever o resumo você mesmo, coloque uma barra reta | depois do nome:
+#   Exemplo:  Nome do Jogo | Um resumo curto, em português.
+#
+# Para esconder um jogo do site, coloque um - antes do nome:
+#   Exemplo:  - Nome do Jogo
+#
+# Depois de salvar (Commit changes), o site se atualiza sozinho em 1 ou 2 minutos.
+
