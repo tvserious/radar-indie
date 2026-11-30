@@ -47,25 +47,36 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)
 h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 .tabs button.on,.wk.on,.sort button.on{color:#0f1724}
 .top{display:flex;gap:16px;margin:4px 0 8px}
-.hero{flex:2;border-radius:14px;min-height:250px;padding:24px;display:flex;gap:16px;align-items:flex-end;overflow:hidden}
-.ht{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;color:#fff}
+.hero{flex:2;border-radius:14px;min-height:260px;padding:24px;display:flex;gap:16px;align-items:flex-end;overflow:hidden;animation:fade .4s ease}
+.ht{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.ht>*{animation:up .45s ease both}
+.ht>:nth-child(2){animation-delay:.05s}.ht>:nth-child(3){animation-delay:.1s}.ht>:nth-child(4){animation-delay:.15s}.ht>:nth-child(5){animation-delay:.2s}.ht>:nth-child(6){animation-delay:.25s}
 .kk{font-size:12px;letter-spacing:2px;font-weight:600;text-transform:uppercase}
 .hn{font-size:34px;font-weight:800;line-height:1.05}
-.hn a{color:#fff;text-decoration:none}
 .hm{font-size:14px}
-.bt{align-self:flex-start;background:var(--ac);color:#0f1724;font-weight:600;text-decoration:none;border-radius:8px;padding:10px 18px}
-.hp{height:200px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.5);align-self:center;flex:none}
+.tg{display:inline-block;font-size:12px;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:1px 10px;margin:0 6px 4px 0}
+.bt{align-self:flex-start;background:var(--ac);color:#0f1724;font-weight:600;text-decoration:none;text-shadow:none;border-radius:8px;padding:10px 18px}
+.hp{height:210px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.5);align-self:center;flex:none;animation:pop .5s ease both}
 .side{flex:1;display:flex;flex-direction:column;gap:8px;min-width:0}
 .lb{font-size:12px;letter-spacing:2px;color:var(--mut);font-weight:600;text-transform:uppercase}
-.r{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:8px;padding:8px}
-.r i{width:44px;height:58px;border-radius:5px;flex:none}
-.r b{display:block;font-size:14px}.r b a{color:inherit;text-decoration:none}.r span{font-size:12px;color:var(--mut)}
-.strip{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
-.strip .c{flex:1 0 150px;max-width:200px;background:var(--card);border-radius:10px;overflow:hidden}
-.strip .c i{display:block;height:170px}
-.strip .c div{padding:10px}
-.strip .c b{display:block;font-size:14px}.strip .c b a{color:inherit;text-decoration:none}.strip .c span{font-size:12px;color:var(--mut)}
+.r{display:flex;gap:10px;align-items:center;background:var(--card);border:2px solid transparent;border-radius:8px;padding:8px;width:100%;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.r:hover{transform:translateX(4px);background:#1d2c47}
+.r.on{border-color:var(--ac);background:#1d2c47}
+.im{display:block;flex:none;border-radius:5px}
+.r .im{width:44px;height:58px}
+.tx{display:block;min-width:0}
+.tx b{display:block;font-size:14px}
+.tx em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
+.strip{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 8px}
+.c{flex:1 0 150px;max-width:200px;background:var(--card);border:0;border-radius:10px;overflow:hidden;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.c:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.c .im{width:100%;height:170px;border-radius:0}
+.c .tx{padding:10px}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateX(18px) scale(.94)}to{opacity:1;transform:none}}
 @media(max-width:760px){.top{flex-direction:column}.hero{flex-direction:column;align-items:flex-start;min-height:0}.hp{align-self:flex-start;height:160px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
 .pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
 .pr s{color:var(--mut);font-size:13px}
@@ -118,17 +129,17 @@ let view="l",cy=2026,cm=11;
 let sem=false;
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 function inWeek(g){const h=new Date(),f=new Date();f.setDate(h.getDate()+6);return g.pr=="d"&&g.d>=iso(h)&&g.d<=iso(f)}
+let W=[],sel=0;
 const fw=new Intl.DateTimeFormat("pt-BR",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
 const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 60% 45%),hsl(${(h+50)%360} 60% 30%))`};
-const mini=(x,k)=>`<div class="${k}"><i style="${cvs(x)}"></i><div><b>${nm(x)}</b><span>${wd(x)} · ${esc(x.g)}</span></div></div>`;
+const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
+function heroHtml(g,i){const h=hue(g.n);
+return `<div class="hero" id="hero" style="background:linear-gradient(120deg,hsl(${h} 70% 36%),hsl(${(h+50)%360} 60% 18%) 65%,#1b1038)"><div class="ht"><span class="kk">${i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span><div class="hn">${esc(g.n)}</div><div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div><div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}</div>`}
 function car(){if($("q").value||$("pl").value||$("ge").value)return "";
 const t=G.filter(inWeek).sort((a,b)=>(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
-if(!t.length)return "";
-const g=t[0],h=hue(g.n);
-const hero=`<div class="hero" style="background:linear-gradient(120deg,hsl(${h} 70% 42%),hsl(${(h+50)%360} 60% 20%) 65%,#1b1038)"><div class="ht"><span class="kk">Destaque da semana · ${wd(g)}</span><div class="hn">${nm(g)}</div><div class="hm">${esc(g.g)} · ${g.p.join(", ")}${g.s?" · "+esc(g.s):""}</div>${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes</a>`:""}</div>${g.c?`<img class="hp" src="${esc(g.c)}" alt="">`:""}</div>`;
-const side=t.slice(1,4).map(x=>mini(x,"r")).join(""),row=t.slice(4,9).map(x=>mini(x,"c")).join("");
-return `<div class="top">${hero}<div class="side"><div class="lb">Também esta semana</div>${side}</div></div>`+(row?`<div class="lb" style="margin:16px 0 8px">Lançamentos da semana</div><div class="strip">${row}</div>`:"")}
+W=t;if(!t.length)return "";if(sel>=t.length)sel=0;
+return `<div class="top">${heroHtml(t[sel],sel)}<div class="side"><div class="lb">Mais esperados da semana</div>${t.slice(0,4).map((x,i)=>mini(x,"r",i)).join("")}</div></div>`+(t.length>4?`<div class="lb" style="margin:16px 0 8px">Lançamentos da semana</div><div class="strip">${t.slice(4,9).map((x,i)=>mini(x,"c",i+4)).join("")}</div>`:"")}
 function list(){const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
 return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1)}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -173,6 +184,7 @@ $("t1").onclick=()=>{view="l";draw()};$("t2").onclick=()=>{view="c";sem=false;dr
 function fill(){const a=[...new Set([...G,...P].flatMap(g=>g.p))].sort(),b=[...new Set([...G,...P].map(g=>g.g).filter(Boolean))].sort();$("pl").length=1;$("ge").length=1;a.forEach(x=>$("pl").add(new Option(x,x)));b.forEach(x=>$("ge").add(new Option(x,x)))}
 fill();
 fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.jogos&&d.jogos.length)G=d.jogos;if(d.promos&&d.promos.length)P=d.promos;$("demo").style.display="none";if(d.atualizado)$("foot").insertAdjacentText("afterbegin","Atualizado em "+d.atualizado+" · ");fill();draw()}).catch(()=>{});
+$("out").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b||!W.length)return;sel=+b.dataset.i;$("hero").outerHTML=heroHtml(W[sel],sel);document.querySelectorAll(".r").forEach(x=>x.classList.toggle("on",+x.dataset.i==sel));$("hero").scrollIntoView({behavior:"smooth",block:"nearest"})});
 draw();
 </script>
 </body>
