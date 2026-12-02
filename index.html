@@ -306,114 +306,59 @@ select:focus{outline:none;border-color:var(--pur)}
   animation:pop .45s ease both;
 }
 
-/* Painel lateral: Estrela da Semana + Resumo da Semana + Lista da Semana */
-.side-col{display:flex;flex-direction:column;gap:10px;min-width:0}
-.star-box{
+/* Painel lateral: Resumo da Semana + Lista da Semana */
+.side-col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.radar-box{
   position:relative;
   background:
-    radial-gradient(circle at 18% 50%, rgba(214,243,47,.16), transparent 55%),
-    linear-gradient(145deg, rgba(99,91,255,.26), rgba(22,22,32,.96));
-  border:1.5px dashed rgba(214,243,47,.5);
-  border-radius:18px;
-  padding:9px 11px;
-  display:flex;
-  align-items:center;
-  gap:11px;
-}
-.star-thumb-wrap{
-  position:relative;
-  flex:0 0 54px;
-  width:54px;
-  height:70px;
-}
-.star-badge{
-  position:absolute;
-  top:-6px;
-  left:-4px;
-  z-index:2;
-  background:var(--lime);
-  color:#0c0c12;
-  font-size:8.5px;
-  font-weight:800;
-  letter-spacing:.06em;
-  text-transform:uppercase;
-  padding:2px 6px;
-  border-radius:999px;
-  box-shadow:0 2px 6px rgba(0,0,0,.4);
-}
-.star-thumb{
-  width:100%;
-  height:100%;
-  border-radius:11px;
-  border:1.5px solid rgba(59,201,243,.65);
-  object-fit:cover;
-  display:block;
-}
-.star-info{min-width:0;flex:1}
-.star-kicker{
-  font-size:9.5px;
-  font-weight:800;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:var(--lime);
-}
-.star-title{
-  font-family:var(--font-display);
-  font-size:15px;
-  line-height:1.15;
-  color:#fff;
-  margin:2px 0;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-.star-sub{
-  font-size:11.5px;
-  color:var(--mut);
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-
-.radar-box{
-  background:var(--card);
+    radial-gradient(circle at 88% 18%, rgba(59,201,243,.16), transparent 55%),
+    linear-gradient(155deg, rgba(99,91,255,.22), var(--card) 72%);
   border:1.5px solid var(--bd);
-  border-radius:16px;
-  padding:10px 12px;
+  border-radius:22px;
+  padding:14px 16px;
   display:flex;
-  align-items:center;
+  flex-direction:column;
+  gap:8px;
+}
+.radar-kicker{
+  font-size:10.5px;
+  font-weight:800;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--cyan);
+}
+.radar-main{
+  display:flex;
+  align-items:baseline;
   justify-content:space-between;
   gap:10px;
 }
-.radar-left{min-width:0}
 .radar-count{
-  display:inline-block;
-  background:var(--lime);
-  color:#0c0c12;
   font-family:var(--font-display);
-  font-weight:700;
-  font-size:13px;
+  font-size:22px;
   line-height:1.1;
-  padding:4px 10px;
-  border-radius:999px;
+  color:var(--lime);
 }
 .radar-platforms{
-  margin-top:5px;
-  font-size:12px;
+  font-size:12.5px;
   font-weight:700;
   color:var(--tx);
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
+}
+.radar-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  font-size:12px;
+  color:var(--mut);
 }
 .radar-btn{
-  flex:none;
-  border:1px solid rgba(214,243,47,.45);
+  border:1px solid rgba(214,243,47,.4);
   background:rgba(214,243,47,.12);
   color:var(--lime);
   border-radius:999px;
-  padding:6px 11px;
-  font:700 11px/1 var(--font-body);
+  padding:5px 11px;
+  font:700 11.5px/1 var(--font-body);
   cursor:pointer;
   transition:background .15s, color .15s;
 }
@@ -760,25 +705,6 @@ const fw=new Intl.DateTimeFormat("pt-BR",{weekday:"short",day:"numeric",month:"s
 const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
-function starHtml(g){
-  const h=hue(g.n);
-  const art=g.c||g.b;
-  const thumb=art
-    ?`<img class="star-thumb" src="${esc(art)}" alt="Capa de ${esc(g.n)}">`
-    :`<div class="star-thumb" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,hsl(${h} 75% 52%),#161620);font-family:var(--font-display);font-size:18px;color:#fff">${esc(g.n.slice(0,2).toUpperCase())}</div>`;
-  return `<div class="star-box" id="star-box">
-    <div class="star-thumb-wrap">
-      <span class="star-badge">Avatar</span>
-      ${thumb}
-    </div>
-    <div class="star-info">
-      <div class="star-kicker">Estrela da semana</div>
-      <div class="star-title">${esc(g.n)}</div>
-      <div class="star-sub">${esc(g.g)}${g.s?" · "+esc(g.s):""} · ${wd(g)}</div>
-    </div>
-  </div>`;
-}
-
 function radarHtml(weekGames){
   const total=weekGames.length;
   const counts={};
@@ -787,11 +713,15 @@ function radarHtml(weekGames){
   const plText=topPl.length?topPl.map(([k,v])=>`${v} ${esc(k)}`).join(" · "):"Sem plataforma informada";
   const label=total==1?"1 indie chegando":total+" indies chegando";
   return `<div class="radar-box" id="radar">
-    <div class="radar-left">
-      <span class="radar-count">${label}</span>
+    <div class="radar-kicker">Esta semana no radar</div>
+    <div class="radar-main">
+      <div class="radar-count">${label}</div>
       <div class="radar-platforms">${plText}</div>
     </div>
-    <button type="button" class="radar-btn" id="radar-wk">Filtrar semana</button>
+    <div class="radar-foot">
+      <span>Próximos 7 dias</span>
+      <button type="button" class="radar-btn" id="radar-wk">Filtrar semana</button>
+    </div>
   </div>`;
 }
 
@@ -822,7 +752,6 @@ function car(){
   return `<div class="top">
     ${heroHtml(t[sel],sel)}
     <div class="side-col">
-      ${starHtml(t[sel])}
       ${radarHtml(t)}
       <div class="lb">Destaques da semana</div>
       <div class="side">${t.slice(0,3).map((x,i)=>mini(x,"r",i)).join("")}</div>
@@ -928,7 +857,6 @@ $("out").addEventListener("click",e=>{
   if(!b||!W.length)return;
   sel=+b.dataset.i;
   $("hero").outerHTML=heroHtml(W[sel],sel);
-  $("star-box").outerHTML=starHtml(W[sel]);
   document.querySelectorAll(".r").forEach(x=>x.classList.toggle("on",+x.dataset.i==sel));
   $("hero").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
