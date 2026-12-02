@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Radar Indie — lançamentos</title>
+<title>iNDIE Drops! — lançamentos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -66,8 +66,8 @@ body{
   color:#fff;
   font-family:var(--font-display);
   font-weight:700;
-  font-size:20px;
-  letter-spacing:.4px;
+  font-size:21px;
+  letter-spacing:.3px;
   padding:8px 18px 9px;
   border-radius:18px 24px 16px 22px;
   transform:rotate(-2deg);
@@ -186,7 +186,7 @@ select:focus{outline:none;border-color:var(--pur)}
   box-shadow:0 4px 14px rgba(214,243,47,.25);
 }
 
-/* Seção Hero + Mascote/Personagem em destaque */
+/* Seção Hero + Avatar PNG em destaque */
 .top{
   display:grid;
   grid-template-columns:minmax(0, 1.85fr) minmax(270px, 1fr);
@@ -306,32 +306,66 @@ select:focus{outline:none;border-color:var(--pur)}
   animation:pop .45s ease both;
 }
 
-/* Painel lateral: Mascote / Personagem do Destaque + Lista da Semana */
+/* Painel lateral: Mascote / Avatar PNG recortado + Lista da Semana */
 .side-col{display:flex;flex-direction:column;gap:12px;min-width:0}
 .mascot-box{
   position:relative;
-  background:linear-gradient(145deg, rgba(99,91,255,.24), rgba(22,22,32,.96));
+  background:
+    radial-gradient(circle at 24% 50%, rgba(214,243,47,.26), transparent 62%),
+    linear-gradient(145deg, rgba(99,91,255,.32), rgba(22,22,32,.96));
   border:2px dashed rgba(214,243,47,.55);
   border-radius:24px;
-  padding:14px;
+  padding:12px 14px;
   display:flex;
   align-items:center;
-  gap:14px;
-  overflow:hidden;
+  gap:12px;
+  overflow:visible;
 }
-.mascot-frame{
+.mascot-stage{
   position:relative;
-  flex:0 0 82px;
-  width:82px;
-  height:104px;
-  border-radius:18px;
+  flex:0 0 96px;
+  width:96px;
+  height:112px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+}
+.mascot-stage::before{
+  content:"";
+  position:absolute;
+  inset:12px 6px 4px;
+  border-radius:22px 28px 20px 26px;
+  background:var(--pur);
+  transform:rotate(-5deg);
+  box-shadow:0 8px 18px rgba(0,0,0,.45);
+}
+.mascot-png{
+  position:relative;
+  z-index:2;
+  width:106px;
+  height:122px;
+  margin-top:-14px;
+  object-fit:contain;
+  filter:
+    drop-shadow(0 0 2px #fff)
+    drop-shadow(0 0 2px #fff)
+    drop-shadow(0 8px 14px rgba(0,0,0,.65));
+  transition:transform .2s ease;
+}
+.mascot-box:hover .mascot-png{transform:translateY(-3px) scale(1.04) rotate(2deg)}
+.mascot-fallback{
+  position:relative;
+  z-index:2;
+  width:84px;
+  height:102px;
+  border-radius:16px;
   overflow:hidden;
   border:2px solid var(--cyan);
-  background:var(--pur);
+  background:var(--card2);
   transform:rotate(-3deg);
-  box-shadow:0 8px 18px rgba(0,0,0,.4);
+  box-shadow:0 8px 18px rgba(0,0,0,.45);
 }
-.mascot-frame img{
+.mascot-fallback img{
   width:100%;
   height:100%;
   object-fit:cover;
@@ -339,16 +373,18 @@ select:focus{outline:none;border-color:var(--pur)}
 }
 .mascot-badge{
   position:absolute;
-  top:6px;
-  left:6px;
+  top:-4px;
+  left:-4px;
+  z-index:3;
   background:var(--lime);
   color:#0c0c12;
   font-size:9px;
   font-weight:800;
   text-transform:uppercase;
   letter-spacing:.06em;
-  padding:2px 6px;
+  padding:3px 7px;
   border-radius:999px;
+  box-shadow:0 3px 8px rgba(0,0,0,.35);
 }
 .mascot-info{min-width:0;flex:1}
 .mascot-kicker{
@@ -639,7 +675,7 @@ h2::before{
 <header class="topbar">
   <div class="topbar-in">
     <div class="brand-wrap">
-      <div class="brand-blob">RADAR <span>INDIE.</span></div>
+      <div class="brand-blob">iNDIE <span>Drops!</span></div>
       <svg class="doodle-star" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
         <path d="M14 2L17.2 9.8L25.5 10.5L19.1 15.9L21.1 24L14 19.6L6.9 24L8.9 15.9L2.5 10.5L10.8 9.8L14 2Z" fill="currentColor" stroke="#0c0c12" stroke-width="1.5"/>
       </svg>
@@ -707,20 +743,26 @@ const fw=new Intl.DateTimeFormat("pt-BR",{weekday:"short",day:"numeric",month:"s
 const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
+const slugOf=g=>{
+  if(g.l){const m=g.l.match(/\/games\/([^/?#]+)/);if(m)return m[1]}
+  return g.n.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+};
 
 const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 65% 48%),hsl(${(h+55)%360} 65% 28%))`};
 const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
 
 function mascotHtml(g){
   const h=hue(g.n);
+  const pngSrc=g.av||`avatares/${slugOf(g)}.png`;
   const art=g.c||g.b;
-  const imgTag=art
-    ?`<img src="${esc(art)}" alt="Arte de ${esc(g.n)}">`
-    :`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,hsl(${h} 75% 52%),#161620);font-family:var(--font-display);font-size:28px;color:#fff">${esc(g.n.slice(0,2).toUpperCase())}</div>`;
+  const fallback=art
+    ?`<div class="mascot-fallback"><img src="${esc(art)}" alt="Arte de ${esc(g.n)}"></div>`
+    :`<div class="mascot-fallback" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,hsl(${h} 75% 52%),#161620);font-family:var(--font-display);font-size:28px;color:#fff">${esc(g.n.slice(0,2).toUpperCase())}</div>`;
   return `<div class="mascot-box" id="mascot">
-    <div class="mascot-frame">
-      <span class="mascot-badge">Spotlight</span>
-      ${imgTag}
+    <div class="mascot-stage">
+      <span class="mascot-badge">Avatar</span>
+      <img class="mascot-png" src="${esc(pngSrc)}" alt="Personagem de ${esc(g.n)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div style="display:none;width:100%;height:100%;align-items:center;justify-content:center">${fallback}</div>
     </div>
     <div class="mascot-info">
       <div class="mascot-kicker">Estrela da semana</div>
@@ -735,7 +777,7 @@ function heroHtml(g,i){
   return `<div class="hero${g.b?"":" ns"}" id="hero">
     <div class="hbg" style="background:${g.b?`url('${esc(g.b)}') center/cover`:`linear-gradient(125deg,hsl(${h} 75% 38%),#2b1d6e 55%,#0c0c12)`}"></div>
     <div class="ht">
-      <span class="kk">${g.m?"Seleção do Radar":i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span>
+      <span class="kk">${g.m?"Seleção do Drops":i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span>
       <div class="hn">${esc(g.n)}</div>
       <div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div>
       ${g.r?`<div class="hs">${esc(g.r)}</div>`:""}
