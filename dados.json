@@ -1,5 +1,5 @@
 {
- "atualizado": "02/12/2026 13:25",
+ "atualizado": "02/12/2026 13:33",
  "jogos": [
   {
    "n": "Ontos",
@@ -2105,6 +2105,21 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx7lu.jpg"
   },
   {
+   "n": "Hounded",
+   "s": "",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "PS5"
+   ],
+   "g": "Aventura",
+   "h": 5,
+   "l": "https://www.igdb.com/games/hounded",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wua.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx74m.jpg"
+  },
+  {
    "n": "Rain98",
    "s": "C#4R4CT3R",
    "d": "2027",
@@ -2248,22 +2263,6 @@
    "l": "https://www.igdb.com/games/mik",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao9n.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc163de.jpg"
-  },
-  {
-   "n": "Nine Rounds Rapid",
-   "s": "South Westerly Games",
-   "d": "2027",
-   "pr": "t",
-   "p": [
-    "PC",
-    "PS5",
-    "Xbox"
-   ],
-   "g": "Tiro",
-   "h": 5,
-   "l": "https://www.igdb.com/games/nine-rounds-rapid",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak4h.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scleqk.jpg"
   },
   {
    "n": "Once,in Times of Chaos",
