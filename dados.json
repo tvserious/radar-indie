@@ -1,5 +1,5 @@
 {
- "atualizado": "02/12/2026 08:12",
+ "atualizado": "02/12/2026 09:15",
  "jogos": [
   {
    "n": "Ontos",
@@ -5782,18 +5782,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=UgF1pmUVdrVY9a7XfA%2FgitTrGvTcn1%2BVl%2BE8iTGeMrY%3D"
   },
   {
-   "n": "Red Dead Redemption 2",
-   "st": "GreenManGaming",
-   "o": 80,
-   "a": 12.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D"
-  },
-  {
    "n": "Deponia Doomsday",
    "st": "GameBillet",
    "o": 92,
@@ -6034,18 +6022,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D"
   },
   {
-   "n": "Riders Republic",
-   "st": "GreenManGaming",
-   "o": 90,
-   "a": 4.0,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
-  },
-  {
    "n": "Frostpunk",
    "st": "GreenManGaming",
    "o": 85,
@@ -6236,6 +6212,30 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=%2FiWEd8hqhca7NpOLQBxF%2FDtxjJ47bYKpfdkq7ptwrSw%3D"
+  },
+  {
+   "n": "LEGO Star Wars: The Skywalker Saga",
+   "st": "IndieGala",
+   "o": 92,
+   "a": 4.19,
+   "b": 49.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=6%2BpARhSmcpis5oYpbnzvu7DRrpaE4xhaaWpdTFllhtg%3D"
+  },
+  {
+   "n": "The Making of Karateka",
+   "st": "IndieGala",
+   "o": 79,
+   "a": 4.19,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=LyYim4vTJc%2FhDI1o6DGYEx407u6RtXXzacyE0M%2F%2B2ZM%3D"
   }
  ]
 }
