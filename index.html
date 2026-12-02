@@ -77,11 +77,29 @@ h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 .c:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .c .im{width:100%;height:170px;border-radius:0}
 .c .tx{padding:10px}
+.app{display:flex;min-height:100vh}
+.sd{width:248px;flex:none;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--bd);padding:24px 20px;display:flex;flex-direction:column;gap:18px}
+.sd h1{margin:0}
+.sr{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid transparent;border-radius:99px;padding:8px 14px;color:var(--mut);transition:border-color .2s}
+.sr:focus-within{border-color:var(--ac)}
+.sr input{flex:1 1 auto;min-width:0;background:none;border:0;border-radius:0;padding:0;box-shadow:none;color:var(--tx);font:inherit;font-size:14px;outline:none}
+.sd .tabs{display:flex;flex-direction:column;gap:2px;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+.sd .tabs button{text-align:left;background:none;border:0;border-left:2px solid transparent;border-radius:0;color:var(--mut);font:inherit;font-weight:600;padding:8px 12px;cursor:pointer;transition:color .2s,background .2s}
+.sd .tabs button:hover{color:var(--tx)}
+.sd .tabs button.on{color:var(--tx);border-left-color:var(--ac);background:rgba(76,201,240,.08)}
+.sd .flt{display:flex;flex-direction:column;gap:8px;margin:0}
+.sd .flt select,.sd .flt .wk{width:100%;text-align:left;background:var(--card);color:var(--mut);border:1px solid transparent;border-radius:99px;padding:8px 14px;font:inherit;font-size:13px;box-shadow:none;cursor:pointer;transition:color .2s,border-color .2s}
+.sd .flt select:hover,.sd .flt .wk:hover{color:var(--tx)}
+.sd .flt select:focus,.sd .flt .wk:focus-visible{outline:none;border-color:var(--ac)}
+.sd .flt .wk.on{background:var(--ac);color:#0f1724;font-weight:600;border-color:var(--ac)}
+.sd .upd{margin:auto 0 0;font-size:12px;line-height:1.4;color:var(--mut)}
+.mn{flex:1;min-width:0;max-width:1180px;padding:28px 32px 48px}
+@media(max-width:820px){.app{flex-direction:column}.sd{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--bd);padding:16px;gap:12px}.sd .tabs{flex-direction:row;gap:16px;overflow-x:auto}.sd .tabs button{border-left:0;border-bottom:2px solid transparent;padding:6px 2px}.sd .tabs button.on{border-bottom-color:var(--ac);background:none}.sd .flt{flex-direction:row;flex-wrap:wrap}.sd .flt select,.sd .flt .wk{width:auto}.sd .upd{margin:0}.mn{padding:16px}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
 @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:translateX(18px) scale(.94)}to{opacity:1;transform:none}}
-@media(max-width:760px){.top{flex-direction:column}.hero{flex-direction:column;align-items:flex-start;min-height:0}.hp{align-self:flex-start;height:160px}.hero::before{background:linear-gradient(0deg,rgba(11,18,32,.95) 0%,rgba(11,18,32,.82) 60%,rgba(11,18,32,.55) 100%)}}
+@media(max-width:1000px){.top{flex-direction:column}.hero{flex-direction:column;align-items:flex-start;min-height:0}.hp{align-self:flex-start;height:160px}.hero::before{background:linear-gradient(0deg,rgba(11,18,32,.95) 0%,rgba(11,18,32,.82) 60%,rgba(11,18,32,.55) 100%)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .off{flex:0 0 64px;height:84px;border-radius:8px;background:#15803d;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
 .pr{display:flex;gap:8px;align-items:baseline;margin:2px 0}
@@ -95,19 +113,23 @@ h1{font-size:22px;font-weight:800;letter-spacing:.5px}h1 span{color:var(--ac)}
 </style>
 </head>
 <body>
-<div class="w">
+<div class="app">
+<aside class="sd">
 <h1>RADAR<span> INDIE</span></h1>
-<p class="sub">Próximos lançamentos de jogos indie e as melhores promoções do momento.</p>
-<div class="demo" id="demo">Mostrando dados de exemplo. Assim que o robô rodar pela primeira vez, os jogos e promoções reais aparecem aqui.</div>
-<div class="bar">
-<input id="q" type="search" placeholder="Buscar jogo ou estúdio…">
-<select id="pl"><option value="">Todas as plataformas</option></select>
-<select id="ge"><option value="">Todos os gêneros</option></select>
+<label class="sr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar…" aria-label="Buscar jogo ou estúdio"></label>
+<nav class="tabs" aria-label="Seções"><button id="t1" class="on">Lançamentos</button><button id="t2">Calendário</button><button id="t3">Promoções</button></nav>
+<div class="lb">Filtros</div>
+<div class="flt">
 <button id="wk" class="wk">Esta semana</button>
-<div class="tabs"><button id="t1" class="on">Lista</button><button id="t2">Calendário</button><button id="t3">Promoções</button></div>
+<select id="pl" aria-label="Plataforma"><option value="">Todas as plataformas</option></select>
+<select id="ge" aria-label="Gênero"><option value="">Todos os gêneros</option></select>
 </div>
+<p class="upd" id="foot">Dados de jogos: IGDB.com · Promoções: CheapShark (preços em dólar)</p>
+</aside>
+<main class="mn">
+<div class="demo" id="demo">Mostrando dados de exemplo. Assim que o robô rodar pela primeira vez, os jogos e promoções reais aparecem aqui.</div>
 <div id="out"></div>
-<p class="sub" id="foot" style="margin-top:32px;font-size:13px">Dados de jogos: IGDB.com · Promoções: CheapShark (preços em dólar)</p>
+</main>
 </div>
 <script>
 let G=[
