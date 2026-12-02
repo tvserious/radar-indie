@@ -306,107 +306,63 @@ select:focus{outline:none;border-color:var(--pur)}
   animation:pop .45s ease both;
 }
 
-/* Painel lateral: Mascote / Avatar PNG recortado + Lista da Semana */
+/* Painel lateral: Resumo da Semana + Lista da Semana */
 .side-col{display:flex;flex-direction:column;gap:12px;min-width:0}
-.mascot-box{
+.radar-box{
   position:relative;
   background:
-    radial-gradient(circle at 24% 50%, rgba(214,243,47,.26), transparent 62%),
-    linear-gradient(145deg, rgba(99,91,255,.32), rgba(22,22,32,.96));
-  border:2px dashed rgba(214,243,47,.55);
-  border-radius:24px;
-  padding:12px 14px;
+    radial-gradient(circle at 88% 18%, rgba(59,201,243,.16), transparent 55%),
+    linear-gradient(155deg, rgba(99,91,255,.22), var(--card) 72%);
+  border:1.5px solid var(--bd);
+  border-radius:22px;
+  padding:14px 16px;
   display:flex;
-  align-items:center;
-  gap:12px;
-  overflow:visible;
+  flex-direction:column;
+  gap:8px;
 }
-.mascot-stage{
-  position:relative;
-  flex:0 0 96px;
-  width:96px;
-  height:112px;
+.radar-kicker{
+  font-size:10.5px;
+  font-weight:800;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--cyan);
+}
+.radar-main{
   display:flex;
-  align-items:flex-end;
-  justify-content:center;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:10px;
 }
-.mascot-stage::before{
-  content:"";
-  position:absolute;
-  inset:12px 6px 4px;
-  border-radius:22px 28px 20px 26px;
-  background:var(--pur);
-  transform:rotate(-5deg);
-  box-shadow:0 8px 18px rgba(0,0,0,.45);
-}
-.mascot-png{
-  position:relative;
-  z-index:2;
-  width:106px;
-  height:122px;
-  margin-top:-14px;
-  object-fit:contain;
-  filter:
-    drop-shadow(0 0 2px #fff)
-    drop-shadow(0 0 2px #fff)
-    drop-shadow(0 8px 14px rgba(0,0,0,.65));
-  transition:transform .2s ease;
-}
-.mascot-box:hover .mascot-png{transform:translateY(-3px) scale(1.04) rotate(2deg)}
-.mascot-fallback{
-  position:relative;
-  z-index:2;
-  width:84px;
-  height:102px;
-  border-radius:16px;
-  overflow:hidden;
-  border:2px solid var(--cyan);
-  background:var(--card2);
-  transform:rotate(-3deg);
-  box-shadow:0 8px 18px rgba(0,0,0,.45);
-}
-.mascot-fallback img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-.mascot-badge{
-  position:absolute;
-  top:-4px;
-  left:-4px;
-  z-index:3;
-  background:var(--lime);
-  color:#0c0c12;
-  font-size:9px;
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  padding:3px 7px;
-  border-radius:999px;
-  box-shadow:0 3px 8px rgba(0,0,0,.35);
-}
-.mascot-info{min-width:0;flex:1}
-.mascot-kicker{
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:.12em;
-  text-transform:uppercase;
+.radar-count{
+  font-family:var(--font-display);
+  font-size:22px;
+  line-height:1.1;
   color:var(--lime);
 }
-.mascot-title{
-  font-family:var(--font-display);
-  font-size:17px;
-  line-height:1.15;
-  margin:3px 0;
-  color:#fff;
+.radar-platforms{
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--tx);
 }
-.mascot-sub{
+.radar-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
   font-size:12px;
   color:var(--mut);
-  line-height:1.35;
 }
-
+.radar-btn{
+  border:1px solid rgba(214,243,47,.4);
+  background:rgba(214,243,47,.12);
+  color:var(--lime);
+  border-radius:999px;
+  padding:5px 11px;
+  font:700 11.5px/1 var(--font-body);
+  cursor:pointer;
+  transition:background .15s, color .15s;
+}
+.radar-btn:hover{background:var(--lime);color:#0c0c12}
 .lb{
   display:flex;
   align-items:center;
@@ -749,31 +705,22 @@ const fw=new Intl.DateTimeFormat("pt-BR",{weekday:"short",day:"numeric",month:"s
 const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
-const slugOf=g=>{
-  if(g.l){const m=g.l.match(/\/games\/([^/?#]+)/);if(m)return m[1]}
-  return g.n.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-};
-
-const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 65% 48%),hsl(${(h+55)%360} 65% 28%))`};
-const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
-
-function mascotHtml(g){
-  const h=hue(g.n);
-  const pngSrc=g.av||`avatares/${slugOf(g)}.png`;
-  const art=g.c||g.b;
-  const fallback=art
-    ?`<div class="mascot-fallback"><img src="${esc(art)}" alt="Arte de ${esc(g.n)}"></div>`
-    :`<div class="mascot-fallback" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,hsl(${h} 75% 52%),#161620);font-family:var(--font-display);font-size:28px;color:#fff">${esc(g.n.slice(0,2).toUpperCase())}</div>`;
-  return `<div class="mascot-box" id="mascot">
-    <div class="mascot-stage">
-      <span class="mascot-badge">Avatar</span>
-      <img class="mascot-png" src="${esc(pngSrc)}" alt="Personagem de ${esc(g.n)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div style="display:none;width:100%;height:100%;align-items:center;justify-content:center">${fallback}</div>
+function radarHtml(weekGames){
+  const total=weekGames.length;
+  const counts={};
+  weekGames.forEach(g=>(g.p||[]).forEach(p=>{counts[p]=(counts[p]||0)+1}));
+  const topPl=Object.entries(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
+  const plText=topPl.length?topPl.map(([k,v])=>`${v} ${esc(k)}`).join(" · "):"Sem plataforma informada";
+  const label=total==1?"1 indie chegando":total+" indies chegando";
+  return `<div class="radar-box" id="radar">
+    <div class="radar-kicker">Esta semana no radar</div>
+    <div class="radar-main">
+      <div class="radar-count">${label}</div>
+      <div class="radar-platforms">${plText}</div>
     </div>
-    <div class="mascot-info">
-      <div class="mascot-kicker">Estrela da semana</div>
-      <div class="mascot-title">${esc(g.n)}</div>
-      <div class="mascot-sub">${esc(g.g)}${g.s?" · "+esc(g.s):""} · ${wd(g)}</div>
+    <div class="radar-foot">
+      <span>Próximos 7 dias</span>
+      <button type="button" class="radar-btn" id="radar-wk">Filtrar semana</button>
     </div>
   </div>`;
 }
@@ -805,7 +752,7 @@ function car(){
   return `<div class="top">
     ${heroHtml(t[sel],sel)}
     <div class="side-col">
-      ${mascotHtml(t[sel])}
+      ${radarHtml(t)}
       <div class="lb">Destaques da semana</div>
       <div class="side">${t.slice(0,3).map((x,i)=>mini(x,"r",i)).join("")}</div>
     </div>
@@ -905,11 +852,11 @@ fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()
 }).catch(()=>{});
 
 $("out").addEventListener("click",e=>{
+  if(e.target.closest("#radar-wk")){sem=!sem;if(sem)view="l";draw();return}
   const b=e.target.closest("[data-i]");
   if(!b||!W.length)return;
   sel=+b.dataset.i;
   $("hero").outerHTML=heroHtml(W[sel],sel);
-  $("mascot").outerHTML=mascotHtml(W[sel]);
   document.querySelectorAll(".r").forEach(x=>x.classList.toggle("on",+x.dataset.i==sel));
   $("hero").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
