@@ -697,6 +697,12 @@ h2::before{
       <input id="q" type="search" placeholder="Buscar jogo ou estúdio…" aria-label="Buscar jogo ou estúdio">
     </label>
     <button id="wk" class="wk">Esta semana</button>
+    <select id="pr" aria-label="Precisão da data">
+      <option value="">Qualquer data</option>
+      <option value="d">Dia exato</option>
+      <option value="m">Mês previsto</option>
+      <option value="t">Só ano / Sem dia</option>
+    </select>
     <select id="pl" aria-label="Plataforma"><option value="">Todas as plataformas</option></select>
     <select id="ge" aria-label="Gênero"><option value="">Todos os gêneros</option></select>
   </div>
@@ -790,7 +796,7 @@ function heroHtml(g,i){
 }
 
 function car(){
-  if($("q").value||$("pl").value||$("ge").value)return "";
+  if($("q").value||$("pl").value||$("ge").value||$("pr").value)return "";
   const t=G.filter(inWeek).sort((a,b)=>(a.m||999)-(b.m||999)||(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
   W=t;
   if(!t.length)return "";
@@ -807,8 +813,8 @@ function car(){
 }
 
 function list(){
-  const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
-  return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1);
+  const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value,pr=$("pr").value;
+  return G.filter(g=>(!q||(g.n+" "+g.s).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!pr||g.pr==pr)&&(!sem||inWeek(g))).sort((a,b)=>sk(a)<sk(b)?-1:1);
 }
 
 function card(g){
@@ -876,7 +882,7 @@ function draw(){
   if(view=="c"){$("pv").onclick=()=>{cm--;if(cm<0){cm=11;cy--}draw()};$("nx").onclick=()=>{cm++;if(cm>11){cm=0;cy++}draw()}}
 }
 
-["q","pl","ge"].forEach(i=>$(i).addEventListener("input",draw));
+["q","pl","ge","pr"].forEach(i=>$(i).addEventListener("input",draw));
 $("t1").onclick=()=>{view="l";draw()};
 $("t2").onclick=()=>{view="c";sem=false;draw()};
 $("t3").onclick=()=>{view="p";sem=false;draw()};
