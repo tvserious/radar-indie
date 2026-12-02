@@ -1,5 +1,5 @@
 {
- "atualizado": "02/12/2026 12:05",
+ "atualizado": "02/12/2026 13:25",
  "jogos": [
   {
    "n": "Ontos",
@@ -2266,6 +2266,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scleqk.jpg"
   },
   {
+   "n": "Once,in Times of Chaos",
+   "s": "GREAT FISH INTERACTIVE",
+   "d": "2026-12-02",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/once-in-times-of-chaos",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ql1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scckyp.jpg"
+  },
+  {
    "n": "The BridgeMaster",
    "s": "",
    "d": "2026-12-02",
@@ -2558,7 +2572,7 @@
    "p": [
     "PC"
    ],
-   "g": "Estratégia",
+   "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/system-21",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs80.jpg",
@@ -2818,7 +2832,7 @@
   },
   {
    "n": "Outlier",
-   "s": "",
+   "s": "PepperTuna",
    "d": "2026-12-02",
    "pr": "d",
    "p": [
@@ -2873,6 +2887,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ums.jpg"
   },
   {
+   "n": "SuperReap",
+   "s": "ZoomGames Studio",
+   "d": "2026-12-02",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Indie",
+   "h": 0,
+   "l": "https://www.igdb.com/games/superreap",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codj1h.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w4i.jpg"
+  },
+  {
    "n": "Pistara",
    "s": "Sebastian Imvinkelried",
    "d": "2026-12-02",
@@ -2894,7 +2922,7 @@
    "p": [
     "PC"
    ],
-   "g": "RPG",
+   "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/cecilia",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpji.jpg",
@@ -2908,7 +2936,7 @@
    "p": [
     "PC"
    ],
-   "g": "Simulação",
+   "g": "Puzzle",
    "h": 0,
    "l": "https://www.igdb.com/games/little-st-files-mayhem",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtqj.jpg",
