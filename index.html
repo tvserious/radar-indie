@@ -42,7 +42,6 @@ body{
   overflow-x:hidden;
 }
 
-/* Topo estilo referência */
 .topbar{
   position:sticky;
   top:0;
@@ -103,7 +102,6 @@ body{
   box-shadow:0 4px 14px rgba(214,243,47,.28);
 }
 
-/* Container principal */
 .w{max-width:1180px;margin:0 auto;padding:20px 20px 64px}
 .demo{
   background:linear-gradient(90deg, rgba(99,91,255,.18), rgba(59,201,243,.14));
@@ -123,7 +121,6 @@ body{
   font-size:15px;
 }
 
-/* Barra de busca e filtros em pílula */
 .bar{
   display:flex;
   flex-wrap:wrap;
@@ -186,7 +183,7 @@ select:focus{outline:none;border-color:var(--pur)}
   box-shadow:0 4px 14px rgba(214,243,47,.25);
 }
 
-/* Seção Hero + Avatar PNG em destaque */
+/* Seção Hero + Painel lateral */
 .top{
   display:grid;
   grid-template-columns:minmax(0, 1.85fr) minmax(270px, 1fr);
@@ -418,6 +415,7 @@ select:focus{outline:none;border-color:var(--pur)}
   transition:background .15s, color .15s;
 }
 .radar-btn:hover{background:var(--lime);color:#0c0c12}
+
 .lb{
   display:flex;
   align-items:center;
@@ -458,7 +456,6 @@ select:focus{outline:none;border-color:var(--pur)}
 .tx b{display:block;font-size:14px;font-weight:700}
 .tx em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
 
-/* Faixa horizontal "Featured / Lançamentos da semana" */
 .strip{
   display:flex;
   gap:12px;
@@ -488,7 +485,6 @@ select:focus{outline:none;border-color:var(--pur)}
 .c .im{width:100%;height:175px;border-radius:0}
 .c .tx{padding:10px 12px 12px}
 
-/* Cabeçalhos e grids */
 h2{
   font-family:var(--font-display);
   font-size:20px;
@@ -554,7 +550,6 @@ h2::before{
   text-align:center;
 }
 
-/* Calendário */
 .nav{
   display:flex;
   align-items:center;
@@ -607,7 +602,6 @@ h2::before{
   font-weight:600;
 }
 
-/* Promoções */
 .off{
   flex:0 0 68px;
   height:90px;
@@ -642,7 +636,6 @@ h2::before{
   border-color:var(--lime);
 }
 
-/* Rodapé */
 .foot{
   margin-top:36px;
   padding-top:18px;
@@ -760,6 +753,10 @@ const fw=new Intl.DateTimeFormat("pt-BR",{weekday:"short",day:"numeric",month:"s
 const wd=g=>fw.format(new Date(g.d+"T00:00:00Z")).replace(/\./g,"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)}</a>`:esc(g.n);
+
+const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 65% 48%),hsl(${(h+55)%360} 65% 28%))`};
+const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
+
 function starHtml(g){
   const h=hue(g.n);
   const art=g.c||g.b;
