@@ -186,7 +186,7 @@ select:focus{outline:none;border-color:var(--pur)}
 /* Seção Hero + Painel lateral */
 .top{
   display:grid;
-  grid-template-columns:minmax(0, 1.85fr) minmax(270px, 1fr);
+  grid-template-columns:minmax(0, 1.95fr) minmax(290px, 1fr);
   gap:18px;
   margin:6px 0 14px;
   align-items:stretch;
@@ -196,11 +196,12 @@ select:focus{outline:none;border-color:var(--pur)}
   isolation:isolate;
   overflow:hidden;
   border-radius:26px;
-  min-height:310px;
-  padding:26px;
+  min-height:460px;
+  padding:28px;
   display:flex;
-  gap:20px;
-  align-items:flex-end;
+  gap:24px;
+  align-items:stretch;
+  justify-content:space-between;
   background:#121124;
   border:2px solid var(--bd);
   box-shadow:0 14px 34px rgba(0,0,0,.45);
@@ -218,20 +219,24 @@ select:focus{outline:none;border-color:var(--pur)}
   inset:0;
   z-index:1;
   background:
-    linear-gradient(95deg, rgba(12,12,18,.96) 0%, rgba(12,12,18,.84) 52%, rgba(12,12,18,.38) 100%),
-    linear-gradient(0deg, rgba(12,12,18,.85) 0%, rgba(12,12,18,0) 60%);
+    linear-gradient(90deg, rgba(12,12,18,.94) 0%, rgba(12,12,18,.78) 54%, rgba(12,12,18,.32) 100%),
+    linear-gradient(0deg, rgba(12,12,18,.88) 0%, rgba(12,12,18,0) 65%);
 }
 .ns::before{display:none}
 .ht,.hp{position:relative;z-index:2}
 .ht{
   display:flex;
   flex-direction:column;
-  gap:8px;
+  justify-content:space-between;
+  gap:10px;
   min-width:0;
   flex:1;
   color:#fff;
   text-shadow:0 2px 6px rgba(0,0,0,.55);
 }
+.ht-top{display:flex;flex-direction:column;gap:8px}
+.ht-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:4px}
+.ht-plats{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .kk{
   display:inline-flex;
   align-items:center;
@@ -243,63 +248,75 @@ select:focus{outline:none;border-color:var(--pur)}
   letter-spacing:.12em;
   font-weight:800;
   text-transform:uppercase;
-  padding:5px 12px;
+  padding:6px 13px;
   border-radius:999px;
 }
 .hn{
   font-family:var(--font-display);
-  font-size:36px;
+  font-size:40px;
   font-weight:700;
   line-height:1.03;
   letter-spacing:-.4px;
 }
-.hm{font-size:14px;color:#dcdcf0;font-weight:600}
+.hm{font-size:15px;color:#dcdcf0;font-weight:600}
 .hs{
   font-size:14px;
-  line-height:1.45;
-  max-width:54ch;
-  color:#e8e8f8;
+  line-height:1.5;
+  max-width:46ch;
+  color:#ececf8;
   display:-webkit-box;
-  -webkit-line-clamp:3;
+  -webkit-line-clamp:4;
   -webkit-box-orient:vertical;
   overflow:hidden;
 }
+.h-follow{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:13.5px;
+  font-weight:700;
+  color:#fff;
+  padding:6px 12px;
+  border-radius:12px;
+  background:rgba(12,12,18,.58);
+  border:1px solid rgba(255,255,255,.16);
+}
 .tg{
   display:inline-block;
-  font-size:11px;
+  font-size:12px;
   font-weight:700;
-  background:rgba(12,12,18,.65);
-  border:1px solid rgba(255,255,255,.35);
+  background:rgba(20,20,34,.82);
+  border:1.5px solid rgba(110,104,255,.55);
   border-radius:999px;
-  padding:3px 10px;
-  margin:2px 6px 2px 0;
-  color:var(--cyan);
+  padding:5px 14px;
+  color:#eef0ff;
+  text-shadow:none;
 }
 .bt{
-  align-self:flex-start;
-  margin-top:4px;
-  background:var(--lime);
-  color:#0c0c12;
-  font-weight:800;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--card);
+  color:#fff;
+  border:1.5px solid rgba(110,104,255,.75);
+  font-weight:700;
   font-size:13px;
   text-decoration:none;
   text-shadow:none;
-  border-radius:999px;
-  padding:10px 20px;
-  box-shadow:0 4px 0 #8ea312;
-  transition:transform .15s, box-shadow .15s;
+  border-radius:12px;
+  padding:8px 14px;
+  transition:transform .15s, border-color .15s, background .15s;
 }
-.bt:hover{transform:translateY(-2px);box-shadow:0 6px 0 #8ea312}
+.bt:hover{transform:translateY(-2px);border-color:var(--lime);background:var(--card2)}
 .hp{
-  width:146px;
-  height:204px;
+  width:210px;
+  height:310px;
   object-fit:cover;
-  border-radius:16px;
-  border:3px solid var(--lime);
-  box-shadow:0 10px 24px rgba(0,0,0,.6);
+  border-radius:20px;
+  border:2px solid rgba(214,243,47,.82);
+  box-shadow:0 14px 28px rgba(0,0,0,.65);
   align-self:center;
   flex:none;
-  transform:rotate(2deg);
   animation:pop .45s ease both;
 }
 
@@ -432,15 +449,15 @@ select:focus{outline:none;border-color:var(--pur)}
   height:1px;
   background:linear-gradient(90deg, var(--bd), transparent);
 }
-.side{display:flex;flex-direction:column;gap:8px;min-width:0}
+.side{display:flex;flex-direction:column;gap:6px;min-width:0}
 .r{
   display:flex;
   gap:10px;
   align-items:center;
   background:var(--card);
-  border:2px solid var(--bd);
-  border-radius:16px;
-  padding:8px;
+  border:1.5px solid var(--bd);
+  border-radius:14px;
+  padding:6px 8px;
   width:100%;
   font:inherit;
   color:inherit;
@@ -448,10 +465,10 @@ select:focus{outline:none;border-color:var(--pur)}
   cursor:pointer;
   transition:transform .16s, border-color .16s, background .16s;
 }
-.r:hover{transform:translateX(4px);background:var(--card2);border-color:var(--pur)}
+.r:hover{transform:translateX(3px);background:var(--card2);border-color:var(--pur)}
 .r.on{border-color:var(--lime);background:var(--card2)}
-.im{display:block;flex:none;border-radius:10px;object-fit:cover}
-.r .im{width:46px;height:60px}
+.im{display:block;flex:none;border-radius:8px;object-fit:cover}
+.r .im{width:38px;height:46px}
 .tx{display:block;min-width:0}
 .tx b{display:block;font-size:14px;font-weight:700}
 .tx em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
@@ -797,13 +814,19 @@ function heroHtml(g,i){
   return `<div class="hero${g.b?"":" ns"}" id="hero">
     <div class="hbg" style="background:${g.b?`url('${esc(g.b)}') center/cover`:`linear-gradient(125deg,hsl(${h} 75% 38%),#2b1d6e 55%,#0c0c12)`}"></div>
     <div class="ht">
-      <span class="kk">${g.m?"Seleção do Drops":i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span>
-      <div class="hn">${esc(g.n)}</div>
-      <div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div>
-      ${g.r?`<div class="hs">${esc(g.r)}</div>`:""}
-      <div>${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>
-      ${g.h>0?`<div class="hm">🔥 ${g.h} seguindo</div>`:""}
-      ${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes ↗</a>`:""}
+      <div class="ht-top">
+        <span class="kk">${g.m?"Seleção do Drops":i==0?"Destaque da semana":"#"+(i+1)+" da semana"} · ${wd(g)}</span>
+        <div class="hn">${esc(g.n)}</div>
+        <div class="hm">${esc(g.g)}${g.s?" · "+esc(g.s):""}</div>
+        ${g.r?`<div class="hs">${esc(g.r)}</div>`:""}
+      </div>
+      <div>
+        <div class="ht-actions">
+          ${g.h>0?`<span class="h-follow">🔥 ${g.h} seguindo</span>`:""}
+          ${g.l?`<a class="bt" href="${esc(g.l)}" target="_blank" rel="noopener">Ver detalhes ↗</a>`:""}
+        </div>
+        <div class="ht-plats">${g.p.map(x=>`<span class="tg">${x}</span>`).join("")}</div>
+      </div>
     </div>
     ${g.c?`<img class="hp" src="${esc(g.c)}" alt="Capa de ${esc(g.n)}">`:""}
   </div>`;
@@ -822,9 +845,9 @@ function car(){
       ${starHtml(t[sel])}
       ${radarHtml(t)}
       <div class="lb">Destaques da semana</div>
-      <div class="side">${t.slice(0,3).map((x,i)=>mini(x,"r",i)).join("")}</div>
+      <div class="side">${t.slice(0,5).map((x,i)=>mini(x,"r",i)).join("")}</div>
     </div>
-  </div>`+(t.length>3?`<div class="lb" style="margin:18px 0 10px">Mais lançamentos da semana</div><div class="strip">${t.slice(3,9).map((x,i)=>mini(x,"c",i+3)).join("")}</div>`:"");
+  </div>`+(t.length>5?`<div class="lb" style="margin:18px 0 10px">Mais lançamentos da semana</div><div class="strip">${t.slice(5,11).map((x,i)=>mini(x,"c",i+5)).join("")}</div>`:"");
 }
 
 function list(){
