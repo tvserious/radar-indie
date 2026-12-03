@@ -1,5 +1,5 @@
 {
- "atualizado": "03/12/2026 08:47",
+ "atualizado": "03/12/2026 13:58",
  "jogos": [
   {
    "n": "Ontos",
@@ -2351,18 +2351,18 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ipx.jpg"
   },
   {
-   "n": "Alex's Sketchbook World",
-   "s": "Nociyue",
+   "n": "Phantom Demon Siege",
+   "s": "",
    "d": "2026-12-03",
    "pr": "d",
    "p": [
     "PC"
    ],
-   "g": "RPG",
+   "g": "Aventura",
    "h": 0,
-   "l": "https://www.igdb.com/games/alexs-sketchbook-world",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8cb.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scye5f.jpg"
+   "l": "https://www.igdb.com/games/phantom-demon-siege",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9utj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scwylu.jpg"
   },
   {
    "n": "While 1:",
@@ -2817,7 +2817,7 @@
    "g": "Tiro",
    "h": 0,
    "l": "https://www.igdb.com/games/clanker-town",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codsyk.jpg",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codufe.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16z9d.jpg"
   },
   {
@@ -5144,6 +5144,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc170nr.jpg"
   },
   {
+   "n": "Boxing Tycoon",
+   "s": "BLLN Sports Group",
+   "d": "2026-12-10",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/boxing-tycoon",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codudm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc171bl.jpg"
+  },
+  {
    "n": "Nildigo",
    "s": "",
    "d": "2026-12-11",
@@ -5678,7 +5692,7 @@
   {
    "n": "Emery Hearts",
    "s": "",
-   "d": "2026-11-05",
+   "d": "2026-12-01",
    "pr": "d",
    "p": [
     "PC"
@@ -5734,6 +5748,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=AE1SSJsAC4SfqWZl4NkWvCnGISViADzKeyZ1I%2BSxTjQ%3D"
+  },
+  {
+   "n": "Crypt of the NecroDancer",
+   "st": "GOG",
+   "o": 90,
+   "a": 1.49,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=lrsvf%2FpbbYaIY8jJEYIhYFdVRbdB5rFU2iYWQIWABzM%3D"
   },
   {
    "n": "Valfaris",
@@ -5844,18 +5870,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=QnI79INhhm9MhS53%2FNxMNfNg8JM3elW4u1MH5W9VnTg%3D"
   },
   {
-   "n": "Red Dead Redemption 2",
-   "st": "GreenManGaming",
-   "o": 80,
-   "a": 12.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D"
-  },
-  {
    "n": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
    "st": "GameBillet",
    "o": 92,
@@ -5902,6 +5916,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=zsLS12Zpa4XbQ4DMKcC6ZGnMlV0o%2Bik4dQM168QrJsM%3D"
+  },
+  {
+   "n": "Project Warlock",
+   "st": "GOG",
+   "o": 90,
+   "a": 1.19,
+   "b": 12.0,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=ovurt5p6ku7JUArBsiIVHJh7wySxOufXNpC4J%2FEqt5s%3D"
   },
   {
    "n": "Aces and Adventures",
@@ -6012,6 +6038,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=SRc43gRI3YkjvxefP7tc7cwPxZaYOi7HgIHjbkvh8ws%3D"
   },
   {
+   "n": "Darkest Dungeon",
+   "st": "GOG",
+   "o": 85,
+   "a": 3.75,
+   "b": 24.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=JnBk4IX0s6mlqcMiPeMtFu5apzwU3Lwk%2BEqWvDRVALA%3D"
+  },
+  {
    "n": "Blasphemous",
    "st": "GOG",
    "o": 90,
@@ -6084,6 +6122,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=Wa5qiz7qG5nJuDKq5uViAywtw8kcM95uODQ96RKRb3Q%3D"
   },
   {
+   "n": "Reventure",
+   "st": "GOG",
+   "o": 83,
+   "a": 0.85,
+   "b": 4.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=ggMIyHCV2Tn%2BBGfzxRFGuVfYoB05kJFK59M7BnvvLX4%3D"
+  },
+  {
    "n": "Riders Republic",
    "st": "GreenManGaming",
    "o": 90,
@@ -6130,6 +6180,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=7EgDuYEpeX%2FQrsHxboZyor%2Fb4Nv5cjoEN8MSVZzMJIU%3D"
+  },
+  {
+   "n": "Owlboy",
+   "st": "GOG",
+   "o": 80,
+   "a": 3.99,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=wlO0uj%2BpR6NCBe9ttU75cemk%2FAiOvUkn0qYXP0graT8%3D"
   },
   {
    "n": "Edna and Harvey: Harvey's New Eyes",
@@ -6382,54 +6444,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=ogynl0kj03EmwHo888MPU9fz%2BghNDZ8AuJl6BVzonUc%3D"
-  },
-  {
-   "n": "Sherlock Holmes: Crimes and Punishments",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.99,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=OAQUg%2BEUSa12yQ4l1fQHIxcmFosoe4kMs56lo%2F8Ihgw%3D"
-  },
-  {
-   "n": "Beyond: Two Souls",
-   "st": "WinGameStore",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=Gh1iZn6voDK1O0nMXqVmXaEw4cLI%2FRBdO00UldzaEgo%3D"
-  },
-  {
-   "n": "Full Metal Furies",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=9aJ9UjjMnXoHtJv0mJo4jE2nw8YSK%2BaievwDOenqlyE%3D"
-  },
-  {
-   "n": "Pumpkin Jack",
-   "st": "Steam",
-   "o": 93,
-   "a": 2.09,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=541etrrm0EjvykMP1tVHfk1xno%2FAAftiaKsLTSkMmXk%3D"
   }
  ]
 }
