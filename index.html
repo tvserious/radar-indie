@@ -6,27 +6,24 @@
 <title>RADAR INDIE — lançamentos e promoções</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
   color-scheme:dark;
-  --bg:#0d0e13;
-  --card:#161822;
-  --card2:#1e2130;
-  --tx:#f5f6fa;
-  --mut:#9ca3af;
-  --bd:#2a2d3d;
-  --pur:#6d3df2;
-  --blue:#2563eb;
-  --orange:#f97316;
-  --lime:#d9f938;
+  --bg:#0d0c11;
+  --surface:#16151c;
+  --surface2:#1e1c26;
+  --tx:#f5f5f7;
+  --mut:#9896a3;
+  --bd:#272532;
+  --pur:#5835c8;
+  --pur-hi:#6d44ee;
+  --pink:#e11d48;
   --cyan:#38bdf8;
-  --pink:#ec4899;
-  --font-marker:"Permanent Marker",cursive,sans-serif;
-  --font-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
@@ -34,125 +31,133 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--tx);
-  font:500 15px/1.45 var(--font-body);
+  font:500 14.5px/1.45 var(--font);
   overflow-x:hidden;
 }
 
-/* Formas geométricas cartoon ao fundo */
-.bg-blobs{
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-  overflow:hidden;
-}
-.blob-pur{
-  position:absolute;
-  top:-90px;
-  left:-70px;
-  width:360px;
-  height:310px;
-  background:var(--pur);
-  border-radius:42% 58% 63% 37% / 44% 48% 52% 56%;
-  transform:rotate(-8deg);
-}
-.blob-blue{
-  position:absolute;
-  top:420px;
-  left:-95px;
-  width:230px;
-  height:230px;
-  background:var(--blue);
-  border-radius:50%;
-}
-.blob-orange{
-  position:absolute;
-  top:210px;
-  right:-85px;
-  width:210px;
-  height:240px;
-  background:var(--orange);
-  border-radius:55% 45% 40% 60% / 50% 60% 40% 50%;
-}
-
-/* Cabeçalho */
+/* Barra superior estilo vitrine gamer (inspirada na referência) */
 .topbar{
-  position:relative;
-  z-index:20;
-  max-width:1120px;
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:var(--pur);
+  box-shadow:0 6px 24px rgba(0,0,0,.45);
+}
+.topbar-in{
+  max-width:1160px;
   margin:0 auto;
-  padding:22px 24px 10px;
+  padding:11px 20px;
   display:flex;
   align-items:center;
-  justify-content:space-between;
-  gap:16px;
+  gap:18px;
 }
 .brand{
-  font-family:var(--font-marker);
-  font-size:21px;
-  letter-spacing:.6px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
   color:#fff;
+  font-weight:800;
+  font-size:17px;
+  letter-spacing:.4px;
   text-decoration:none;
   cursor:pointer;
-  user-select:none;
+  flex:none;
+}
+.brand-badge{
+  width:28px;
+  height:28px;
+  border-radius:8px;
+  background:#fff;
+  color:var(--pur);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+  font-size:15px;
 }
 .nav-links{
   display:flex;
   align-items:center;
-  gap:22px;
+  gap:6px;
+  flex:none;
 }
 .nav-links button{
   background:none;
   border:0;
-  color:var(--mut);
-  font:700 14px/1 var(--font-body);
+  color:rgba(255,255,255,.82);
+  font:600 13.5px/1 var(--font);
+  padding:8px 12px;
+  border-radius:8px;
   cursor:pointer;
-  padding:6px 2px;
-  transition:color .16s;
+  transition:background .15s, color .15s;
 }
-.nav-links button:hover,
-.nav-links button.on{color:#fff}
+.nav-links button:hover{color:#fff;background:rgba(255,255,255,.1)}
 .nav-links button.on{
-  position:relative;
+  color:#fff;
+  background:rgba(13,12,17,.28);
+  font-weight:700;
 }
-.nav-links button.on::after{
-  content:"";
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:-4px;
-  height:3px;
-  border-radius:99px;
-  background:var(--lime);
+.top-search{
+  flex:1 1 240px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(13,12,17,.36);
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:10px;
+  padding:7px 12px;
+  transition:border-color .16s, background .16s;
 }
-.menu-pill{
-  width:38px;
-  height:38px;
-  border-radius:12px;
+.top-search:focus-within{
+  background:rgba(13,12,17,.58);
+  border-color:rgba(255,255,255,.45);
+}
+.top-search input{
+  flex:1;
+  min-width:0;
+  background:none;
   border:0;
-  background:var(--pur);
+  padding:0;
+  color:#fff;
+  font:500 13px/1.2 var(--font);
+  outline:none;
+}
+.top-search input::placeholder{color:rgba(255,255,255,.65)}
+.top-search svg{color:rgba(255,255,255,.8);flex:none}
+
+.top-icons{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  flex:none;
+}
+.icon-btn{
+  width:34px;
+  height:34px;
+  border-radius:9px;
+  border:1px solid rgba(255,255,255,.16);
+  background:rgba(13,12,17,.22);
   color:#fff;
   display:inline-flex;
   align-items:center;
   justify-content:center;
   cursor:pointer;
-  box-shadow:0 4px 14px rgba(109,61,242,.4);
+  transition:background .15s;
 }
+.icon-btn:hover{background:rgba(13,12,17,.45)}
 
-/* Container principal */
+/* Container */
 .w{
-  position:relative;
-  z-index:5;
-  max-width:1120px;
+  max-width:1160px;
   margin:0 auto;
-  padding:12px 24px 64px;
+  padding:20px 20px 64px;
 }
 
 .demo{
-  background:rgba(22,24,34,.92);
-  border:1px solid rgba(217,249,56,.35);
-  color:var(--tx);
-  border-radius:14px;
+  background:var(--surface);
+  border:1px solid var(--bd);
+  color:var(--mut);
+  border-radius:12px;
   padding:9px 14px;
   font-size:12.5px;
   margin-bottom:18px;
@@ -160,545 +165,511 @@ body{
   align-items:center;
   gap:8px;
 }
-.demo::before{content:"⚡";color:var(--lime)}
+.demo::before{
+  content:"";
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--pur-hi);
+  flex:none;
+}
 
-/* HERO estilo Cartoon Neon */
-.hero-stage{
-  display:grid;
-  grid-template-columns:minmax(0, 1.15fr) minmax(300px, .95fr);
-  gap:28px;
-  align-items:center;
-  padding:18px 0 34px;
-}
-.hero-kicker{
-  font-family:var(--font-marker);
-  font-size:18px;
-  color:#e5e7eb;
-  margin-bottom:6px;
-}
-.hero-title{
-  font-family:var(--font-marker);
-  font-size:clamp(42px, 5.4vw, 66px);
-  line-height:.98;
-  color:#fff;
-  margin:0;
-  letter-spacing:1px;
-  text-transform:uppercase;
-}
-.hero-underline{
-  display:block;
-  width:min(380px, 88%);
-  height:14px;
-  margin:6px 0 18px;
-}
-.hero-dots{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:10px;
-  font-size:14px;
-  font-weight:700;
-  color:#e5e7eb;
-  margin-bottom:22px;
-}
-.hero-dots span.dot{color:var(--lime);font-size:16px}
-.hero-ctas{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:14px;
-}
-.btn-lime{
-  background:var(--lime);
-  color:#0d0e13;
-  border:0;
-  border-radius:999px;
-  padding:13px 26px;
-  font:800 14px/1 var(--font-body);
-  cursor:pointer;
-  box-shadow:0 6px 20px rgba(217,249,56,.28);
-  transition:transform .15s;
-}
-.btn-lime:hover{transform:translateY(-2px)}
-.btn-outline{
-  background:rgba(13,14,19,.85);
-  color:#fff;
-  border:1.5px solid #3f435a;
-  border-radius:999px;
-  padding:12px 24px;
-  font:700 14px/1 var(--font-body);
-  cursor:pointer;
-  transition:border-color .15s, transform .15s;
-}
-.btn-outline:hover{border-color:var(--lime);transform:translateY(-2px)}
-
-/* Card inclinado à direita do Hero */
-.tilt-wrap{
+/* HERO Banner Slider (estilo vitrine) */
+.hero-wrap{margin-bottom:28px}
+.hero-banner{
   position:relative;
-  display:flex;
-  justify-content:center;
-  padding:14px 10px;
-}
-.sticker-top{
-  position:absolute;
-  top:-4px;
-  left:4px;
-  z-index:4;
-  background:#2563eb;
-  color:#fff;
-  font-family:var(--font-marker);
-  font-size:13px;
-  line-height:1.15;
-  padding:9px 15px;
-  border-radius:14px;
-  transform:rotate(-7deg);
-  box-shadow:0 8px 20px rgba(0,0,0,.45);
-  border:2px solid #60a5fa;
-}
-.sticker-top span{color:var(--lime)}
-.tilt-card{
-  position:relative;
-  width:100%;
-  max-width:360px;
-  aspect-ratio:1/1.02;
-  border-radius:26px;
-  border:2.5px solid rgba(255,255,255,.85);
+  border-radius:18px;
   overflow:hidden;
-  transform:rotate(2.4deg);
-  box-shadow:0 22px 44px rgba(0,0,0,.62);
-  background:linear-gradient(145deg, #c2593f, #6b21a8);
-  cursor:pointer;
-  transition:transform .2s;
+  min-height:330px;
+  padding:32px 46px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  background:linear-gradient(125deg, #2d1b69 0%, #5835c8 55%, #1d1633 100%);
+  border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 18px 40px rgba(0,0,0,.5);
 }
-.tilt-card:hover{transform:rotate(1deg) scale(1.015)}
-.tilt-card img{
+.hero-bg{
   position:absolute;
   inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
+  background-size:cover;
+  background-position:center;
+  opacity:.52;
+  transition:transform .4s ease;
 }
-.tilt-card::after{
+.hero-banner::after{
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(180deg, rgba(13,14,19,.05) 35%, rgba(13,14,19,.92) 100%);
+  background:
+    linear-gradient(90deg, rgba(13,12,17,.92) 0%, rgba(13,12,17,.65) 52%, rgba(13,12,17,.22) 100%),
+    linear-gradient(0deg, rgba(13,12,17,.75) 0%, transparent 55%);
 }
-.tilt-info{
-  position:absolute;
-  left:18px;
-  right:18px;
-  bottom:16px;
-  z-index:2;
-}
-.tilt-name{
-  font-family:var(--font-marker);
-  font-size:22px;
-  line-height:1.08;
-  color:#fff;
-  text-transform:uppercase;
-}
-.tilt-meta{
-  font-size:12.5px;
-  font-weight:700;
-  color:#e5e7eb;
-  margin-top:3px;
-}
-.sticker-bottom{
-  position:absolute;
-  right:6px;
-  bottom:12px;
-  z-index:4;
-  background:var(--lime);
-  color:#0d0e13;
-  font-family:var(--font-marker);
-  font-size:12.5px;
-  padding:6px 14px;
-  border-radius:10px;
-  transform:rotate(-5deg);
-  box-shadow:0 8px 18px rgba(0,0,0,.5);
-}
-.bolt-doodle{
-  position:absolute;
-  left:24px;
-  bottom:-14px;
-  z-index:3;
-  color:var(--lime);
-}
-
-/* Blocos modulares escuros estilo Cartoon Neon */
-.sec-card{
-  background:var(--card);
-  border:1.5px solid var(--bd);
-  border-radius:26px;
-  padding:22px 24px;
-  margin-bottom:20px;
-  box-shadow:0 12px 30px rgba(0,0,0,.32);
-}
-
-/* Seção ★ DESTAQUE */
-.feat-box{
-  display:grid;
-  grid-template-columns:minmax(220px, .72fr) minmax(0, 1.28fr);
-  gap:22px;
-  align-items:center;
-}
-.feat-title{
-  font-family:var(--font-marker);
-  font-size:24px;
-  color:#fff;
-  display:flex;
-  align-items:center;
-  gap:8px;
-  margin:0 0 8px;
-}
-.feat-title span{color:var(--lime)}
-.feat-desc{
-  font-size:13.5px;
-  color:var(--mut);
-  line-height:1.5;
-  margin:0 0 14px;
-}
-.link-lime{
+.hero-top, .hero-bot{position:relative;z-index:2}
+.hero-pill{
   display:inline-flex;
   align-items:center;
-  gap:5px;
-  color:var(--lime);
-  font:700 13px/1 var(--font-body);
-  text-decoration:none;
-  background:none;
-  border:0;
-  padding:0;
-  cursor:pointer;
+  gap:6px;
+  background:rgba(255,255,255,.14);
+  backdrop-filter:blur(6px);
+  color:#fff;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  padding:5px 11px;
+  border-radius:6px;
+  margin-bottom:14px;
 }
-.link-lime:hover{text-decoration:underline}
-.feat-banner{
-  position:relative;
-  min-height:168px;
-  border-radius:20px;
+.hero-title{
+  font-size:clamp(28px, 3.8vw, 44px);
+  font-weight:800;
+  line-height:1.08;
+  letter-spacing:-.5px;
+  color:#fff;
+  max-width:18ch;
+  margin:0 0 10px;
+}
+.hero-sub{
+  font-size:13.5px;
+  color:rgba(255,255,255,.78);
+  max-width:46ch;
+  margin:0;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
   overflow:hidden;
+}
+.hero-bot{
   display:flex;
   align-items:center;
-  justify-content:center;
-  background:linear-gradient(125deg, #d96b43, #6d28d9 60%, #1e1b4b);
-  border:1.5px solid rgba(255,255,255,.14);
-  text-decoration:none;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  margin-top:22px;
 }
-.feat-banner img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  opacity:.72;
-  transition:transform .25s;
-}
-.feat-banner:hover img{transform:scale(1.04)}
-.feat-banner::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(90deg, rgba(13,14,19,.72), rgba(13,14,19,.25));
-}
-.feat-banner-info{
-  position:absolute;
-  left:18px;
-  bottom:14px;
-  z-index:2;
-}
-.feat-banner-info b{
-  display:block;
-  font-size:17px;
+.hero-game-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:13px;
+  font-weight:700;
   color:#fff;
 }
-.feat-banner-info span{
-  font-size:12px;
-  color:#e5e7eb;
-}
-.orb-lime{
-  position:relative;
-  z-index:2;
-  width:52px;
-  height:52px;
+.hero-game-tag span.dot{
+  width:8px;
+  height:8px;
   border-radius:50%;
-  background:var(--lime);
-  color:#0d0e13;
+  background:#a78bfa;
+}
+.hero-price-box{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.badge-pink{
+  background:var(--pink);
+  color:#fff;
+  font-size:12px;
+  font-weight:800;
+  padding:4px 8px;
+  border-radius:6px;
+  line-height:1;
+}
+.hero-cta-link{
+  background:#fff;
+  color:#0d0c11;
+  font-weight:800;
+  font-size:13px;
+  padding:8px 16px;
+  border-radius:8px;
+  text-decoration:none;
+  border:0;
+  cursor:pointer;
+  transition:transform .15s;
+}
+.hero-cta-link:hover{transform:translateY(-2px)}
+
+.hero-arrow{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:3;
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(13,12,17,.65);
+  color:#fff;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-weight:800;
-  font-size:18px;
-  box-shadow:0 8px 22px rgba(217,249,56,.45);
-  transition:transform .16s;
+  cursor:pointer;
+  transition:background .15s;
 }
-.feat-banner:hover .orb-lime{transform:scale(1.1)}
+.hero-arrow:hover{background:var(--pur)}
+.hero-arrow.prev{left:12px}
+.hero-arrow.next{right:12px}
 
-/* Seção LANÇAMENTOS DA SEMANA */
-.sec-head{
+.hero-dots{
+  display:flex;
+  justify-content:center;
+  gap:7px;
+  margin-top:12px;
+}
+.hero-dots button{
+  width:8px;
+  height:8px;
+  border-radius:99px;
+  border:0;
+  background:#343142;
+  padding:0;
+  cursor:pointer;
+  transition:width .2s, background .2s;
+}
+.hero-dots button.on{
+  width:20px;
+  background:#fff;
+}
+
+/* Cabeçalhos de Secção com ícone quadrado roxo/rosa + botão View All */
+.sec{margin-bottom:32px}
+.sec-hd{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:12px;
-  margin-bottom:16px;
+  margin-bottom:14px;
 }
-.sec-head-left{
+.sec-title{
   display:flex;
   align-items:center;
-  gap:12px;
-  flex-wrap:wrap;
-}
-.sec-marker{
-  font-family:var(--font-marker);
-  font-size:23px;
+  gap:10px;
+  font-size:17px;
+  font-weight:800;
   color:#fff;
   margin:0;
-  letter-spacing:.4px;
 }
-.week-grid{
+.sec-ico{
+  width:26px;
+  height:26px;
+  border-radius:7px;
+  background:var(--pur);
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+}
+.sec-ico.pink{background:var(--pink)}
+.btn-viewall{
+  background:var(--surface2);
+  color:var(--tx);
+  border:1px solid var(--bd);
+  border-radius:7px;
+  padding:6px 12px;
+  font:700 11.5px/1 var(--font);
+  cursor:pointer;
+  transition:border-color .15s, background .15s;
+}
+.btn-viewall:hover{border-color:var(--pur-hi);background:#262333}
+
+/* Linha 1: Plataformas (estilo Top Ups da referência) */
+.plat-grid{
   display:grid;
-  grid-template-columns:repeat(4, minmax(0, 1fr));
+  grid-template-columns:repeat(6, minmax(0, 1fr));
+  gap:12px;
+}
+.plat-card{
+  background:var(--surface);
+  border:1px solid var(--bd);
+  border-radius:14px;
+  padding:18px 12px 14px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  color:inherit;
+  font:inherit;
+  cursor:pointer;
+  transition:transform .16s, border-color .16s, background .16s;
+}
+.plat-card:hover{
+  transform:translateY(-3px);
+  border-color:var(--pur-hi);
+  background:var(--surface2);
+}
+.plat-logo{
+  width:46px;
+  height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#f5f5f7;
+}
+.plat-card span{
+  font-size:12px;
+  font-weight:600;
+  color:var(--mut);
+  text-align:center;
+}
+
+/* Linha 2: Destaques da Semana (3 cards largos estilo Hot Deals) */
+.hot-grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
   gap:14px;
 }
-.w-card{
-  background:var(--card2);
-  border:1.5px solid var(--bd);
-  border-radius:18px;
+.hot-card{
+  position:relative;
+  height:165px;
+  border-radius:14px;
   overflow:hidden;
+  border:1px solid var(--bd);
+  background:var(--surface);
   text-align:left;
   padding:0;
-  color:inherit;
+  color:#fff;
   font:inherit;
   cursor:pointer;
   transition:transform .18s, border-color .18s;
 }
-.w-card:hover{transform:translateY(-4px);border-color:var(--lime)}
-.w-art{
-  height:126px;
-  width:100%;
+.hot-card:hover{transform:translateY(-3px);border-color:var(--pur-hi)}
+.hot-bg{
+  position:absolute;
+  inset:0;
   background-size:cover;
   background-position:center;
+  transition:transform .3s;
 }
-.w-body{
-  padding:11px 13px 13px;
+.hot-card:hover .hot-bg{transform:scale(1.05)}
+.hot-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(13,12,17,.08) 25%, rgba(13,12,17,.92) 100%);
+}
+.hot-info{
+  position:absolute;
+  left:14px;
+  right:14px;
+  bottom:12px;
+  z-index:2;
+}
+.hot-info b{
+  display:block;
+  font-size:15px;
+  font-weight:800;
+  line-height:1.2;
+}
+.hot-info span{
+  display:block;
+  font-size:11.5px;
+  color:#d1d5db;
+  margin-top:2px;
+}
+
+/* Linha 3: Promoções em Alta (6 cards 3x2 com rodapé loja + badge rosa + preço) */
+.trend-grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:14px;
+}
+.t-card{
+  background:var(--surface);
+  border:1px solid var(--bd);
+  border-radius:14px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  text-decoration:none;
+  color:inherit;
+  transition:transform .18s, border-color .18s;
+}
+.t-card:hover{transform:translateY(-3px);border-color:var(--pur-hi)}
+.t-cover{
+  position:relative;
+  height:142px;
+  background-size:cover;
+  background-position:center;
   display:flex;
   align-items:flex-end;
+  padding:12px;
+}
+.t-cover::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(13,12,17,.1) 20%, rgba(13,12,17,.88) 100%);
+}
+.t-name{
+  position:relative;
+  z-index:2;
+  font-size:16px;
+  font-weight:800;
+  color:#fff;
+  line-height:1.15;
+  text-shadow:0 2px 8px rgba(0,0,0,.7);
+}
+.t-foot{
+  padding:10px 12px;
+  display:flex;
+  align-items:center;
   justify-content:space-between;
   gap:8px;
+  background:var(--surface);
 }
-.w-body b{
-  display:block;
-  font-size:13.5px;
-  font-weight:700;
-  color:#fff;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-.w-body span{
-  display:block;
+.t-store{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
   font-size:11.5px;
+  font-weight:700;
   color:var(--mut);
+  text-transform:uppercase;
 }
-.w-arr{
+.t-store i{
+  width:15px;
+  height:15px;
+  border-radius:50%;
+  background:var(--surface2);
+  border:1px solid var(--bd);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-style:normal;
+  font-size:9px;
   color:#fff;
-  font-size:13px;
-  font-weight:800;
-  flex:none;
 }
-
-/* Seção GÊNEROS */
-.genres-row{
+.t-price{
   display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:18px;
-  flex-wrap:wrap;
-}
-.genres-list{
-  display:flex;
-  align-items:center;
-  gap:16px;
-  flex-wrap:wrap;
-}
-.g-item{
-  background:none;
-  border:0;
-  color:inherit;
-  font:inherit;
-  display:flex;
-  flex-direction:column;
   align-items:center;
   gap:7px;
-  cursor:pointer;
-  padding:2px;
 }
-.g-badge{
-  width:56px;
-  height:56px;
-  border-radius:16px;
-  background:var(--bg);
-  border:2px solid var(--gc, var(--lime));
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-family:var(--font-marker);
-  font-size:17px;
-  color:var(--gc, var(--lime));
-  transition:transform .16s, background .16s;
-}
-.g-item:hover .g-badge{
-  transform:translateY(-3px) rotate(-3deg);
-  background:var(--card2);
-}
-.g-item span{
-  font-size:11.5px;
-  font-weight:600;
+.t-old{
+  font-size:10.5px;
   color:var(--mut);
-}
-
-/* Seção OFERTAS DO DIA */
-.deals-box{
-  display:grid;
-  grid-template-columns:210px minmax(0, 1fr);
-  gap:22px;
-  align-items:stretch;
-}
-.deal-sticker{
-  background:var(--lime);
-  color:#0d0e13;
-  border-radius:20px;
-  padding:20px 16px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  transform:rotate(-1.5deg);
-  box-shadow:0 10px 24px rgba(217,249,56,.2);
-}
-.deal-sticker strong{
-  font-family:var(--font-marker);
-  font-size:42px;
+  text-decoration:line-through;
+  display:block;
   line-height:1;
 }
-.deal-sticker span{
-  font-family:var(--font-marker);
-  font-size:14px;
-  margin-top:6px;
-  letter-spacing:.5px;
-}
-.deal-rows{
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-}
-.deal-row{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:10px 0;
-  border-bottom:1px solid var(--bd);
+.t-now{
   font-size:13.5px;
-}
-.deal-row:last-of-type{border-bottom:0}
-.deal-row b{color:#fff}
-.deal-row small{color:var(--mut);font-size:12.5px}
-.deal-price{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  flex:none;
-}
-.deal-pct{
-  color:var(--lime);
   font-weight:800;
-  font-size:12.5px;
-}
-.deal-val{
   color:#fff;
+  line-height:1.1;
+}
+.show-more-wrap{
+  text-align:center;
+  margin-top:14px;
+}
+.btn-ghost{
+  background:none;
+  border:0;
+  color:var(--mut);
+  font:700 12.5px/1 var(--font);
+  cursor:pointer;
+  padding:8px 14px;
+}
+.btn-ghost:hover{color:#fff}
+
+/* Linha 4: Faixas de Preço (estilo Pick a Spending Tier: UP TO $5 / $10 / $15 / $20) */
+.tier-grid{
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:12px;
+}
+.tier-card{
+  background:var(--surface);
+  border:1px solid var(--bd);
+  border-radius:14px;
+  padding:20px 14px;
+  text-align:center;
+  color:inherit;
+  font:inherit;
+  cursor:pointer;
+  transition:transform .16s, border-color .16s, background .16s;
+}
+.tier-card:hover{
+  transform:translateY(-3px);
+  border-color:var(--pur-hi);
+  background:var(--surface2);
+}
+.tier-card small{
+  display:block;
+  font-size:10.5px;
   font-weight:700;
+  letter-spacing:.08em;
+  color:var(--mut);
+  margin-bottom:4px;
+  text-transform:uppercase;
+}
+.tier-card strong{
+  display:block;
+  font-size:28px;
+  font-weight:800;
+  color:#fff;
+  line-height:1.05;
 }
 
-/* Barra de filtros para Lançamentos / Calendário / Promoções */
+/* Barra de filtros para sub-abas */
 .bar{
   display:flex;
   flex-wrap:wrap;
   align-items:center;
   gap:10px;
   margin-bottom:20px;
-  background:var(--card);
-  border:1.5px solid var(--bd);
-  border-radius:20px;
-  padding:10px;
-}
-.sr{
-  flex:1 1 220px;
-  display:flex;
-  align-items:center;
-  gap:8px;
-  background:var(--bg);
+  background:var(--surface);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:8px 14px;
-  color:var(--mut);
-}
-.sr input{
-  flex:1;
-  min-width:0;
-  background:none;
-  border:0;
-  padding:0;
-  color:var(--tx);
-  font:500 14px/1.2 var(--font-body);
-  outline:none;
+  border-radius:14px;
+  padding:10px;
 }
 input,select{
   background:var(--bg);
   color:var(--tx);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:9px 14px;
-  font:600 13px/1.2 var(--font-body);
+  border-radius:9px;
+  padding:8px 12px;
+  font:600 13px/1.2 var(--font);
   cursor:pointer;
 }
 .wk{
-  background:var(--card2);
+  background:var(--surface2);
   color:var(--tx);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:9px 16px;
-  font:700 13px/1.2 var(--font-body);
+  border-radius:9px;
+  padding:8px 14px;
+  font:700 13px/1.2 var(--font);
   cursor:pointer;
 }
 .wk.on{
-  background:var(--lime);
-  color:#0d0e13;
-  border-color:var(--lime);
+  background:var(--pur);
+  color:#fff;
+  border-color:var(--pur-hi);
 }
 
-h2{
-  font-family:var(--font-marker);
-  font-size:21px;
+h2.grp-hd{
+  font-size:18px;
+  font-weight:800;
   color:#fff;
-  margin:24px 0 12px;
-  letter-spacing:.4px;
+  margin:22px 0 12px;
 }
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:12px}
 .card{
   display:flex;
   gap:12px;
-  background:var(--card);
-  border:1.5px solid var(--bd);
-  border-radius:18px;
+  background:var(--surface);
+  border:1px solid var(--bd);
+  border-radius:14px;
   padding:11px;
   transition:transform .16s, border-color .16s;
 }
-.card:hover{transform:translateY(-3px);border-color:var(--pur)}
+.card:hover{transform:translateY(-2px);border-color:var(--pur-hi)}
 .cv{
   flex:0 0 68px;
   height:90px;
-  border-radius:12px;
+  border-radius:10px;
   display:flex;
   align-items:flex-end;
   padding:6px;
@@ -706,27 +677,27 @@ h2{
   font-weight:800;
   font-size:11px;
 }
-.card b{display:block;font-size:15px;font-weight:700}
+.card b{display:block;font-size:14.5px;font-weight:700}
 .card b a{color:inherit;text-decoration:none}
-.card b a:hover{color:var(--lime);text-decoration:underline}
-.meta{color:var(--mut);font-size:12.5px}
-.dt{color:var(--cyan);font-weight:700;font-size:12.5px;margin:3px 0}
+.card b a:hover{color:#a78bfa;text-decoration:underline}
+.meta{color:var(--mut);font-size:12px}
+.dt{color:var(--cyan);font-weight:700;font-size:12px;margin:3px 0}
 .tag{
   display:inline-block;
   font-size:11px;
   font-weight:600;
   background:var(--bg);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:2px 9px;
+  border-radius:6px;
+  padding:2px 8px;
   margin:4px 4px 0 0;
   color:var(--mut);
 }
 .empty{
   color:var(--mut);
-  background:var(--card);
+  background:var(--surface);
   border:1px dashed var(--bd);
-  border-radius:18px;
+  border-radius:14px;
   padding:28px;
   text-align:center;
 }
@@ -737,28 +708,28 @@ h2{
   align-items:center;
   justify-content:space-between;
   margin-bottom:14px;
-  background:var(--card);
-  border:1.5px solid var(--bd);
-  border-radius:18px;
+  background:var(--surface);
+  border:1px solid var(--bd);
+  border-radius:14px;
   padding:10px 14px;
 }
 .nav button{
-  background:var(--card2);
+  background:var(--surface2);
   color:var(--tx);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:7px 14px;
+  border-radius:8px;
+  padding:7px 13px;
   cursor:pointer;
-  font:700 13px/1 var(--font-body);
+  font:700 12.5px/1 var(--font);
 }
-.nav strong{font-family:var(--font-marker);font-size:19px}
+.nav strong{font-size:17px;font-weight:800;text-transform:capitalize}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.dh{font-size:11px;font-weight:800;color:var(--mut);text-align:center;text-transform:uppercase;padding-bottom:4px}
+.dh{font-size:11px;font-weight:700;color:var(--mut);text-align:center;text-transform:uppercase;padding-bottom:4px}
 .day{
   min-height:84px;
-  background:var(--card);
+  background:var(--surface);
   border:1px solid var(--bd);
-  border-radius:14px;
+  border-radius:10px;
   padding:6px;
   font-size:11px;
   overflow:hidden;
@@ -767,10 +738,10 @@ h2{
 .day i{font-style:normal;font-weight:700;color:var(--mut)}
 .chip{
   display:block;
-  background:rgba(109,61,242,.24);
-  border-left:3px solid var(--lime);
+  background:rgba(88,53,200,.28);
+  border-left:3px solid var(--pur-hi);
   color:var(--tx);
-  border-radius:6px;
+  border-radius:5px;
   padding:2px 5px;
   margin-top:3px;
   white-space:nowrap;
@@ -781,109 +752,99 @@ h2{
 .off{
   flex:0 0 68px;
   height:90px;
-  border-radius:12px;
-  background:var(--lime);
-  color:#0d0e13;
-  font-family:var(--font-marker);
-  font-size:19px;
+  border-radius:10px;
+  background:var(--pink);
+  color:#fff;
+  font-weight:800;
+  font-size:18px;
   display:flex;
   align-items:center;
   justify-content:center;
 }
 .pr{display:flex;gap:8px;align-items:baseline;margin:4px 0}
-.pr s{color:var(--mut);font-size:13px}
-.pr strong{font-size:17px;color:var(--lime)}
-.end{font-size:12px;color:var(--mut)}
+.pr s{color:var(--mut);font-size:12.5px}
+.pr strong{font-size:16px;color:#fff}
+.end{font-size:11.5px;color:var(--mut)}
 .sort{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
 .sort button{
-  background:var(--card);
+  background:var(--surface);
   color:var(--tx);
   border:1px solid var(--bd);
-  border-radius:999px;
-  padding:7px 14px;
-  font:700 13px/1 var(--font-body);
+  border-radius:8px;
+  padding:7px 13px;
+  font:700 12.5px/1 var(--font);
   cursor:pointer;
 }
-.sort button.on{background:var(--lime);color:#0d0e13;border-color:var(--lime)}
+.sort button.on{background:var(--pur);color:#fff;border-color:var(--pur-hi)}
 
-/* Rodapé cartoon */
 .foot{
-  margin-top:34px;
-  padding-top:20px;
+  margin-top:36px;
+  padding-top:18px;
   border-top:1px solid var(--bd);
+  font-size:12px;
+  color:var(--mut);
   display:flex;
   flex-wrap:wrap;
   align-items:center;
   justify-content:space-between;
-  gap:14px;
-}
-.foot-cta{
-  font-family:var(--font-marker);
-  font-size:21px;
-  color:#fff;
-  display:flex;
-  align-items:center;
-  gap:8px;
-}
-.foot-pill{
-  border:2px solid var(--lime);
-  color:var(--lime);
-  padding:3px 13px;
-  border-radius:999px;
-  transform:rotate(-2deg);
-  display:inline-block;
-}
-.foot-meta{
-  font-size:12px;
-  color:var(--mut);
-  text-align:right;
+  gap:10px;
 }
 
-@media(max-width:900px){
-  .hero-stage{grid-template-columns:1fr}
-  .feat-box{grid-template-columns:1fr}
-  .week-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
-  .deals-box{grid-template-columns:1fr}
+@media(max-width:960px){
+  .plat-grid{grid-template-columns:repeat(3, minmax(0, 1fr))}
+  .hot-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
+  .trend-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
+  .tier-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
 }
-@media(max-width:600px){
-  .topbar{padding:16px}
-  .nav-links{gap:12px}
-  .nav-links button{font-size:12.5px}
-  .w{padding:10px 16px 48px}
-  .week-grid{grid-template-columns:1fr}
-  .foot-meta{text-align:left}
+@media(max-width:720px){
+  .topbar-in{flex-wrap:wrap;gap:10px}
+  .top-search{order:3;flex:1 1 100%}
+  .hero-banner{padding:24px 20px;min-height:280px}
+  .hero-arrow{display:none}
+}
+@media(max-width:540px){
+  .plat-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
+  .hot-grid{grid-template-columns:1fr}
+  .trend-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
-<div class="bg-blobs" aria-hidden="true">
-  <div class="blob-pur"></div>
-  <div class="blob-blue"></div>
-  <div class="blob-orange"></div>
-</div>
-
 <header class="topbar">
-  <a class="brand" id="brand-home">RADAR INDIE.</a>
-  <nav class="nav-links" aria-label="Navegação principal">
-    <button id="t0" class="on">Início</button>
-    <button id="t1">Lançamentos</button>
-    <button id="t2">Calendário</button>
-    <button id="t3">Promoções</button>
-    <button class="menu-pill" id="btn-search-jump" title="Buscar jogos" aria-label="Buscar jogos">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
-    </button>
-  </nav>
+  <div class="topbar-in">
+    <a class="brand" id="brand-home">
+      <span class="brand-badge">i</span>
+      <span>INDIE DROPS</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Secções">
+      <button id="t0" class="on">Início</button>
+      <button id="t1">Lançamentos</button>
+      <button id="t2">Calendário</button>
+      <button id="t3">Promoções</button>
+    </nav>
+
+    <label class="top-search">
+      <input id="q" type="search" placeholder="Encontre o seu próximo indie..." aria-label="Buscar jogo ou estúdio">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </label>
+
+    <div class="top-icons">
+      <button class="icon-btn" id="btn-week-quick" title="Lançamentos desta semana" aria-label="Lançamentos desta semana">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      </button>
+      <button class="icon-btn" id="btn-deals-quick" title="Melhores promoções" aria-label="Melhores promoções">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
 
 <main class="w">
   <div class="demo" id="demo">Mostrando dados de exemplo. Assim que o robô rodar pela primeira vez, os jogos e promoções reais aparecem aqui.</div>
 
   <div class="bar" id="filter-bar" style="display:none">
-    <label class="sr">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Buscar jogo ou estúdio…" aria-label="Buscar jogo ou estúdio">
-    </label>
     <button id="wk" class="wk">Esta semana</button>
     <select id="pr" aria-label="Precisão da data">
       <option value="">Qualquer data</option>
@@ -898,16 +859,16 @@ h2{
   <div id="out"></div>
 
   <footer class="foot">
-    <div class="foot-cta">BORA ACHAR ALGO <span class="foot-pill">MASSA!</span></div>
-    <div class="foot-meta" id="foot">Dados: IGDB · CheapShark (preços em dólar)</div>
+    <span id="foot">Dados de jogos: IGDB.com · Promoções: CheapShark (preços em dólar)</span>
+    <span>RADAR INDIE · Vitrine de Lançamentos</span>
   </footer>
 </main>
 
 <script>
 let G=[
-{n:"Cinder Hollow",s:"Estúdio Brasa",d:"2026-12-03",pr:"d",p:["PC","Switch"],g:"Roguelike",h:18},
-{n:"Moss & Mirrors",s:"Lantern Pair",d:"2026-12-05",pr:"d",p:["PC"],g:"Puzzle",h:9},
-{n:"Tidebreaker TD",s:"Nautilus Bits",d:"2026-12-10",pr:"d",p:["PC","PS5"],g:"Tower Defense",h:12},
+{n:"Cinder Hollow",s:"Estúdio Brasa",d:"2026-12-03",pr:"d",p:["PC","Switch"],g:"Roguelike",h:18,r:"Explore masmorras cinzentas num roguelike tático com combates rápidos e relíquias amaldiçoadas."},
+{n:"Moss & Mirrors",s:"Lantern Pair",d:"2026-12-05",pr:"d",p:["PC"],g:"Puzzle",h:9,r:"Resolva enigmas de reflexos e luz numa estufa abandonada cheia de segredos."},
+{n:"Tidebreaker TD",s:"Nautilus Bits",d:"2026-12-10",pr:"d",p:["PC","PS5"],g:"Tower Defense",h:12,r:"Construa defesas modulares contra marés de criaturas abissais."},
 {n:"Paper Kingdoms",s:"Dobra Games",d:"2026-12-12",pr:"d",p:["Switch","PC"],g:"Estratégia",h:7},
 {n:"Velvet Static",s:"Noise Floor",d:"2026-12-17",pr:"d",p:["PC","Xbox"],g:"Terror",h:15},
 {n:"Little Ember",s:"Solstício",d:"2026-12-17",pr:"d",p:["Switch"],g:"Aventura",h:6},
@@ -947,148 +908,168 @@ const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)
 const money=v=>"US$ "+v.toFixed(2).replace(".",",");
 const fd=new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",timeZone:"UTC"});
 
-let view="h",cy=2026,cm=11,sem=false,ps="o";
+let view="h",cy=2026,cm=11,sem=false,ps="o",slide=0,maxPrice=0,showAllTrend=false;
 
-function getWeekGames(){
-  const t=G.filter(inWeek).sort((a,b)=>(a.m||999)-(b.m||999)||(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
-  return t.length?t:G.filter(g=>g.pr=="d").slice(0,7);
+function getSlides(){
+  const w=G.filter(inWeek).sort((a,b)=>(a.m||999)-(b.m||999)||(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
+  const pool=w.length?w:G.filter(g=>g.pr=="d");
+  return pool.slice(0,3);
+}
+
+function renderHero(slides){
+  if(!slides.length)return "";
+  if(slide>=slides.length)slide=0;
+  const g=slides[slide];
+  const h=hue(g.n);
+  const bg=g.b||g.c?`background-image:url('${esc(g.b||g.c)}')`:`background:linear-gradient(125deg,hsl(${h} 68% 36%),#3b1d8c 55%,#141122)`;
+  return `
+  <section class="hero-wrap">
+    <div class="hero-banner" id="hero-banner">
+      <div class="hero-bg" style="${bg}"></div>
+      <button class="hero-arrow prev" id="slide-prev" aria-label="Anterior">‹</button>
+      <button class="hero-arrow next" id="slide-next" aria-label="Próximo">›</button>
+
+      <div class="hero-top">
+        <div class="hero-pill">⚡ Destaque da Semana · ${wd(g)}</div>
+        <h1 class="hero-title">${esc(g.n)}</h1>
+        <p class="hero-sub">${esc(g.r||(g.g+(g.s?" · "+g.s:"")+" · Lançamento indie em destaque na semana."))}</p>
+      </div>
+
+      <div class="hero-bot">
+        <div class="hero-game-tag">
+          <span class="dot"></span>
+          <span>${esc(g.g)} · ${esc((g.p||[]).join(" · "))}</span>
+        </div>
+        <div class="hero-price-box">
+          ${g.h>0?`<span class="badge-pink">🔥 ${g.h} seguindo</span>`:`<span class="badge-pink">INDIE DROP</span>`}
+          ${g.l?`<a class="hero-cta-link" href="${esc(g.l)}" target="_blank" rel="noopener">Ver na loja ↗</a>`:`<button class="hero-cta-link" id="hero-go-week">Ver lançamentos</button>`}
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots">
+      ${slides.map((_,i)=>`<button class="${i==slide?"on":""}" data-slide="${i}" aria-label="Slide ${i+1}"></button>`).join("")}
+    </div>
+  </section>`;
 }
 
 function renderHome(){
-  const week=getWeekGames();
-  const star=week[0]||G[0];
-  const feat=week[1]||star;
-  const gridGames=week.slice(1,5).length?week.slice(1,5):week.slice(0,4);
-  const topDeals=[...P].sort((a,b)=>b.o-a.o).slice(0,3);
-  const maxOff=topDeals.length?topDeals[0].o:80;
+  const slides=getSlides();
+  const weekAll=G.filter(inWeek).sort((a,b)=>(a.m||999)-(b.m||999)||(b.h||0)-(a.h||0)||(a.d<b.d?-1:1));
+  const hotPool=(weekAll.length?weekAll:G.filter(g=>g.pr=="d")).slice(0,3);
+  const dealsSorted=[...P].sort((a,b)=>b.o-a.o);
+  const trendList=showAllTrend?dealsSorted.slice(0,9):dealsSorted.slice(0,6);
 
-  const genreDefs=[
-    {code:"RG",name:"Roguelike",color:"#f97316"},
-    {code:"PZ",name:"Puzzle",color:"#38bdf8"},
-    {code:"TR",name:"Terror",color:"#ef4444"},
-    {code:"AV",name:"Aventura",color:"#d9f938"},
-    {code:"TD",name:"Tower Defense",color:"#a855f7"},
-    {code:"ES",name:"Estratégia",color:"#facc15"}
+  const platforms=[
+    {id:"PC",label:"Steam / PC",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`},
+    {id:"PS5",label:"PlayStation",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 15l6-3 6 3-6 3-6-3z"/><path d="M12 4v8"/></svg>`},
+    {id:"Xbox",label:"Xbox Series",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M7.5 7.5l9 9M16.5 7.5l-9 9"/></svg>`},
+    {id:"Switch",label:"Nintendo Switch",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="7" height="16" rx="3"/><rect x="14" y="4" width="7" height="16" rx="3"/><circle cx="6.5" cy="9" r="1" fill="currentColor"/><circle cx="17.5" cy="14" r="1" fill="currentColor"/></svg>`},
+    {id:"Roguelike",isGenre:true,label:"Roguelike",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.5 3.5L20.5 9.5L9.5 20.5H3.5V14.5L14.5 3.5Z"/></svg>`},
+    {id:"Puzzle",isGenre:true,label:"Puzzle & Indie",svg:`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v10H4z"/><circle cx="12" cy="12" r="2.5"/></svg>`}
   ];
 
-  const starArt=star.c||star.b;
-  const starBg=starArt?`<img src="${esc(starArt)}" alt="${esc(star.n)}">`:``;
-  const featArt=feat.b||feat.c;
+  const tiers=[5,10,15,20];
 
   return `
-  <section class="hero-stage">
-    <div>
-      <div class="hero-kicker">Bora ver os</div>
-      <h1 class="hero-title">INDIES<br>DA SEMANA</h1>
-      <svg class="hero-underline" viewBox="0 0 380 14" fill="none" aria-hidden="true">
-        <path d="M4 9C95 3 245 3 374 8" stroke="#d9f938" stroke-width="6" stroke-linecap="round"/>
-      </svg>
-      <div class="hero-dots">
-        <span>Lançamentos</span><span class="dot">•</span>
-        <span>Calendário</span><span class="dot">•</span>
-        <span>Promoções</span>
-      </div>
-      <div class="hero-ctas">
-        <button class="btn-lime" id="cta-destaques">Ver destaques</button>
-        <button class="btn-outline" id="cta-cal">Calendário ↗</button>
-      </div>
-    </div>
+  ${renderHero(slides)}
 
-    <div class="tilt-wrap">
-      <div class="sticker-top">⚡ ${week.length} LANÇAMENTOS<br>ESTA <span>SEMANA!</span></div>
-      <div class="tilt-card" id="hero-star-card" data-url="${esc(star.l||"")}">
-        ${starBg}
-        <div class="tilt-info">
-          <div class="tilt-name">${esc(star.n)}</div>
-          <div class="tilt-meta">${esc(star.g)} · ${esc((star.p||[]).join(", "))}</div>
-        </div>
-      </div>
-      <div class="sticker-bottom">#1 DA SEMANA</div>
-      <svg class="bolt-doodle" width="26" height="34" viewBox="0 0 26 34" fill="none" aria-hidden="true">
-        <path d="M15 1L2 19H12L10 33L24 14H14L15 1Z" fill="currentColor"/>
-      </svg>
+  <section class="sec">
+    <div class="sec-hd">
+      <h2 class="sec-title">
+        <span class="sec-ico">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </span>
+        <span>Plataformas & Estilos</span>
+      </h2>
+      <button class="btn-viewall" id="all-plats">Ver todos</button>
+    </div>
+    <div class="plat-grid">
+      ${platforms.map(pl=>`
+        <button class="plat-card" data-plat="${esc(pl.id)}" data-isgenre="${pl.isGenre?1:0}">
+          <div class="plat-logo">${pl.svg}</div>
+          <span>${esc(pl.label)}</span>
+        </button>
+      `).join("")}
     </div>
   </section>
 
-  <section class="sec-card feat-box" id="sec-destaque">
-    <div>
-      <h2 class="feat-title"><span>★</span> DESTAQUE</h2>
-      <p class="feat-desc">O jogo mais esperado da semana, com data, plataformas e estúdio.</p>
-      ${feat.l?`<a class="link-lime" href="${esc(feat.l)}" target="_blank" rel="noopener">Ver detalhes ↗</a>`:`<button class="link-lime" id="feat-go">Ver detalhes ↗</button>`}
+  <section class="sec">
+    <div class="sec-hd">
+      <h2 class="sec-title">
+        <span class="sec-ico pink">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.5 3.5-1.5 5.5-1.5 5.5S13 6 14.5 4c2.5 3 3.5 6 3.5 9a6 6 0 0 1-12 0c0-3.5 2.5-7 6-11z"/></svg>
+        </span>
+        <span>Destaques da Semana</span>
+      </h2>
+      <button class="btn-viewall" id="all-week">Ver todos</button>
     </div>
-    <a class="feat-banner" href="${esc(feat.l||"#")}" ${feat.l?'target="_blank" rel="noopener"':""}>
-      ${featArt?`<img src="${esc(featArt)}" alt="${esc(feat.n)}">`:""}
-      <div class="feat-banner-info">
-        <b>${esc(feat.n)}</b>
-        <span>${esc(feat.g)}${feat.s?" · "+esc(feat.s):""} · ${wd(feat)}</span>
-      </div>
-      <span class="orb-lime">↗</span>
-    </a>
-  </section>
-
-  <section class="sec-card">
-    <div class="sec-head">
-      <div class="sec-head-left">
-        <h2 class="sec-marker">LANÇAMENTOS DA SEMANA</h2>
-        <svg width="78" height="14" viewBox="0 0 78 14" fill="none" aria-hidden="true">
-          <path d="M2 9C10 2 18 12 26 6C34 0 42 12 50 6C58 0 66 12 76 6" stroke="#6d3df2" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <button class="link-lime" id="week-all">Ver todos ↗</button>
-    </div>
-    <div class="week-grid">
-      ${gridGames.map(g=>{
+    <div class="hot-grid">
+      ${hotPool.map(g=>{
         const h=hue(g.n);
-        const bg=g.c?`url('${esc(g.c)}')`:`linear-gradient(145deg,hsl(${h} 65% 44%),hsl(${(h+45)%360} 60% 24%))`;
-        return `<button class="w-card" data-open="${esc(g.l||"")}" data-name="${esc(g.n)}">
-          <div class="w-art" style="background-image:${bg}"></div>
-          <div class="w-body">
-            <div style="min-width:0">
-              <b>${esc(g.n)}</b>
-              <span>${esc(g.g)}</span>
-            </div>
-            <span class="w-arr">↗</span>
+        const bg=g.b||g.c?`background-image:url('${esc(g.b||g.c)}')`:`background:linear-gradient(145deg,hsl(${h} 65% 42%),hsl(${(h+55)%360} 60% 24%))`;
+        return `<button class="hot-card" data-open="${esc(g.l||"")}" data-name="${esc(g.n)}">
+          <div class="hot-bg" style="${bg}"></div>
+          <div class="hot-info">
+            <b>${esc(g.n)}</b>
+            <span>${wd(g)} · ${esc(g.g)}</span>
           </div>
         </button>`;
       }).join("")}
     </div>
   </section>
 
-  <section class="sec-card">
-    <div class="genres-row">
-      <h2 class="sec-marker">GÊNEROS</h2>
-      <div class="genres-list">
-        ${genreDefs.map(gd=>`
-          <button class="g-item" data-genre="${esc(gd.name)}">
-            <span class="g-badge" style="--gc:${gd.color}">${gd.code}</span>
-            <span>${gd.name}</span>
-          </button>
-        `).join("")}
-      </div>
+  <section class="sec">
+    <div class="sec-hd">
+      <h2 class="sec-title">
+        <span class="sec-ico">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        </span>
+        <span>Promoções em Alta</span>
+      </h2>
+      <button class="btn-viewall" id="all-deals">Ver todos</button>
     </div>
-  </section>
-
-  <section class="sec-card deals-box">
-    <div class="deal-sticker">
-      <strong>-${maxOff}%</strong>
-      <span>PROMOÇÕES</span>
-    </div>
-    <div class="deal-rows">
-      <div>
-        <h2 class="sec-marker" style="margin-bottom:6px">OFERTAS DO DIA</h2>
-        ${topDeals.map(d=>`
-          <div class="deal-row">
-            <div><b>${nm(d)}</b> <small>· ${esc(d.st)}</small></div>
-            <div class="deal-price">
-              <span class="deal-pct">-${d.o}%</span>
-              <span class="deal-val">${money(d.a)}</span>
+    <div class="trend-grid">
+      ${trendList.map(d=>{
+        const h=hue(d.n);
+        const oldP=d.b||d.a/(1-d.o/100);
+        const bg=d.c||d.b?`background-image:url('${esc(d.c||d.b)}')`:`background:linear-gradient(140deg,hsl(${h} 62% 38%),hsl(${(h+65)%360} 58% 20%))`;
+        return `<a class="t-card" href="${esc(d.l||"#")}" ${d.l?'target="_blank" rel="noopener"':`data-deal-jump="1"`}>
+          <div class="t-cover" style="${bg}">
+            <div class="t-name">${esc(d.n)}</div>
+          </div>
+          <div class="t-foot">
+            <span class="t-store"><i>${esc(d.st.slice(0,1))}</i>${esc(d.st)}</span>
+            <div class="t-price">
+              <span class="badge-pink">-${d.o}%</span>
+              <div>
+                <span class="t-old">${money(oldP)}</span>
+                <span class="t-now">${money(d.a)}</span>
+              </div>
             </div>
           </div>
-        `).join("")}
-      </div>
-      <div style="padding-top:10px">
-        <button class="link-lime" id="deals-all">Ver todas as promoções ↗</button>
-      </div>
+        </a>`;
+      }).join("")}
+    </div>
+    ${dealsSorted.length>6?`<div class="show-more-wrap"><button class="btn-ghost" id="toggle-trend">${showAllTrend?"Mostrar menos":"Mostrar mais"}</button></div>`:""}
+  </section>
+
+  <section class="sec">
+    <div class="sec-hd">
+      <h2 class="sec-title">
+        <span class="sec-ico">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </span>
+        <span>Escolha uma Faixa de Preço</span>
+      </h2>
+      <button class="btn-viewall" id="all-tiers">Ver todos</button>
+    </div>
+    <div class="tier-grid">
+      ${tiers.map(t=>`
+        <button class="tier-card" data-tier="${t}">
+          <small>ATÉ</small>
+          <strong>US$ ${t}</strong>
+        </button>
+      `).join("")}
     </div>
   </section>`;
 }
@@ -1111,7 +1092,7 @@ function rl(L){
     const k=sem?fm.format(new Date(g.d+"T00:00:00Z")):g.pr=="t"?"Sem data definida":fmM.format(new Date((g.d.length==10?g.d:g.d+"-01")+"T00:00:00Z"));
     (gr[k]=gr[k]||[]).push(g);
   });
-  return Object.entries(gr).map(([k,a])=>`<h2>${k}</h2><div class="grid">${a.map(card).join("")}</div>`).join("");
+  return Object.entries(gr).map(([k,a])=>`<h2 class="grp-hd">${k}</h2><div class="grid">${a.map(card).join("")}</div>`).join("");
 }
 
 function rc(L){
@@ -1126,15 +1107,19 @@ function rc(L){
   h+=`</div>`;
   const km=`${cy}-${String(cm+1).padStart(2,"0")}`;
   const vg=L.filter(g=>g.d==km);
-  if(vg.length)h+=`<h2>Sem dia definido neste mês</h2><div class="grid">${vg.map(card).join("")}</div>`;
+  if(vg.length)h+=`<h2 class="grp-hd">Sem dia definido neste mês</h2><div class="grid">${vg.map(card).join("")}</div>`;
   return h;
 }
 
 function pc(g){return `<div class="card"><div class="off">-${g.o}%</div><div><b>${nm(g)}</b><div class="meta">${esc(g.st)}${g.g?" · "+esc(g.g):""}</div><div class="pr"><s>${money(g.b||g.a/(1-g.o/100))}</s><strong>${money(g.a)}</strong></div>${g.u?`<div class="end">Até ${fd.format(new Date(g.u+"T00:00:00Z"))}</div>`:""}${g.p.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div>`}
 function rp(){
   const q=$("q").value.trim().toLowerCase(),p=$("pl").value,ge=$("ge").value;
-  const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.a-b.a);
-  return `<div class="sort"><button class="${ps=="o"?"on":""}" data-s="o">Maior desconto</button><button class="${ps=="u"?"on":""}" data-s="u">Menor preço</button></div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada.</div>`);
+  const L=P.filter(g=>(!q||(g.n+" "+g.st).toLowerCase().includes(q))&&(!p||g.p.includes(p))&&(!ge||g.g==ge)&&(!maxPrice||g.a<=maxPrice)).sort(ps=="o"?(a,b)=>b.o-a.o:(a,b)=>a.a-b.a);
+  return `<div class="sort">
+    <button class="${ps=="o"&&!maxPrice?"on":""}" data-s="o">Maior desconto</button>
+    <button class="${ps=="u"&&!maxPrice?"on":""}" data-s="u">Menor preço</button>
+    ${[5,10,15,20].map(t=>`<button class="${maxPrice==t?"on":""}" data-t="${t}">Até US$ ${t}</button>`).join("")}
+  </div>`+(L.length?`<div class="grid">${L.map(pc).join("")}</div>`:`<div class="empty">Nenhuma promoção encontrada nesta faixa.</div>`);
 }
 
 function draw(){
@@ -1146,18 +1131,27 @@ function draw(){
   $("t2").className=view=="c"?"on":"";
   $("t3").className=view=="p"?"on":"";
   $("wk").className="wk"+(sem&&view=="l"?" on":"");
-  if(view=="p")document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{ps=b.dataset.s;draw()});
+  if(view=="p")document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{
+    if(b.dataset.t){maxPrice=maxPrice==+b.dataset.t?0:+b.dataset.t}
+    else{maxPrice=0;ps=b.dataset.s}
+    draw();
+  });
   if(view=="c"){$("pv").onclick=()=>{cm--;if(cm<0){cm=11;cy--}draw()};$("nx").onclick=()=>{cm++;if(cm>11){cm=0;cy++}draw()}}
 }
 
-["q","pl","ge","pr"].forEach(i=>$(i).addEventListener("input",draw));
-$("brand-home").onclick=()=>{view="h";sem=false;draw()};
-$("t0").onclick=()=>{view="h";sem=false;draw()};
+$("q").addEventListener("input",()=>{
+  if(view=="h"&&$("q").value.trim())view="l";
+  draw();
+});
+["pl","ge","pr"].forEach(i=>$(i).addEventListener("input",draw));
+$("brand-home").onclick=()=>{view="h";sem=false;maxPrice=0;draw()};
+$("t0").onclick=()=>{view="h";sem=false;maxPrice=0;draw()};
 $("t1").onclick=()=>{view="l";draw()};
 $("t2").onclick=()=>{view="c";sem=false;draw()};
-$("t3").onclick=()=>{view="p";sem=false;draw()};
+$("t3").onclick=()=>{view="p";sem=false;maxPrice=0;draw()};
 $("wk").onclick=()=>{sem=!sem;if(sem)view="l";draw()};
-$("btn-search-jump").onclick=()=>{view="l";draw();$("q").focus()};
+$("btn-week-quick").onclick=()=>{view="l";sem=true;draw()};
+$("btn-deals-quick").onclick=()=>{view="p";sem=false;maxPrice=0;draw()};
 
 function fill(){
   const a=[...new Set([...G,...P].flatMap(g=>g.p))].sort(),b=[...new Set([...G,...P].map(g=>g.g).filter(Boolean))].sort();
@@ -1176,32 +1170,38 @@ fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()
 }).catch(()=>{});
 
 $("out").addEventListener("click",e=>{
-  if(e.target.closest("#cta-destaques")){$("sec-destaque")?.scrollIntoView({behavior:"smooth"});return}
-  if(e.target.closest("#cta-cal")){view="c";sem=false;draw();return}
-  if(e.target.closest("#week-all")){view="l";sem=true;draw();return}
-  if(e.target.closest("#deals-all")){view="p";sem=false;draw();return}
-  if(e.target.closest("#feat-go")){view="l";sem=true;draw();return}
+  const sBtn=e.target.closest("[data-slide]");
+  if(sBtn){slide=+sBtn.dataset.slide;draw();return}
+  if(e.target.closest("#slide-prev")){const n=getSlides().length;slide=(slide-1+n)%n;draw();return}
+  if(e.target.closest("#slide-next")){const n=getSlides().length;slide=(slide+1)%n;draw();return}
+  if(e.target.closest("#hero-go-week")){view="l";sem=true;draw();return}
+  if(e.target.closest("#all-plats")||e.target.closest("#all-week")){view="l";sem=true;draw();return}
+  if(e.target.closest("#all-deals")||e.target.closest("#all-tiers")){view="p";maxPrice=0;draw();return}
+  if(e.target.closest("#toggle-trend")){showAllTrend=!showAllTrend;draw();return}
+  if(e.target.closest("[data-deal-jump]")){e.preventDefault();view="p";maxPrice=0;draw();return}
 
-  const gBtn=e.target.closest("[data-genre]");
-  if(gBtn){
+  const pBtn=e.target.closest("[data-plat]");
+  if(pBtn){
     view="l";
     sem=false;
-    $("ge").value=gBtn.dataset.genre;
+    if(+pBtn.dataset.isgenre){$("ge").value=pBtn.dataset.plat;$("pl").value=""}
+    else{$("pl").value=pBtn.dataset.plat;$("ge").value=""}
     draw();
     return;
   }
 
-  const starCard=e.target.closest("#hero-star-card");
-  if(starCard){
-    if(starCard.dataset.url)window.open(starCard.dataset.url,"_blank","noopener");
-    else{view="l";sem=true;draw()}
+  const tBtn=e.target.closest("[data-tier]");
+  if(tBtn){
+    view="p";
+    maxPrice=+tBtn.dataset.tier;
+    draw();
     return;
   }
 
-  const wCard=e.target.closest("[data-open]");
-  if(wCard){
-    if(wCard.dataset.open)window.open(wCard.dataset.open,"_blank","noopener");
-    else{view="l";$("q").value=wCard.dataset.name||"";draw()}
+  const hCard=e.target.closest("[data-open]");
+  if(hCard){
+    if(hCard.dataset.open)window.open(hCard.dataset.open,"_blank","noopener");
+    else{view="l";$("q").value=hCard.dataset.name||"";draw()}
   }
 });
 
