@@ -320,80 +320,13 @@ select:focus{outline:none;border-color:var(--pur)}
   animation:pop .45s ease both;
 }
 
-/* Painel lateral: Estrela da Semana + Resumo da Semana + Lista da Semana */
-.side-col{display:flex;flex-direction:column;gap:10px;min-width:0}
-.star-box{
-  position:relative;
-  background:
-    radial-gradient(circle at 18% 50%, rgba(214,243,47,.16), transparent 55%),
-    linear-gradient(145deg, rgba(99,91,255,.26), rgba(22,22,32,.96));
-  border:1.5px dashed rgba(214,243,47,.5);
-  border-radius:18px;
-  padding:9px 11px;
-  display:flex;
-  align-items:center;
-  gap:11px;
-}
-.star-thumb-wrap{
-  position:relative;
-  flex:0 0 54px;
-  width:54px;
-  height:70px;
-}
-.star-badge{
-  position:absolute;
-  top:-6px;
-  left:-4px;
-  z-index:2;
-  background:var(--lime);
-  color:#0c0c12;
-  font-size:8.5px;
-  font-weight:800;
-  letter-spacing:.06em;
-  text-transform:uppercase;
-  padding:2px 6px;
-  border-radius:999px;
-  box-shadow:0 2px 6px rgba(0,0,0,.4);
-}
-.star-thumb{
-  width:100%;
-  height:100%;
-  border-radius:11px;
-  border:1.5px solid rgba(59,201,243,.65);
-  object-fit:cover;
-  display:block;
-}
-.star-info{min-width:0;flex:1}
-.star-kicker{
-  font-size:9.5px;
-  font-weight:800;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:var(--lime);
-}
-.star-title{
-  font-family:var(--font-display);
-  font-size:15px;
-  line-height:1.15;
-  color:#fff;
-  margin:2px 0;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-.star-sub{
-  font-size:11.5px;
-  color:var(--mut);
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-
+/* Painel lateral: Resumo da Semana + Lista da Semana */
+.side-col{display:flex;flex-direction:column;gap:12px;min-width:0}
 .radar-box{
   background:var(--card);
   border:1.5px solid var(--bd);
-  border-radius:16px;
-  padding:10px 12px;
+  border-radius:18px;
+  padding:12px 14px;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -406,14 +339,14 @@ select:focus{outline:none;border-color:var(--pur)}
   color:#0c0c12;
   font-family:var(--font-display);
   font-weight:700;
-  font-size:13px;
+  font-size:13.5px;
   line-height:1.1;
-  padding:4px 10px;
+  padding:5px 11px;
   border-radius:999px;
 }
 .radar-platforms{
-  margin-top:5px;
-  font-size:12px;
+  margin-top:6px;
+  font-size:12.5px;
   font-weight:700;
   color:var(--tx);
   white-space:nowrap;
@@ -426,8 +359,8 @@ select:focus{outline:none;border-color:var(--pur)}
   background:rgba(214,243,47,.12);
   color:var(--lime);
   border-radius:999px;
-  padding:6px 11px;
-  font:700 11px/1 var(--font-body);
+  padding:7px 12px;
+  font:700 11.5px/1 var(--font-body);
   cursor:pointer;
   transition:background .15s, color .15s;
 }
@@ -449,15 +382,15 @@ select:focus{outline:none;border-color:var(--pur)}
   height:1px;
   background:linear-gradient(90deg, var(--bd), transparent);
 }
-.side{display:flex;flex-direction:column;gap:6px;min-width:0}
+.side{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;justify-content:space-between}
 .r{
   display:flex;
-  gap:10px;
+  gap:11px;
   align-items:center;
   background:var(--card);
   border:1.5px solid var(--bd);
-  border-radius:14px;
-  padding:6px 8px;
+  border-radius:15px;
+  padding:8px 10px;
   width:100%;
   font:inherit;
   color:inherit;
@@ -467,8 +400,8 @@ select:focus{outline:none;border-color:var(--pur)}
 }
 .r:hover{transform:translateX(3px);background:var(--card2);border-color:var(--pur)}
 .r.on{border-color:var(--lime);background:var(--card2)}
-.im{display:block;flex:none;border-radius:8px;object-fit:cover}
-.r .im{width:38px;height:46px}
+.im{display:block;flex:none;border-radius:9px;object-fit:cover}
+.r .im{width:44px;height:54px}
 .tx{display:block;min-width:0}
 .tx b{display:block;font-size:14px;font-weight:700}
 .tx em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
@@ -774,25 +707,6 @@ const nm=g=>g.l?`<a href="${esc(g.l)}" target="_blank" rel="noopener">${esc(g.n)
 const cvs=g=>{const h=hue(g.n);return g.c?`background:url('${esc(g.c)}') center/cover`:`background:linear-gradient(160deg,hsl(${h} 65% 48%),hsl(${(h+55)%360} 65% 28%))`};
 const mini=(x,k,i)=>`<button class="${k}${i==sel?" on":""}" data-i="${i}"><span class="im" style="${cvs(x)}"></span><span class="tx"><b>${esc(x.n)}</b><em>${wd(x)} · ${esc(x.g)}</em></span></button>`;
 
-function starHtml(g){
-  const h=hue(g.n);
-  const art=g.c||g.b;
-  const thumb=art
-    ?`<img class="star-thumb" src="${esc(art)}" alt="Capa de ${esc(g.n)}">`
-    :`<div class="star-thumb" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,hsl(${h} 75% 52%),#161620);font-family:var(--font-display);font-size:18px;color:#fff">${esc(g.n.slice(0,2).toUpperCase())}</div>`;
-  return `<div class="star-box" id="star-box">
-    <div class="star-thumb-wrap">
-      <span class="star-badge">Avatar</span>
-      ${thumb}
-    </div>
-    <div class="star-info">
-      <div class="star-kicker">Estrela da semana</div>
-      <div class="star-title">${esc(g.n)}</div>
-      <div class="star-sub">${esc(g.g)}${g.s?" · "+esc(g.s):""} · ${wd(g)}</div>
-    </div>
-  </div>`;
-}
-
 function radarHtml(weekGames){
   const total=weekGames.length;
   const counts={};
@@ -842,7 +756,6 @@ function car(){
   return `<div class="top">
     ${heroHtml(t[sel],sel)}
     <div class="side-col">
-      ${starHtml(t[sel])}
       ${radarHtml(t)}
       <div class="lb">Destaques da semana</div>
       <div class="side">${t.slice(0,5).map((x,i)=>mini(x,"r",i)).join("")}</div>
@@ -948,7 +861,6 @@ $("out").addEventListener("click",e=>{
   if(!b||!W.length)return;
   sel=+b.dataset.i;
   $("hero").outerHTML=heroHtml(W[sel],sel);
-  $("star-box").outerHTML=starHtml(W[sel]);
   document.querySelectorAll(".r").forEach(x=>x.classList.toggle("on",+x.dataset.i==sel));
   $("hero").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
