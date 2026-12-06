@@ -1,5 +1,5 @@
 {
- "atualizado": "06/12/2026 06:49",
+ "atualizado": "06/12/2026 12:30",
  "jogos": [
   {
    "n": "Ontos",
@@ -1844,6 +1844,23 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91n5.jpg"
   },
   {
+   "n": "Football Story",
+   "s": "fructus temporum",
+   "d": "2026-12-04",
+   "pr": "d",
+   "p": [
+    "PC",
+    "PS4",
+    "Switch",
+    "Xbox"
+   ],
+   "g": "RPG",
+   "h": 6,
+   "l": "https://www.igdb.com/games/football-story",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7c51.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/zykoxcawc30n6lh1uswq.jpg"
+  },
+  {
    "n": "Sale a Devolver",
    "s": "Red Tape Studio",
    "d": "2027-04-01",
@@ -2256,32 +2273,45 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scs8zl.jpg"
   },
   {
-   "n": "Lost in the Roots",
+   "n": "Sailwind",
    "s": "",
-   "d": "2026",
-   "pr": "t",
-   "p": [
-    "PC"
-   ],
-   "g": "Point-and-click",
-   "h": 5,
-   "l": "https://www.igdb.com/games/lost-in-the-roots",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaabm.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scrzxy.jpg"
-  },
-  {
-   "n": "Oomi's Nook",
-   "s": "Find the Lamp Games",
    "d": "2026-12-06",
    "pr": "d",
    "p": [
     "PC"
    ],
-   "g": "Point-and-click",
+   "g": "Simulação",
+   "h": 1,
+   "l": "https://www.igdb.com/games/sailwind",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4804.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scf6gy.jpg"
+  },
+  {
+   "n": "The Digital Void",
+   "s": "",
+   "d": "2026-12-06",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
    "h": 0,
-   "l": "https://www.igdb.com/games/oomis-nook",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjub.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14dvf.jpg"
+   "l": "https://www.igdb.com/games/the-digital-void",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvii.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy7ff.jpg"
+  },
+  {
+   "n": "Torima Yowa-yowa Clinic",
+   "s": "",
+   "d": "2026-12-06",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Visual Novel",
+   "h": 0,
+   "l": "https://www.igdb.com/games/torima-yowa-yowa-clinic",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduh8.jpg"
   },
   {
    "n": "One Million Cubes",
@@ -2366,7 +2396,7 @@
     "PC"
    ],
    "g": "Estratégia",
-   "h": 0,
+   "h": 1,
    "l": "https://www.igdb.com/games/team-buddies--1",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazgy.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10rdj.jpg"
