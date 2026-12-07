@@ -1,5 +1,5 @@
 {
- "atualizado": "06/12/2026 12:30",
+ "atualizado": "07/12/2026 07:12",
  "jogos": [
   {
    "n": "Ontos",
@@ -200,6 +200,21 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scir48.jpg"
   },
   {
+   "n": "Militsioner",
+   "s": "TallBoys",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "Xbox"
+   ],
+   "g": "Puzzle",
+   "h": 31,
+   "l": "https://www.igdb.com/games/militsioner",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadnd.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91gs.jpg"
+  },
+  {
    "n": "Ikuma: The Frozen Compass",
    "s": "Mooneye Studios",
    "d": "2027",
@@ -214,21 +229,6 @@
    "l": "https://www.igdb.com/games/ikuma-the-frozen-compass",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlg.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw8fo.jpg"
-  },
-  {
-   "n": "Militsioner",
-   "s": "TallBoys",
-   "d": "2027",
-   "pr": "t",
-   "p": [
-    "PC",
-    "Xbox"
-   ],
-   "g": "Puzzle",
-   "h": 30,
-   "l": "https://www.igdb.com/games/militsioner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadnd.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91gs.jpg"
   },
   {
    "n": "Mariachi Legends",
@@ -977,6 +977,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scitp4.jpg"
   },
   {
+   "n": "Murals",
+   "s": "Dlala Studios",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "Aventura",
+   "h": 9,
+   "l": "https://www.igdb.com/games/murals",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vl3.jpg"
+  },
+  {
    "n": "Mr. Records",
    "s": "Glee-Cheese Studio",
    "d": "2027",
@@ -1137,20 +1151,6 @@
    "l": "https://www.igdb.com/games/zwaard",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9br.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scl22y.jpg"
-  },
-  {
-   "n": "Murals",
-   "s": "Dlala Studios",
-   "d": "2027",
-   "pr": "t",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 8,
-   "l": "https://www.igdb.com/games/murals",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhc.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14vl3.jpg"
   },
   {
    "n": "Wild N Chill",
@@ -1341,7 +1341,9 @@
    "h": 7,
    "l": "https://www.igdb.com/games/sandcastle--1",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz9h.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc132w6.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc132w6.jpg",
+   "r": "Em uma praia tropical aquecida pelo sol, construa silenciosamente um imponente castelo de areia. Cave fossos, erga torres e muros e, em seguida, decore com pedaços de madeira, pedras, conchas e algas. Marés suaves, ondas tranquilas e uma paleta de cores relaxante transformam cada construção em um momento de paz e relaxamento.",
+   "ra": 1
   },
   {
    "n": "AGX GP",
@@ -1598,9 +1600,7 @@
    "h": 6,
    "l": "https://www.igdb.com/games/the-regreening",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160wf.jpg",
-   "r": "Restaure um mundo deserto em uma aconchegante simulação soilpunk. Cultive plantas, reconstrua habitats de vida selvagem e revitalize ecossistemas inteiros. Transforme lixo abandonado em ferramentas e decorações, faça amizade com antigos espíritos da natureza e abrace todos os animais enquanto transforma um mundo esquecido em um paraíso próspero.",
-   "ra": 1
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160wf.jpg"
   },
   {
    "n": "Mr Magpie's Harmless Card Game",
@@ -1844,21 +1844,18 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc91n5.jpg"
   },
   {
-   "n": "Football Story",
-   "s": "fructus temporum",
-   "d": "2026-12-04",
-   "pr": "d",
+   "n": "Thief: Reign of Ash",
+   "s": "",
+   "d": "2027",
+   "pr": "t",
    "p": [
-    "PC",
-    "PS4",
-    "Switch",
-    "Xbox"
+    "PC"
    ],
-   "g": "RPG",
-   "h": 6,
-   "l": "https://www.igdb.com/games/football-story",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7c51.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/zykoxcawc30n6lh1uswq.jpg"
+   "g": "Estratégia",
+   "h": 5,
+   "l": "https://www.igdb.com/games/thief-reign-of-ash",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codujg.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc171w1.jpg"
   },
   {
    "n": "Sale a Devolver",
@@ -2273,61 +2270,6 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scs8zl.jpg"
   },
   {
-   "n": "Sailwind",
-   "s": "",
-   "d": "2026-12-06",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 1,
-   "l": "https://www.igdb.com/games/sailwind",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4804.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scf6gy.jpg"
-  },
-  {
-   "n": "The Digital Void",
-   "s": "",
-   "d": "2026-12-06",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Puzzle",
-   "h": 0,
-   "l": "https://www.igdb.com/games/the-digital-void",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvii.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy7ff.jpg"
-  },
-  {
-   "n": "Torima Yowa-yowa Clinic",
-   "s": "",
-   "d": "2026-12-06",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Visual Novel",
-   "h": 0,
-   "l": "https://www.igdb.com/games/torima-yowa-yowa-clinic",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduh8.jpg"
-  },
-  {
-   "n": "One Million Cubes",
-   "s": "",
-   "d": "2026-12-06",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Indie",
-   "h": 0,
-   "l": "https://www.igdb.com/games/one-million-cubes",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvaf.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc173c7.jpg"
-  },
-  {
    "n": "Mik",
    "s": "Stefaaan06",
    "d": "2026-12-07",
@@ -2386,6 +2328,20 @@
    "l": "https://www.igdb.com/games/witch-war-i",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2yp.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15s3j.jpg"
+  },
+  {
+   "n": "Revive! Onsen Town!",
+   "s": "",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/revive-onsen-town--1",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codt01.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxvwq.jpg"
   },
   {
    "n": "Team Buddies",
@@ -2502,6 +2458,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12thn.jpg"
   },
   {
+   "n": "Catacomb",
+   "s": "Arthur Audette",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Ação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/catacomb--2",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5v4.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160hc.jpg"
+  },
+  {
    "n": "Patience Is a Virtue",
    "s": "teaisfortoby!",
    "d": "2026-12-07",
@@ -2530,6 +2500,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13ppp.jpg"
   },
   {
+   "n": "Container Hunter Simulator",
+   "s": "",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/container-hunter-simulator",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coca7i.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc140d4.jpg"
+  },
+  {
    "n": "Death By Taxes",
    "s": "Ruby Rooster",
    "d": "2026-12-07",
@@ -2542,6 +2526,20 @@
    "l": "https://www.igdb.com/games/death-by-taxes",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqk6.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14t4u.jpg"
+  },
+  {
+   "n": "Dadi Kingdom",
+   "s": "Dadi Entertainment",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 1,
+   "l": "https://www.igdb.com/games/dadi-kingdom",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuch.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc152d1.jpg"
   },
   {
    "n": "Abductables",
@@ -2610,8 +2608,22 @@
    "g": "RPG",
    "h": 0,
    "l": "https://www.igdb.com/games/once-upon-a-swagman",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4j1.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15rch.jpg"
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvst.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc174q7.jpg"
+  },
+  {
+   "n": "Trollheim: Gnomes",
+   "s": "",
+   "d": "2026-12-07",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Aventura",
+   "h": 2,
+   "l": "https://www.igdb.com/games/trollheim-gnomes",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduk8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160c1.jpg"
   },
   {
    "n": "The Edutainment Vortex Diner",
@@ -3291,6 +3303,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16z0t.jpg"
   },
   {
+   "n": "Grass Cutting Game",
+   "s": "",
+   "d": "2026-12-08",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 0,
+   "l": "https://www.igdb.com/games/grass-cutting-game",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvl8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1746e.jpg"
+  },
+  {
    "n": "Wish Upon a Llama",
    "s": "",
    "d": "2026-12-09",
@@ -3338,7 +3364,7 @@
   },
   {
    "n": "Attention Deficit: A story about ADHD",
-   "s": "",
+   "s": "Gestmorph Games",
    "d": "2026-12-09",
    "pr": "d",
    "p": [
@@ -3556,7 +3582,7 @@
    "g": "Simulação",
    "h": 0,
    "l": "https://www.igdb.com/games/mar-millions-are-rising",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbk6.jpg",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvkv.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16q44.jpg"
   },
   {
@@ -3701,6 +3727,20 @@
    "l": "https://www.igdb.com/games/panzer-planet",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co935o.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scul2f.jpg"
+  },
+  {
+   "n": "Fire & Brimstone",
+   "s": "PUNKCAKE Délicieux",
+   "d": "2026-12-10",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/fire-and-brimstone--1",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kqb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvuwb.jpg"
   },
   {
    "n": "Outcity",
@@ -4266,6 +4306,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1732t.jpg"
   },
   {
+   "n": "Neonskip Super",
+   "s": "",
+   "d": "2026-12-10",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Música",
+   "h": 0,
+   "l": "https://www.igdb.com/games/neonskip-super",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvp1.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc174g6.jpg"
+  },
+  {
    "n": "Nildigo",
    "s": "",
    "d": "2026-12-11",
@@ -4379,7 +4433,7 @@
   },
   {
    "n": "Ember Express",
-   "s": "",
+   "s": "Plasmafall",
    "d": "2026-12-11",
    "pr": "d",
    "p": [
@@ -4446,22 +4500,6 @@
    "l": "https://www.igdb.com/games/grandpa-loves-trains",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2xa.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15m2p.jpg"
-  },
-  {
-   "n": "Alphadia F",
-   "s": "ExeCreate Inc.",
-   "d": "2026-12-11",
-   "pr": "d",
-   "p": [
-    "PC",
-    "PS5",
-    "Xbox"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/alphadia-f",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod56p.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15u27.jpg"
   },
   {
    "n": "MMOS: MMO Simulator",
@@ -4779,6 +4817,20 @@
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codu1c.jpg"
   },
   {
+   "n": "Pigeon Agents",
+   "s": "",
+   "d": "2026-12-11",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Tiro",
+   "h": 0,
+   "l": "https://www.igdb.com/games/pigeon-agents",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvtj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc174ry.jpg"
+  },
+  {
    "n": "Mad Scientist Simulator – Society of World Destruction",
    "s": "HappyTech",
    "d": "2026-12-12",
@@ -4794,7 +4846,7 @@
   },
   {
    "n": "Project Sena",
-   "s": "",
+   "s": "Huuuuge",
    "d": "2026-12-12",
    "pr": "d",
    "p": [
@@ -4975,6 +5027,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16yq4.jpg"
   },
   {
+   "n": "Goblin Smasher",
+   "s": "Monadra",
+   "d": "2026-12-14",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Indie",
+   "h": 0,
+   "l": "https://www.igdb.com/games/goblin-smasher",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvoa.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc174c7.jpg"
+  },
+  {
    "n": "Standard Procedures",
    "s": "Hipton",
    "d": "2026-12-14",
@@ -5129,6 +5195,231 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1712t.jpg"
   },
   {
+   "n": "Net Raiders",
+   "s": "Obliqon Inc.",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 1,
+   "l": "https://www.igdb.com/games/net-raiders",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99tn.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scv022.jpg"
+  },
+  {
+   "n": "Runes & Revenue",
+   "s": "Borebreaker Studio",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 0,
+   "l": "https://www.igdb.com/games/runes-and-revenue",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpu7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12ad4.jpg"
+  },
+  {
+   "n": "My Type of Goblin: A Climbing ASDFenture",
+   "s": "",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Aventura",
+   "h": 1,
+   "l": "https://www.igdb.com/games/my-type-of-goblin-a-climbing-asdfenture",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8z0.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13i87.jpg"
+  },
+  {
+   "n": "Meander",
+   "s": "Matchstick Studio",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/meander--1",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock9g.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14f27.jpg"
+  },
+  {
+   "n": "Crash Relay",
+   "s": "Clap Games",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Corrida",
+   "h": 0,
+   "l": "https://www.igdb.com/games/crash-relay",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxkf.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc159o9.jpg"
+  },
+  {
+   "n": "Island Miner",
+   "s": "Robot Snail",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/island-miner",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocz7o.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15qpy.jpg"
+  },
+  {
+   "n": "Feral Prince",
+   "s": "",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/feral-prince",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczsi.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15eq8.jpg"
+  },
+  {
+   "n": "Snowed In",
+   "s": "Eredzhepov Rustam",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/snowed-in--1",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2b6.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15k0b.jpg"
+  },
+  {
+   "n": "Whispers From Below",
+   "s": "",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/whispers-from-below",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3t3.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc173rp.jpg"
+  },
+  {
+   "n": "Sunny Orchard",
+   "s": "Korokoro Games",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 1,
+   "l": "https://www.igdb.com/games/sunny-orchard",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcqy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15wvz.jpg"
+  },
+  {
+   "n": "Sort Inc.",
+   "s": "Tipsy Crow",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/sort-inc",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod65g.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16cs2.jpg"
+  },
+  {
+   "n": "Rush Your Band",
+   "s": "",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/rush-your-band",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4if.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15r8x.jpg"
+  },
+  {
+   "n": "Nexus: Eternal Ruin",
+   "s": "Snowy Village Games",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Indie",
+   "h": 0,
+   "l": "https://www.igdb.com/games/nexus-eternal-ruin",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod73k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160yp.jpg"
+  },
+  {
+   "n": "Pave the Universe",
+   "s": "RakRackStudio",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/pave-the-universe",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codti7.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17045.jpg"
+  },
+  {
+   "n": "Kins",
+   "s": "Fodakahn Games",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/kins",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduxe.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc172m0.jpg"
+  },
+  {
+   "n": "Fangtopia: Winter Celebrations",
+   "s": "Absolutely Games",
+   "d": "2026-12-15",
+   "pr": "d",
+   "p": [
+    "PC",
+    "PS5",
+    "Switch"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/fangtopia-winter-celebrations",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvb8.jpg"
+  },
+  {
    "n": "Aeterna Lucis",
    "s": "Aeternum Game Studios",
    "d": "2026-12-03",
@@ -5265,6 +5556,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=5Aiw0UGtePMGhVWUzvhkvd8VLBIn9OJEJ3%2BD4SSwr0k%3D"
   },
   {
+   "n": "Fly'N",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=d3Q8yrkjh1ycVzqnno8svDbbz1ToRxgnpVdVRXoBMlA%3D"
+  },
+  {
+   "n": "2064: Read Only Memories",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=Nb6WIoXrBXpUgPWT0Cv0YmzbiBTNj7021%2BVBmLbrMMQ%3D"
+  },
+  {
    "n": "Crypt of the NecroDancer",
    "st": "GOG",
    "o": 90,
@@ -5275,6 +5590,42 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=lrsvf%2FpbbYaIY8jJEYIhYFdVRbdB5rFU2iYWQIWABzM%3D"
+  },
+  {
+   "n": "Anarcute",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.5,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=7gMaGKat0WxcaKBlOKN8o2%2BVmEPrUwuh0G3r3kJS%2F%2Fg%3D"
+  },
+  {
+   "n": "This Way Madness Lies",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 1.5,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=DrxYs27FZnNCBPLfq2XnAQ%2BclLs%2BMrkekgULDskBN4o%3D"
+  },
+  {
+   "n": "Sunblaze",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.5,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=TiKC813n9L0RWJcOGpdOjIRnqyvZ3ppuKDE3VeRlnqg%3D"
   },
   {
    "n": "Undertale",
@@ -5289,6 +5640,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D"
   },
   {
+   "n": "Green Hell",
+   "st": "Steam",
+   "o": 90,
+   "a": 2.49,
+   "b": 24.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=iUVXeEDqxCFmRDPjCo1c%2BPX3LgmEOhKzlf5f8GcNcAM%3D"
+  },
+  {
    "n": "Valfaris",
    "st": "GOG",
    "o": 90,
@@ -5299,6 +5662,90 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D"
+  },
+  {
+   "n": "World Splitter",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 0.8,
+   "b": 7.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D"
+  },
+  {
+   "n": "Deathtrap",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 2.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=BjftrJNlNWhwa1WnQbhUdiM2M7WsTw8tN9aLx8qCQ3I%3D"
+  },
+  {
+   "n": "Floppy Knights",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 3.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=jGqsVhB8o9Cxsd1mVzmczzTg8xJ%2FfBtfthc7qG3G%2FlY%3D"
+  },
+  {
+   "n": "Figment 2: Creed Valley",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 2.5,
+   "b": 24.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=%2BiYLKUsKJN6OYl2YruUUW5pOxgppLLQ7jYxmzmEsxz0%3D"
+  },
+  {
+   "n": "Ultra Street Fighter IV",
+   "st": "Gamesplanet",
+   "o": 88,
+   "a": 3.73,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=2k1iHZIVamMaeIML72kmPdWGf4NQ8jot82VwCgAExQg%3D"
+  },
+  {
+   "n": "Ghost of a Tale",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 2.5,
+   "b": 24.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=20kbKVJnhD3JbRMV3o%2FBBmqT4VzIvoaJDCZnvrHEeXM%3D"
+  },
+  {
+   "n": "Assassins Creed Origins",
+   "st": "Gamesplanet",
+   "o": 86,
+   "a": 8.34,
+   "b": 59.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=3CpNNHXuDEyTaCBHpIQLUvhl5i4iOflHQjd4JUljIVw%3D"
   },
   {
    "n": "Shadow Tactics: Blades of the Shogun",
@@ -5313,6 +5760,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
   },
   {
+   "n": "Beholder 2",
+   "st": "Steam",
+   "o": 90,
+   "a": 1.79,
+   "b": 17.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=J3sW%2BauwYqn7qMPW5EMom4W9doRLGVBk9YFivi1e00s%3D"
+  },
+  {
    "n": "Tower of Time",
    "st": "Steam",
    "o": 93,
@@ -5323,6 +5782,30 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=gguSIDvjtEBR2As2%2FU3Glxf0%2Fjy54H%2F1eY6OEMUsSy8%3D"
+  },
+  {
+   "n": "The Forest Quartet",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=MuNSymt50MxV1vRARMXxYUi%2FhP8HKMY7ADAwiZTukNQ%3D"
+  },
+  {
+   "n": "The Incredible Adventures of Van Helsing",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.5,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=PGsV%2FIohuC2TU%2BHRzSR8yjWxxDgexXoRXAsdEGWpkPk%3D"
   },
   {
    "n": "GRIP: Combat Racing",
@@ -5361,6 +5844,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=O7ecxbHHnDCgRMTk2eTqsHQHbL%2FkbXqFiXRtFXw%2FQEw%3D"
   },
   {
+   "n": "Trinity Fusion",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 3.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=UxH8EGTpqC29UTIe9nsmUA1AXH7RZumMKjYpwwsPKI0%3D"
+  },
+  {
+   "n": "HyperParasite",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.8,
+   "b": 17.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=SK7%2FzJCDF%2FQA7ESg7dP8CiALm7ma%2BwiymiKUf8zVSdM%3D"
+  },
+  {
    "n": "Blasphemous",
    "st": "Steam",
    "o": 90,
@@ -5371,6 +5878,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=ZSLJFGK%2FaxD5j5hNK7BA0qH9XeE1LPRUJ2TshhWAtxg%3D"
+  },
+  {
+   "n": "Freaking Meatbags",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=FLKfu9DzO8L3LgoVu1RYHTa67PislrejhSs3%2FEq9mpA%3D"
   },
   {
    "n": "Project Warlock",
@@ -5385,6 +5904,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=kHGFjLRC8FsW%2BaP58C8YVg6vSyDpgYeDxzukpKqnBN4%3D"
   },
   {
+   "n": "Resident Evil 4",
+   "st": "Gamesplanet",
+   "o": 77,
+   "a": 9.24,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=W4Nih0C8IxERiLTCt9ahetRSokGwUb%2B7%2FcYLCzWwSDM%3D"
+  },
+  {
+   "n": "Assassins Creed Brotherhood",
+   "st": "Gamesplanet",
+   "o": 76,
+   "a": 4.73,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=wBMwcMEpIL0yaGPzy8mwrtLfFY%2FOKEv0u5lADLAHNzA%3D"
+  },
+  {
    "n": "Space Haven",
    "st": "Steam",
    "o": 66,
@@ -5395,6 +5938,66 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=mPk9sfMall3e%2B%2FJnobTB02%2BQfXA5T1b%2FwSEjONl4Yak%3D"
+  },
+  {
+   "n": "Yoku's Island Express",
+   "st": "Gamesplanet",
+   "o": 82,
+   "a": 3.63,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=VEBldYrmf6%2F6MMnDfnfa1pbcnkt3IlyuB4cK1TTeMVo%3D"
+  },
+  {
+   "n": "The Blind Prophet",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 2.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=NlzcoBCIa7SFwVlVdsPHHw01Pp52Gg3AjvmfLNpzNhs%3D"
+  },
+  {
+   "n": "Dragons Dogma: Dark Arisen",
+   "st": "Gamesplanet",
+   "o": 85,
+   "a": 4.55,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=ysKdl1OvJwsQiVWgb%2FOSOgg8gClSkTkrLRaoDMPe6gk%3D"
+  },
+  {
+   "n": "Assassins Creed Odyssey",
+   "st": "Gamesplanet",
+   "o": 82,
+   "a": 10.99,
+   "b": 59.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=euR5M27vzPFgHwXpUDq1%2BIbWE6GpS0N3WlUYavaUezs%3D"
+  },
+  {
+   "n": "MONSTER HUNTER RISE",
+   "st": "Gamesplanet",
+   "o": 81,
+   "a": 7.44,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=Wiss%2FOAvoe3MV7214OmPR3GvyiaX08xJwNuBLb9Lld4%3D"
   },
   {
    "n": "RoboCop: Rogue City",
@@ -5409,6 +6012,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=d%2FXXjbO7jDIH8lSTy2bcGxzfizt4ks30TNnN9hb7Zss%3D"
   },
   {
+   "n": "Evans Remains",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 1.05,
+   "b": 6.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=2qjw1Md31z68BaFzKAAOeIjGtrT0NuwQMP6566568cw%3D"
+  },
+  {
+   "n": "Desperados III",
+   "st": "Gamesplanet",
+   "o": 80,
+   "a": 8.11,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=KA7djDBFX1WyM0wC7DxSDakeJl534r%2B6vQ13kztzeSo%3D"
+  },
+  {
    "n": "Alan Wake",
    "st": "Steam",
    "o": 85,
@@ -5419,6 +6046,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D"
+  },
+  {
+   "n": "Mega Man 11",
+   "st": "Gamesplanet",
+   "o": 86,
+   "a": 4.28,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=t5%2Fj3bVMwgdA8HWFhdobeUqBeuOp1bCbgJirYezOhQY%3D"
   },
   {
    "n": "The Darkness II",
@@ -5469,6 +6108,30 @@
    "l": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D"
   },
   {
+   "n": "Nuclear Blaze",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 1.5,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=x5%2BN6NbbSe3HuNzS2SILlEvAlMYdW9%2F07m0%2BMeVkvKM%3D"
+  },
+  {
+   "n": "Astrologaster",
+   "st": "GamersGate",
+   "o": 85,
+   "a": 1.5,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=V%2BxOg90nDXHjBLDV4m4QuTepQjfZ1%2F7XhJPc7kFAs5g%3D"
+  },
+  {
    "n": "Train Station Renovation",
    "st": "Steam",
    "o": 92,
@@ -5491,6 +6154,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=65BeHTvWWhNZtgp%2FR3mXluBiye8yNPVo4Q5%2Fl9bm2go%3D"
+  },
+  {
+   "n": "Assassins Creed II",
+   "st": "Gamesplanet",
+   "o": 76,
+   "a": 4.73,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=hS2FedUd8crDvVKsD2T7qA%2BgHj7X6iBytB63DXq9jFs%3D"
   },
   {
    "n": "Control Ultimate Edition",
@@ -5551,390 +6226,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=vC4lz%2Bsp3t6YpAZviUl2dwqCVg9GxCt6HNKIsB4rMPY%3D"
-  },
-  {
-   "n": "Resident Evil 2",
-   "st": "Steam",
-   "o": 80,
-   "a": 7.99,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=wfO%2F2i0XG%2FAvVi9EAI2k%2FBVnHsZMNGA%2FvrDGUw%2BZz7g%3D"
-  },
-  {
-   "n": "Darkest Dungeon",
-   "st": "GOG",
-   "o": 85,
-   "a": 3.75,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=JnBk4IX0s6mlqcMiPeMtFu5apzwU3Lwk%2BEqWvDRVALA%3D"
-  },
-  {
-   "n": "Blasphemous",
-   "st": "GOG",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=tpCXyHvye8XFCv37qAIKVJA1S2nt%2B0CFRmHtZ8Z4PTc%3D"
-  },
-  {
-   "n": "Tower of Time",
-   "st": "GOG",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=GSOrgVUo%2B0oAECi3QJPSzKkAvVT6iybjTQn30MLQDdM%3D"
-  },
-  {
-   "n": "Mortal Kombat 11 Ultimate",
-   "st": "AllYouPlay",
-   "o": 85,
-   "a": 9.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=Tp63fvlSKdwl9SwjApEsMs48VlSXVJTLHjvNHJZkW5Y%3D"
-  },
-  {
-   "n": "The Inner World - The Last Wind Monk",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=Wa5qiz7qG5nJuDKq5uViAywtw8kcM95uODQ96RKRb3Q%3D"
-  },
-  {
-   "n": "Reventure",
-   "st": "GOG",
-   "o": 83,
-   "a": 0.85,
-   "b": 4.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=ggMIyHCV2Tn%2BBGfzxRFGuVfYoB05kJFK59M7BnvvLX4%3D"
-  },
-  {
-   "n": "Frostpunk",
-   "st": "GOG",
-   "o": 85,
-   "a": 4.49,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=MdJHeKC7Lj9k1uZ%2FTOB3JGzx0t%2Bka09IznD%2F64rfZY4%3D"
-  },
-  {
-   "n": "This War of Mine",
-   "st": "GOG",
-   "o": 85,
-   "a": 2.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=lmP7iMltl9w2CM1BHd7Tc%2BGdBLqxR7mEzE3pUNtFuoQ%3D"
-  },
-  {
-   "n": "Torchlight II",
-   "st": "GOG",
-   "o": 80,
-   "a": 3.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=7EgDuYEpeX%2FQrsHxboZyor%2Fb4Nv5cjoEN8MSVZzMJIU%3D"
-  },
-  {
-   "n": "Owlboy",
-   "st": "GOG",
-   "o": 80,
-   "a": 3.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=wlO0uj%2BpR6NCBe9ttU75cemk%2FAiOvUkn0qYXP0graT8%3D"
-  },
-  {
-   "n": "The Textorcist: The Story of Ray Bibbia",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.49,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=yHwHEUOSnAYu2oHH4egqsPEsay39S2LKabnrOT2v2JM%3D"
-  },
-  {
-   "n": "2064: Read Only Memories",
-   "st": "Steam",
-   "o": 90,
-   "a": 0.99,
-   "b": 9.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=QaiTeKbuVG9SfDpu1wOPE%2BLS8jCQkoF8Q%2FP8bbbRdWo%3D"
-  },
-  {
-   "n": "RAILGRADE",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.99,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=VulKM%2Br1T%2BB7T3BQ0el7lvaw%2F%2Fyl%2B495d0vbrZsMPyU%3D"
-  },
-  {
-   "n": "Outcast - Second Contact",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.49,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=XL9FgpoYgMZSx%2Bk5vOVehot5UQ6%2FifS2E2kxfLsjxCI%3D"
-  },
-  {
-   "n": "The Last Campfire",
-   "st": "AllYouPlay",
-   "o": 90,
-   "a": 1.5,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=BGynjkFxzGNcfdyOzxaYrOPA77VcW01hg6NnFZP0A%2Bg%3D"
-  },
-  {
-   "n": "RUINER",
-   "st": "GOG",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=HsZsVcVIcHh1c%2BasB8AqRjeMRgjov2hKXiwGoyzwOZQ%3D"
-  },
-  {
-   "n": "Hell Pie",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=EWCWRdJCZ%2BEF8cUCE32v1VCqy7BC7CJU0ujmEZJDizQ%3D"
-  },
-  {
-   "n": "The Coma 2: Vicious Sisters",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.49,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=vApH4UmO%2B8DOllTIbdfb%2FJsU%2BEL198mVHGn0N6NOwGc%3D"
-  },
-  {
-   "n": "Darkwood",
-   "st": "AllYouPlay",
-   "o": 90,
-   "a": 2.0,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=0QIHfUK9P0gxQd5yYmUWvZcSTc9dxTLzJD7IYl6OoRw%3D"
-  },
-  {
-   "n": "Metro 2033 Redux",
-   "st": "Fanatical",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D"
-  },
-  {
-   "n": "House Flipper",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=t6b4dfNdKj43qsHMGdGMX6X7lq7vp9TF6BlmLmqn1C8%3D"
-  },
-  {
-   "n": "SteamWorld Heist",
-   "st": "Steam",
-   "o": 90,
-   "a": 1.49,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=7v8eMWiU1mHorPOUtLlAi91DMIWhCoquw7wSDBg%2FzkI%3D"
-  },
-  {
-   "n": "Sherlock Holmes: Crimes and Punishments",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.99,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=OAQUg%2BEUSa12yQ4l1fQHIxcmFosoe4kMs56lo%2F8Ihgw%3D"
-  },
-  {
-   "n": "Beyond: Two Souls",
-   "st": "WinGameStore",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=Gh1iZn6voDK1O0nMXqVmXaEw4cLI%2FRBdO00UldzaEgo%3D"
-  },
-  {
-   "n": "Dragons Dogma: Dark Arisen",
-   "st": "Steam",
-   "o": 84,
-   "a": 4.79,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=QL1VVhK4Jh1GQS0ASAxcwzrmhph6eAAxYAGaAn169TY%3D"
-  },
-  {
-   "n": "Pumpkin Jack",
-   "st": "Steam",
-   "o": 93,
-   "a": 2.09,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=541etrrm0EjvykMP1tVHfk1xno%2FAAftiaKsLTSkMmXk%3D"
-  },
-  {
-   "n": "Half-Life: Alyx",
-   "st": "Steam",
-   "o": 75,
-   "a": 15.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=o8vfakRP1Fk4UFNZPw3f7xCLtxfF5HJB%2BkifJVmV%2Bwo%3D"
-  },
-  {
-   "n": "FAR: Lone Sails",
-   "st": "GOG",
-   "o": 85,
-   "a": 2.25,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=fNuys0Xd5yjdwDc9DLFY0VWvb0Dc6pv3dgeoswYBbBA%3D"
-  },
-  {
-   "n": "Severed Steel",
-   "st": "GOG",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=QXpbQ6zHSyn0AswKjaya3%2Btpo0%2Bb%2BDAz0G6Ws8cYQo0%3D"
-  },
-  {
-   "n": "Onde",
-   "st": "GamersGate",
-   "o": 93,
-   "a": 0.98,
-   "b": 13.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=IFbEEpRYwjR5XSgsbPlsqlhKs%2FhhEooIJswSVDLwSas%3D"
-  },
-  {
-   "n": "Syberia II",
-   "st": "AllYouPlay",
-   "o": 90,
-   "a": 1.29,
-   "b": 12.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=T5Ow8C6rkYBuXrZy%2BTfiIYo8sWUJuzGckPuTofBJVKA%3D"
   }
  ]
 }
