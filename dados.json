@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12/2026 06:31",
+ "atualizado": "20/12/2026 06:29",
  "jogos": [
   {
    "n": "Ontos",
@@ -2271,38 +2271,6 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14anl.jpg"
   },
   {
-   "n": "Scratch It! Lucky Cards",
-   "s": "Play365",
-   "d": "2026-12-19",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 1,
-   "l": "https://www.igdb.com/games/scratch-it-lucky-cards",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1x2.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15bl0.jpg",
-   "r": "Raspe raspadinhas, descubra recompensas escondidas e aprimore suas habilidades neste jogo casual relaxante. Descubra temas únicos, colete tesouros e aumente sua sorte raspando uma cartela de cada vez.",
-   "ra": 1
-  },
-  {
-   "n": "Crack Toss!",
-   "s": "Red Top Studios",
-   "d": "2026-12-19",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Puzzle",
-   "h": 0,
-   "l": "https://www.igdb.com/games/crack-toss",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxz7.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17a9o.jpg",
-   "r": "Quem imaginaria que jogar balas de menta na bunda dos outros poderia ser tão competitivo? Crack Toss! é um jogo de quebra-cabeça de física cômica repleto de arremessos malucos, perigos ridículos e fantasias extravagantes. Jogue balas de menta por entre obstáculos desafiadores para acabar de vez com o problema fedorento de um faz-tudo.",
-   "ra": 1
-  },
-  {
    "n": "1,000,000 Zombies",
    "s": "Nihat Temel",
    "d": "2026-12-20",
@@ -2394,7 +2362,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/of-the-devil-episode-3",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5vf.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179l4.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179l4.jpg",
+   "r": "Morgan se vê no centro das atenções enquanto o Estado conduz um julgamento de bruxaria para se livrar de uma de suas críticas mais contundentes, mas ela se recusa a fazer papel de boba no turbilhão de teatro político que se aproxima.",
+   "ra": 1
   },
   {
    "n": "Spin Cycle",
@@ -2408,7 +2378,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/spin-cycle",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4xj.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13iz9.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13iz9.jpg",
+   "r": "Um jogo de estratégia roguelite em que você faz a contabilidade do submundo do crime. Aceite contratos de cartéis e regimes sancionados, movimente dinheiro por mais de 20 jurisdições, opere no mercado de moedas sancionadas. E não mexa com a Interpol.",
+   "ra": 1
   },
   {
    "n": "Textures Not Found",
@@ -3002,6 +2974,62 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hs2.jpg"
   },
   {
+   "n": "Plobania 47/B",
+   "s": "Two Bites",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/plobania-47-slash-b",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0cy.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1360e.jpg"
+  },
+  {
+   "n": "Bound by Fate: Cursed Soulmates",
+   "s": "VeryFatCat and Friends",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Visual Novel",
+   "h": 0,
+   "l": "https://www.igdb.com/games/bound-by-fate-cursed-soulmates",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhru.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16kyu.jpg"
+  },
+  {
+   "n": "Eudia of the Sky City",
+   "s": "",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/eudia-of-the-sky-city",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzli.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ggn.jpg"
+  },
+  {
+   "n": "Borrowed Glow",
+   "s": "",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/borrowed-glow",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ggs.jpg"
+  },
+  {
    "n": "Aeterna Lucis",
    "s": "Aeternum Game Studios",
    "d": "2026-12-03",
@@ -3114,7 +3142,7 @@
    "l": "https://www.cheapshark.com/redirect?dealID=FSU%2FQCeRl9oHGssyhSon5TD8FnLNOvL86BLM6LpLN00%3D"
   },
   {
-   "n": "PlateUp!",
+   "n": "1000xRESIST",
    "st": "Epic Games Store",
    "o": 100,
    "a": 0.0,
@@ -3123,7 +3151,7 @@
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=fG6eP3SUhnupvF8egXJv0jpQZdvvVhvfmG%2FEOmTL0hw%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=%2FQxRH5BHPt6qahAr1o9be5IlmAMePjUmniWTDTAU81U%3D"
   },
   {
    "n": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
@@ -3366,6 +3394,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D"
   },
   {
+   "n": "Shadow Tactics: Blades of the Shogun",
+   "st": "GameBillet",
+   "o": 93,
+   "a": 2.85,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D"
+  },
+  {
    "n": "BioShock",
    "st": "GamersGate",
    "o": 80,
@@ -3510,6 +3550,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=AimE3rsevIwRCkXQTWfjIEfwKcb%2Ft6G3a2IL%2Fvi5nWg%3D"
   },
   {
+   "n": "Alan Wake",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 1.2,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
+  },
+  {
    "n": "LIMBO",
    "st": "Steam",
    "o": 90,
@@ -3534,6 +3586,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
   },
   {
+   "n": "Control Ultimate Edition",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 3.35,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=OONiF331%2FY%2FJ5L0WI0QS%2F59RqU%2BK7AdIrv7UOnDvQXs%3D"
+  },
+  {
    "n": "BioShock 2",
    "st": "GamersGate",
    "o": 90,
@@ -3556,6 +3620,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
+  },
+  {
+   "n": "Prison Architect",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 2.51,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
   },
   {
    "n": "Sid Meiers Civilization VI",
@@ -3594,6 +3670,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=vrL3GEG4hfW4ygd8ciHwmz0%2F2OlDCMlR%2Fuf1ZjXjaGY%3D"
   },
   {
+   "n": "Aces and Adventures",
+   "st": "GameBillet",
+   "o": 90,
+   "a": 2.0,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D"
+  },
+  {
    "n": "Valfaris",
    "st": "GameBillet",
    "o": 91,
@@ -3604,6 +3692,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D"
+  },
+  {
+   "n": "Fell Seal: Arbiter's Mark",
+   "st": "GameBillet",
+   "o": 92,
+   "a": 2.5,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=cdExvHfuzxhB89sHpHN1krDTJ1lh8RtXaCu29aAfOJc%3D"
   },
   {
    "n": "INSIDE",
@@ -3654,6 +3754,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=5qNQBU%2FSeUAniebtVwrJzhQeQdlc0kyRTcV7UJSqKUk%3D"
   },
   {
+   "n": "DRAGON BALL FighterZ",
+   "st": "GameBillet",
+   "o": 90,
+   "a": 5.95,
+   "b": 59.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=fnIF8ihdsFRFc%2BJxHbXUPu5ILPd6tlYwLAlY8zTreI0%3D"
+  },
+  {
    "n": "The LEGO Games Bundle",
    "st": "GOG",
    "o": 87,
@@ -3664,18 +3776,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=lx1Ldqb2ETEm0PJHIwoF8aVhlAvtMNpyHN%2B3M64aUek%3D"
-  },
-  {
-   "n": "Shadow Tactics: Blades of the Shogun",
-   "st": "GameBillet",
-   "o": 92,
-   "a": 3.15,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D"
   },
   {
    "n": "Lacuna  A Sci-Fi Noir Adventure",
@@ -3736,78 +3836,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=5xRuVIgFiH0TW2PTPJPlTN4NYMjAt4bg3p1CvKMMJv8%3D"
-  },
-  {
-   "n": "Sid Meiers Civilization VI",
-   "st": "GreenManGaming",
-   "o": 90,
-   "a": 6.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=IVz1ISLafRz22ShQTBwlcHsYMiqp4CQr1d5LcQXicTo%3D"
-  },
-  {
-   "n": "Sid Meiers Civilization VI",
-   "st": "GamersGate",
-   "o": 90,
-   "a": 6.0,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=ckx0u2bxCeKbtaweJyEGoXjAnjp9XAYGtAj83Pb6w4s%3D"
-  },
-  {
-   "n": "Aces and Adventures",
-   "st": "GameBillet",
-   "o": 90,
-   "a": 2.0,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D"
-  },
-  {
-   "n": "Valfaris",
-   "st": "Steam",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=1WnSkUl4HVy1GxtpZRKBJ5QaMwxwg%2Fyof1cdmMwAGbE%3D"
-  },
-  {
-   "n": "Valfaris",
-   "st": "WinGameStore",
-   "o": 90,
-   "a": 2.49,
-   "b": 24.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=NgYEAYo8KDLn0djGUJ4o0OxjV1glpnzRhrA5rnmrG%2F8%3D"
-  },
-  {
-   "n": "Shadow Tactics: Blades of the Shogun",
-   "st": "Steam",
-   "o": 90,
-   "a": 3.99,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=j2lexFQ%2Fx%2FOeqECYZgxWgBxj7YX3hcQs0N3Y8mn8kHk%3D"
   }
  ]
 }
