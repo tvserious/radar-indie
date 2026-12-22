@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 06:52",
+ "atualizado": "22/12/2026 06:45",
  "jogos": [
   {
    "n": "Ontos",
@@ -29,7 +29,7 @@
     "Xbox"
    ],
    "g": "RPG",
-   "h": 75,
+   "h": 76,
    "l": "https://www.igdb.com/games/witchbrook",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/izgkcqt4yazm0wziegfe.jpg"
@@ -1284,6 +1284,21 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hjm.jpg"
   },
   {
+   "n": "Among Us Story: On Guard",
+   "s": "Innersloth",
+   "d": "2027-02-17",
+   "pr": "d",
+   "p": [
+    "PC",
+    "Switch"
+   ],
+   "g": "Aventura",
+   "h": 7,
+   "l": "https://www.igdb.com/games/among-us-story-on-guard",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nrf.jpg"
+  },
+  {
    "n": "MegaGum",
    "s": "N-Zone",
    "d": "2027",
@@ -1363,6 +1378,22 @@
    "l": "https://www.igdb.com/games/rockbeasts",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvi5h.jpg"
+  },
+  {
+   "n": "Barkour",
+   "s": "Varsav Game Studios",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "PS5",
+    "Xbox"
+   ],
+   "g": "Plataforma",
+   "h": 7,
+   "l": "https://www.igdb.com/games/barkour--1",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctopm.jpg"
   },
   {
    "n": "Gummy Nightmares",
@@ -1449,21 +1480,6 @@
    "l": "https://www.igdb.com/games/burn-9",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6u8.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13oh7.jpg"
-  },
-  {
-   "n": "Among Us Story: On Guard",
-   "s": "Innersloth",
-   "d": "2027-02-17",
-   "pr": "d",
-   "p": [
-    "PC",
-    "Switch"
-   ],
-   "g": "Aventura",
-   "h": 6,
-   "l": "https://www.igdb.com/games/among-us-story-on-guard",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13nrf.jpg"
   },
   {
    "n": "The 9th Dragon",
@@ -1635,22 +1651,6 @@
    "l": "https://www.igdb.com/games/eldritch-empathy",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8d9.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctor1.jpg"
-  },
-  {
-   "n": "Barkour",
-   "s": "Varsav Game Studios",
-   "d": "2027",
-   "pr": "t",
-   "p": [
-    "PC",
-    "PS5",
-    "Xbox"
-   ],
-   "g": "Plataforma",
-   "h": 6,
-   "l": "https://www.igdb.com/games/barkour--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sctopm.jpg"
   },
   {
    "n": "Children of Saturn",
@@ -2270,509 +2270,6 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15cih.jpg"
   },
   {
-   "n": "Mike Goes on Hike",
-   "s": "Lazy Raccoon Games",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 1,
-   "l": "https://www.igdb.com/games/mike-goes-on-hike",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coderh.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/pumeivejktgttww2h2bl.jpg",
-   "r": "Torne-se um verdadeiro turista no Mike Goes on Hike! Paisagens selvagens incríveis, uma atmosfera indescritível de caminhadas e importantes lições de vida estão esperando por você. Vá até o fim para atender ao pedido do seu amado avô.",
-   "ra": 1
-  },
-  {
-   "n": "Fishing Up",
-   "s": "Dual Cluster Studios",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/fishing-up",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9w8j.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scx4c3.jpg",
-   "r": "Pegue 48 peixes únicos e complete coleções em um jogo de pesca relaxante. Explore diferentes locais, use várias iscas e varas e aproveite uma experiência de pesca tranquila.",
-   "ra": 1
-  },
-  {
-   "n": "Donkey Jump: In the Loop",
-   "s": "Nue Games",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/donkey-jump-in-the-loop",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadwc.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scyv9j.jpg",
-   "r": "Pule, construa e sobreviva! Guie um burro atrapalhado por circuitos intermináveis com caminhos baseados em cartas e desafios imprevisíveis.",
-   "ra": 1
-  },
-  {
-   "n": "The Dowsing",
-   "s": "StirSystem Inc.",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Indie",
-   "h": 1,
-   "l": "https://www.igdb.com/games/the-dowsing",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssb.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz9mr.jpg",
-   "r": "Você entrou em uma mina de ouro lacrada, sonhando com uma fortuna. Tudo o que você pode contar é com sua varinha de radiestesia. É ouro que está além da sua reação, ou é......?",
-   "ra": 1
-  },
-  {
-   "n": "Of the Devil: Episode 3",
-   "s": "Nth Circle",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Point-and-click",
-   "h": 0,
-   "l": "https://www.igdb.com/games/of-the-devil-episode-3",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5vf.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179l4.jpg",
-   "r": "Morgan se vê no centro das atenções enquanto o Estado conduz um julgamento de bruxaria para se livrar de uma de suas críticas mais contundentes, mas ela se recusa a fazer papel de boba no turbilhão de teatro político que se aproxima.",
-   "ra": 1
-  },
-  {
-   "n": "Oceanarium Fishing",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 0,
-   "l": "https://www.igdb.com/games/oceanarium-fishing",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjdd.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12002.jpg",
-   "r": "Um simulador relaxante de pesca e vida na ilha, onde você navega pelo oceano, aprimora seu barco e sua vara de pesca e escolhe vender seus peixes ou exibir peixes raros em um aquário gigante na sua própria ilha.",
-   "ra": 1
-  },
-  {
-   "n": "Spin Cycle",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/spin-cycle",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0d8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13iz9.jpg"
-  },
-  {
-   "n": "Textures Not Found",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 0,
-   "l": "https://www.igdb.com/games/textures-not-found",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7om.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc169pm.jpg"
-  },
-  {
-   "n": "Rainbow Tower Defense",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Puzzle",
-   "h": 1,
-   "l": "https://www.igdb.com/games/rainbow-tower-defense",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu19.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc151co.jpg",
-   "r": "O Rainbow Tower Defense revoluciona a mecânica tradicional de defesa de torres ao eliminar completamente os ataques diretos das torres. Em vez disso, as linhas de conexão desenhadas entre as torres atuam como a principal arma e linha de defesa.",
-   "ra": 1
-  },
-  {
-   "n": "Highway Station Simulator",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/highway-station-simulator",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod35f.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15u3y.jpg"
-  },
-  {
-   "n": "Legacy of Mind",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/legacy-of-mind",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3l8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15oco.jpg"
-  },
-  {
-   "n": "Just Shovel It!",
-   "s": "Midnight Gaming Studios",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/just-shovel-it",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod418.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15opm.jpg"
-  },
-  {
-   "n": "Homeguard",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/homeguard",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4j3.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15rcu.jpg"
-  },
-  {
-   "n": "Kill or Be Killed",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/kill-or-be-killed--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod793.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc160yl.jpg"
-  },
-  {
-   "n": "Cry Wolf",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/cry-wolf",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codatq.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16err.jpg"
-  },
-  {
-   "n": "The Gloaming Hand",
-   "s": "Offworld Corporation",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/the-gloaming-hand",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgdh.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16w1z.jpg"
-  },
-  {
-   "n": "Card Werewolf: Buzzrow Academy",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/card-werewolf-buzzrow-academy",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwzc.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc177aj.jpg"
-  },
-  {
-   "n": "Crooked Crumbs",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/crooked-crumbs",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx71.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17a6x.jpg"
-  },
-  {
-   "n": "The Blackiron Tithe",
-   "s": "MediaVerse Labs",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Plataforma",
-   "h": 0,
-   "l": "https://www.igdb.com/games/the-blackiron-tithe",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxbo.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17a5r.jpg"
-  },
-  {
-   "n": "Jelly Heads",
-   "s": "Vinteset Studios",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/jelly-heads",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxwt.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179z0.jpg"
-  },
-  {
-   "n": "Shovel That Snow: Nordic Cleaner",
-   "s": "Aedani Studio",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/shovel-that-snow-nordic-cleaner",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzl6.jpg"
-  },
-  {
-   "n": "augmenTD",
-   "s": "Brozilla_tv",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/augmentd",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0dr.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ivq.jpg"
-  },
-  {
-   "n": "Loot & Run",
-   "s": "Maki Studio",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 0,
-   "l": "https://www.igdb.com/games/loot-and-run",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0h3.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17j35.jpg"
-  },
-  {
-   "n": "Peak Immortal",
-   "s": "Zhang Yuanbo",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/peak-immortal",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0h4.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17j3d.jpg"
-  },
-  {
-   "n": "Recurse.D",
-   "s": "Almatarien",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/recurse-dot-d",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0hb.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17j4z.jpg"
-  },
-  {
-   "n": "Delve & Ditch",
-   "s": "Ikemoto Systems",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/delve-and-ditch",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0i6.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17j9d.jpg"
-  },
-  {
-   "n": "Salva's Ludo",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/salvas-ludo",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0i7.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17j8y.jpg"
-  },
-  {
-   "n": "Zoocatchers",
-   "s": "",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 0,
-   "l": "https://www.igdb.com/games/zoocatchers",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0i1.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ja7.jpg"
-  },
-  {
-   "n": "Fail Forward",
-   "s": "JonnyProductions",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Plataforma",
-   "h": 0,
-   "l": "https://www.igdb.com/games/fail-forward",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0kw.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17joq.jpg"
-  },
-  {
-   "n": "Snowy Day",
-   "s": "JG Studio",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/snowy-day",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0ky.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jne.jpg"
-  },
-  {
-   "n": "Necromancer's Domain",
-   "s": "Akanecromancer",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/necromancers-domain",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0kx.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jnq.jpg"
-  },
-  {
-   "n": "Anef Liffa: Tree of Hope",
-   "s": "STAnchors",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Puzzle",
-   "h": 0,
-   "l": "https://www.igdb.com/games/anef-liffa-tree-of-hope",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0l6.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jon.jpg"
-  },
-  {
-   "n": "Overloaded: Tower Delivery",
-   "s": "AknfoxGames",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/overloaded-tower-delivery",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0l4.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jo4.jpg"
-  },
-  {
-   "n": "HappyBirthdayOnline",
-   "s": "KomeFukuro",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Indie",
-   "h": 0,
-   "l": "https://www.igdb.com/games/happybirthdayonline",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0lb.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jpg.jpg"
-  },
-  {
-   "n": "My First Tarot Reading!: A Tale From Arcana Academy of Magic - Major Arcana",
-   "s": "Lili Studio",
-   "d": "2026-12-21",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Aventura",
-   "h": 0,
-   "l": "https://www.igdb.com/games/my-first-tarot-reading-a-tale-from-arcana-academy-of-magic-major-arcana",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0lg.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17jq5.jpg"
-  },
-  {
    "n": "Bubbits",
    "s": "Team Flow",
    "d": "2026-12-22",
@@ -2784,7 +2281,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/bubbits",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ndz.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw7sh.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw7sh.jpg",
+   "r": "Estoure bolhas até a vitória em um colorido Bubble Shooter de última geração. Perfeito para jogadores casuais e competitivos! Participe de um Battle Royale com 25 jogadores, jogue contra amigos ou jogue sozinho. Personalize seu campo de jogo, use os poderes especiais e participe de eventos de batalha malucos que agitam o jogo!",
+   "ra": 1
   },
   {
    "n": "Wildseed",
@@ -2798,7 +2297,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/wildseed",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5z0.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy1rl.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scy1rl.jpg",
+   "r": "Um jogo relaxante em que você cultiva plantas e atrai criaturas enquanto constrói seu jardim. Mantenha suas criaturas felizes e suas plantas saudáveis, encontre variantes raras e descubra os segredos ancestrais que seu jardim guarda – uma semente de cada vez.",
+   "ra": 1
   },
   {
    "n": "The Gastarbeiters",
@@ -2812,7 +2313,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/the-gastarbeiters",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocpn8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14r0l.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14r0l.jpg",
+   "r": "The Gastarbeiters é um jogo cooperativo para 1 a 5 jogadores sobre construir quando o mundo inteiro está contra você. Construa uma casa em meio a explosões, ataques e tempestades violentas. Você vai conseguir concluir a construção e sobreviver?",
+   "ra": 1
   },
   {
    "n": "Please, Tell Me Why?",
@@ -2826,7 +2329,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/please-tell-me-why",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod86r.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc162ff.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc162ff.jpg",
+   "r": "Você mora sozinho. Ou é o que você pensa. Faça uma transmissão ao vivo. Explore seu apartamento. Converse com seus espectadores. Tudo parece normal... até que os pequenos detalhes deixam de fazer sentido. Um filme de terror psicológico em primeira pessoa sobre identidade, isolamento e o preço aterrorizante de encarar a verdade.",
+   "ra": 1
   },
   {
    "n": "Lanternfall",
@@ -2840,7 +2345,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/lanternfall--1",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfcv.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16slm.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16slm.jpg",
+   "r": "Escolha campeões gladiadores, coloque-os na arena e veja-os lutar. Lanternfall é um autobattler roguelite em estilo de história em quadrinhos: forje armas, jogue dados que reescrevem as regras da partida e reconstrua uma cidade em ruínas entre noites sangrentas na arena.",
+   "ra": 1
   },
   {
    "n": "Track Record: Music Career Tycoon",
@@ -2854,7 +2361,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/track-record-music-career-tycoon",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxq8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179du.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc179du.jpg",
+   "r": "Um magnata da carreira musical. Comece sem um tostão no seu quarto, crie batidas e componha sucessos que vão bombar no mundo todo. Negocie contratos com gravadoras, planeje lançamentos e enfrente 100 mil artistas simulados pela posição número 1. Esvazie estádios, construa um império e torne-se uma lenda, uma semana de cada vez.",
+   "ra": 1
   },
   {
    "n": "Shake",
@@ -2868,7 +2377,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/shake--2",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzqp.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1349j.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1349j.jpg",
+   "r": "\"Shake\" é um jogo de ação em que os jogadores controlam uma fatia de salmão e têm como objetivo chegar ao destino. O jogo apresenta movimentos baseados na física, em que o personagem rola com facilidade, exigindo que os jogadores controlem cuidadosamente os saltos, o equilíbrio e o posicionamento.",
+   "ra": 1
   },
   {
    "n": "Shrimperman",
@@ -3126,6 +2637,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17imu.jpg"
   },
   {
+   "n": "Spacel",
+   "s": "Alpacaman",
+   "d": "2026-12-24",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Tiro",
+   "h": 0,
+   "l": "https://www.igdb.com/games/spacel",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0sm.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17kcw.jpg"
+  },
+  {
    "n": "Cartomancy",
    "s": "",
    "d": "2026-12-25",
@@ -3180,6 +2705,20 @@
    "l": "https://www.igdb.com/games/makina",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbjx.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hs2.jpg"
+  },
+  {
+   "n": "A Lot of Snow",
+   "s": "",
+   "d": "2026-12-25",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/a-lot-of-snow",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0sj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17kci.jpg"
   },
   {
    "n": "Plobania 47/B",
@@ -3351,6 +2890,116 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ds0.jpg"
   },
   {
+   "n": "Tiara",
+   "s": "Musa Haydar",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/tiara",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaocp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczrp9.jpg"
+  },
+  {
+   "n": "Train Cargo: Nightshift",
+   "s": "",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/train-cargo-nightshift",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapqu.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczwhr.jpg"
+  },
+  {
+   "n": "Chess of the Hidden Gates",
+   "s": "AgentGameLab",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Estratégia",
+   "h": 0,
+   "l": "https://www.igdb.com/games/chess-of-the-hidden-gates",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockxh.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14gep.jpg"
+  },
+  {
+   "n": "Crystal Surge",
+   "s": "Orangemo",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/crystal-surge",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9mr.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16aou.jpg"
+  },
+  {
+   "n": "Border of Rain",
+   "s": "",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Visual Novel",
+   "h": 0,
+   "l": "https://www.igdb.com/games/border-of-rain",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi7.jpg"
+  },
+  {
+   "n": "Birds Hunting",
+   "s": "Buggy Code",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/birds-hunting",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtfp.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1700z.jpg"
+  },
+  {
+   "n": "Draw Race",
+   "s": "Softera Gaming",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Indie",
+   "h": 0,
+   "l": "https://www.igdb.com/games/draw-race",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codweb.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc174uh.jpg"
+  },
+  {
+   "n": "True Bad Happy End",
+   "s": "Bungeibu",
+   "d": "2026-12-30",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Visual Novel",
+   "h": 0,
+   "l": "https://www.igdb.com/games/true-bad-happy-end",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzxs.jpg"
+  },
+  {
    "n": "Aeterna Lucis",
    "s": "Aeternum Game Studios",
    "d": "2026-12-03",
@@ -3463,16 +3112,16 @@
    "l": "https://www.cheapshark.com/redirect?dealID=FSU%2FQCeRl9oHGssyhSon5TD8FnLNOvL86BLM6LpLN00%3D"
   },
   {
-   "n": "Graveyard Keeper",
+   "n": "- Demonic Mahjong",
    "st": "Epic Games Store",
    "o": 100,
    "a": 0.0,
-   "b": 19.99,
+   "b": 16.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=OLvl44w7DwFouwpDFiVL9Ge7K2Lsqak%2FMEGjpj7mU%2FQ%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=SJ2h0kQOCwBwAyqk32j9AIakcGEvXcIqBCAs1B%2F10fY%3D"
   },
   {
    "n": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
@@ -3533,6 +3182,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
+  },
+  {
+   "n": "Deus Ex: Human Revolution - Director's Cut",
+   "st": "WinGameStore",
+   "o": 90,
+   "a": 1.99,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D"
   },
   {
    "n": "Divinity: Original Sin - Enhanced Edition",
@@ -3631,6 +3292,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D"
   },
   {
+   "n": "Shadow Tactics: Blades of the Shogun",
+   "st": "WinGameStore",
+   "o": 90,
+   "a": 3.99,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
+  },
+  {
    "n": "Middle-earth: The Shadow Bundle",
    "st": "GOG",
    "o": 91,
@@ -3715,6 +3388,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=6JH39%2BF25qXoGgwnfIpkGnP%2F5rPm9%2FFrYeP933TjBkI%3D"
   },
   {
+   "n": "Atari 50: The Anniversary Celebration",
+   "st": "WinGameStore",
+   "o": 93,
+   "a": 2.99,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=W7k2a6ggjcftaRE9dyK1FRNqBUL27sD1HxuDBsPYhNI%3D"
+  },
+  {
    "n": "Shadow Tactics: Blades of the Shogun",
    "st": "GamersGate",
    "o": 90,
@@ -3749,6 +3434,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D"
+  },
+  {
+   "n": "The Making of Karateka",
+   "st": "WinGameStore",
+   "o": 83,
+   "a": 3.39,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=gqQTXIZc%2FVPxvwnhrGs%2BD5F4Tt2kHgXg7khrGi9rb4I%3D"
   },
   {
    "n": "BioShock",
@@ -4015,6 +3712,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D"
   },
   {
+   "n": "Riders Republic",
+   "st": "GreenManGaming",
+   "o": 91,
+   "a": 3.48,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
+  },
+  {
    "n": "This Way Madness Lies",
    "st": "Gamesplanet",
    "o": 87,
@@ -4075,6 +3784,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=Mp%2BYJYqB2mMdRDU5AOHlz6gnIrcTMsBjboqOFek0D0k%3D"
   },
   {
+   "n": "Ken Follett's The Pillars of the Earth",
+   "st": "WinGameStore",
+   "o": 90,
+   "a": 1.99,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=wTxo%2FbeNCbm7WtPrb1Ibxqy3ORPGJj5kFBTTLuVVKt4%3D"
+  },
+  {
    "n": "Afterimage",
    "st": "Gamesplanet",
    "o": 91,
@@ -4085,78 +3806,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=tNXWFbgnv8uJrhAGDp7vWXLLpTFF875VBSN2qkg75e8%3D"
-  },
-  {
-   "n": "Trine 4: The Nightmare Prince",
-   "st": "GamersGate",
-   "o": 90,
-   "a": 3.0,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=OEMCNotK8B2Be8GWxAPNnrCcnLb1ZNJg6KlJegympQI%3D"
-  },
-  {
-   "n": "Sid Meiers Civilization VI",
-   "st": "GameBillet",
-   "o": 92,
-   "a": 5.05,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D"
-  },
-  {
-   "n": "Prison Architect",
-   "st": "GameBillet",
-   "o": 92,
-   "a": 2.51,
-   "b": 29.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=8iT7YayV%2BVkYbIrHIbAQpdRhg0BzDjrIzwOZ3bZQ5wQ%3D"
-  },
-  {
-   "n": "Darkwood",
-   "st": "Gamesplanet",
-   "o": 90,
-   "a": 1.99,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=HxZ5BOXv0aS1v3EHV66bXBLFC6PA3FuaQKI94skFDXM%3D"
-  },
-  {
-   "n": "Sid Meiers Civilization VI",
-   "st": "IndieGala",
-   "o": 90,
-   "a": 5.99,
-   "b": 59.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=KmJ7PdJp5h1NytnnuNjMpdHV%2B7wRa18fIT6DTbKp994%3D"
-  },
-  {
-   "n": "Goodbye Deponia",
-   "st": "GamersGate",
-   "o": 90,
-   "a": 2.0,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=iee%2Fcc385N2nIIoRNTBbUWbRDTlwaBY5119eCM2HeuI%3D"
   }
  ]
 }
