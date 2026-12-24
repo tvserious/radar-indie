@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 06:46",
+ "atualizado": "24/12/2026 06:46",
  "jogos": [
   {
    "n": "Ontos",
@@ -1499,6 +1499,20 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc12kls.jpg"
   },
   {
+   "n": "A Date with Death 2: Remnants",
+   "s": "Two and a Half Studios",
+   "d": "2027-03",
+   "pr": "m",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 6,
+   "l": "https://www.igdb.com/games/a-date-with-death-2-remnants",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazp8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10rog.jpg"
+  },
+  {
    "n": "Vale's Echo",
    "s": "Hollow Beak Games",
    "d": "2027-03",
@@ -1873,20 +1887,6 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc120mh.jpg"
   },
   {
-   "n": "A Date with Death 2: Remnants",
-   "s": "Two and a Half Studios",
-   "d": "2027-03",
-   "pr": "m",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 5,
-   "l": "https://www.igdb.com/games/a-date-with-death-2-remnants",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazp8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10rog.jpg"
-  },
-  {
    "n": "Fourleaf Fields",
    "s": "BEHEMUTT",
    "d": "2027",
@@ -2211,6 +2211,22 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc168ij.jpg"
   },
   {
+   "n": "Afterzero: The Last Drive",
+   "s": "3DClouds",
+   "d": "2027",
+   "pr": "t",
+   "p": [
+    "PC",
+    "PS5",
+    "Xbox"
+   ],
+   "g": "Aventura",
+   "h": 4,
+   "l": "https://www.igdb.com/games/afterzero-the-last-drive",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5ia.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15w9d.jpg"
+  },
+  {
    "n": "Really Illegal Golf",
    "s": "",
    "d": "2027",
@@ -2256,145 +2272,6 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14wl7.jpg"
   },
   {
-   "n": "Godreaper",
-   "s": "Next Genium",
-   "d": "2027",
-   "pr": "t",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 4,
-   "l": "https://www.igdb.com/games/godreaper",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm4i.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15cih.jpg"
-  },
-  {
-   "n": "Shake",
-   "s": "Team Shake",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Plataforma",
-   "h": 0,
-   "l": "https://www.igdb.com/games/shake--2",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzqp.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc1349j.jpg",
-   "r": "\"Shake\" é um jogo de ação em que os jogadores controlam uma fatia de salmão e têm como objetivo chegar ao destino. O jogo apresenta movimentos baseados na física, em que o personagem rola com facilidade, exigindo que os jogadores controlem cuidadosamente os saltos, o equilíbrio e o posicionamento.",
-   "ra": 1
-  },
-  {
-   "n": "Pet That Dog",
-   "s": "NanoLizard",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Indie",
-   "h": 0,
-   "l": "https://www.igdb.com/games/pet-that-dog",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbci.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16h1s.jpg",
-   "r": "Acaricie e colecione mais de 50 raças de cães no nosso companheiro de desktop para vestir cachorrinhos! Cada toque ou clique é um carinho para o seu filhote! Se você acariciar seu cão o suficiente, ele pode desenterrar acessórios divertidos que você pode usar para vesti-lo!",
-   "ra": 1
-  },
-  {
-   "n": "Shrimperman",
-   "s": "",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Estratégia",
-   "h": 0,
-   "l": "https://www.igdb.com/games/shrimperman",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwum.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17710.jpg",
-   "r": "Infiltre-se como Shrimperman, um camarão detetive renegado, na mesa de cassino de um chefão do crime. Pegue fichas, transforme evidências em acusações, recrute informantes duvidosos e construa casos sólidos o suficiente para derrubar toda a operação neste jogo de construção de mecanismos roguelike no estilo noir.",
-   "ra": 1
-  },
-  {
-   "n": "Mugkeeper: Tidy Up the Grand Mug Hall!",
-   "s": "",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/mugkeeper-tidy-up-the-grand-mug-hall",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyci.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc178jb.jpg",
-   "r": "Mugkeeper: Tidy Up the Grand Mug Hall! é um jogo aconchegante de coleta e organização em primeira pessoa. Os jogadores exploram um grande salão de canecas, pegam as canecas espalhadas e as colocam de volta nas prateleiras para restaurar uma coleção de 6 mil canecas em 600 séries.",
-   "ra": 1
-  },
-  {
-   "n": "The Bone Dancer's Bane",
-   "s": "Choice of Games",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "RPG",
-   "h": 0,
-   "l": "https://www.igdb.com/games/the-bone-dancers-bane",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyyi.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17e6f.jpg",
-   "r": "Como o maior guerreiro do rei, você pode matar os mortos-vivos, mas não pode matar o inverno. Você consegue manter seu povo vivo por tempo suficiente para curar a praga? Um romance interativo de fantasia sombria em formato de texto com 1,3 milhão de palavras.",
-   "ra": 1
-  },
-  {
-   "n": "Ho Ho Oh No!",
-   "s": "",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/ho-ho-oh-no",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzwh.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17hnk.jpg",
-   "r": "O Papai Noel está doente na cama e um milhão de crianças ainda estão esperando seus presentes. Assuma o controle da oficina dele, sozinho ou com até três amigos: construa brinquedos à mão, embrulhe-os, carregue os trenós e transforme uma bancada rangente em uma fábrica de Natal brilhante, cheia de esteiras e elfos atarefados.",
-   "ra": 1
-  },
-  {
-   "n": "Delo №17",
-   "s": "Zaver Games",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/delo-17",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe08k.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17ii6.jpg",
-   "r": "Delo №17 é um simulador de arquivamento para um jogador ambientado em um bunker soviético secreto em 1961. Você interpreta um arquivista transferido para um repositório especial nas profundezas subterrâneas: carimbe os arquivos de processos recebidos, arquive-os por departamento, estante e prateleira e atenda o telefone vermelho quando a sala de leitura precisar de um processo.",
-   "ra": 1
-  },
-  {
-   "n": "Bergbau",
-   "s": "",
-   "d": "2026-12-23",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Simulação",
-   "h": 0,
-   "l": "https://www.igdb.com/games/bergbau",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe18h.jpg"
-  },
-  {
    "n": "Little Re-collector",
    "s": "Unico",
    "d": "2026-12-24",
@@ -2407,7 +2284,23 @@
    "h": 0,
    "l": "https://www.igdb.com/games/little-re-collector",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaju8.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz9jo.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scz9jo.jpg",
+   "r": "Junte-se a Annie e Tristan, o Recolhedor, na torre em colapso \"Worseth\" para recuperar tesouros. Você vai continuar explorando ou vai fugir? Faça as melhores escolhas se quiser trazer mais tesouros!",
+   "ra": 1
+  },
+  {
+   "n": "The Mortal",
+   "s": "",
+   "d": "2026-12-24",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Puzzle",
+   "h": 0,
+   "l": "https://www.igdb.com/games/the-mortal",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapo5.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sczxki.jpg"
   },
   {
    "n": "Loopr",
@@ -2421,7 +2314,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/loopr",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coborg.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc125lg.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc125lg.jpg",
+   "r": "Um jogo de plataforma de quebra-cabeça de ritmo acelerado em que você deve passar por variações do mesmo nível para vencer! Colete artefatos para tornar o que antes era impossível realmente possível.",
+   "ra": 1
   },
   {
    "n": "Dendron 64",
@@ -2451,7 +2346,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/bros-of-bench",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc606.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13lou.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc13lou.jpg",
+   "r": "Bros of Bench é um jogo de plataforma cooperativo caótico em que dois jogadores formam um haltere conectado por uma barra ajustável. Alterne entre levantar um ao outro e voar com jetpacks enquanto domina a coordenação, a física e o tempo.",
+   "ra": 1
   },
   {
    "n": "No Return Address",
@@ -2465,7 +2362,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/no-return-address",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm7l.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14jnu.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14jnu.jpg",
+   "r": "Turno da noite em um centro de distribuição. Pacotes comuns seguem em frente, os estranhos são rejeitados. Só não cometa um erro quando as caixas começarem a conter coisas que nunca deveriam estar lá.",
+   "ra": 1
   },
   {
    "n": "Love D3ath Love",
@@ -2479,21 +2378,25 @@
    "h": 0,
    "l": "https://www.igdb.com/games/love-d3ath-love",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmd4.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14ma5.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc14ma5.jpg",
+   "r": "Em 2222, sua IA envia secretamente mais de 3 mil candidaturas de emprego para o mundo todo sem que você saiba. Logo depois, três mulheres poderosas aparecem, cada uma insistindo que você pertence a ela. Você é jogado em uma crise crescente, com as ambições delas colidindo sem parar. O que elas realmente querem de você?",
+   "ra": 1
   },
   {
-   "n": "Gnom",
-   "s": "Studio52",
+   "n": "Sponge Bridges",
+   "s": "Alun Games",
    "d": "2026-12-24",
    "pr": "d",
    "p": [
     "PC"
    ],
-   "g": "Estratégia",
+   "g": "RPG",
    "h": 0,
-   "l": "https://www.igdb.com/games/gnom--1",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6ew.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15y5r.jpg"
+   "l": "https://www.igdb.com/games/sponge-bridges",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5ij.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15v8q.jpg",
+   "r": "G-City caiu. Os sobreviventes estão escondidos em diversos cantos da cidade, e alimentos e suprimentos do dia a dia estão escassos. Você ganha a vida entregando cargas para outras pessoas e, ao longo do caminho, tenta descobrir o que aconteceu aqui. Por enquanto... apenas entregue a carga. E tente não morrer de fome no caminho.",
+   "ra": 1
   },
   {
    "n": "Rose Guns Days: Season 3",
@@ -2536,6 +2439,20 @@
    "l": "https://www.igdb.com/games/bus-fever-party-the-original",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codt5t.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16zlr.jpg"
+  },
+  {
+   "n": "Rollout Rally",
+   "s": "Paxgamestudio",
+   "d": "2026-12-24",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Corrida",
+   "h": 0,
+   "l": "https://www.igdb.com/games/rollout-rally",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwob.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc176kz.jpg"
   },
   {
    "n": "Mountain Mover",
@@ -2718,6 +2635,20 @@
    "l": "https://www.igdb.com/games/bound-by-fate-cursed-soulmates",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhru.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16kyu.jpg"
+  },
+  {
+   "n": "Do the Dishes: Tidy Up the Restaurant",
+   "s": "Mobmonks",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/do-the-dishes-tidy-up-the-restaurant",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyqj.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17dbt.jpg"
   },
   {
    "n": "Eudia of the Sky City",
@@ -4075,22 +4006,6 @@
    "l": "https://www.igdb.com/games/spaceman-memories",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc17s.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scuqk7.jpg"
-  },
-  {
-   "n": "Haruka: Beyond the Stars",
-   "s": "Atelier Mimina",
-   "d": "2026",
-   "pr": "t",
-   "p": [
-    "PC",
-    "PS5",
-    "Switch"
-   ],
-   "g": "RPG",
-   "h": 3,
-   "l": "https://www.igdb.com/games/haruka-beyond-the-stars",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jsr.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scmpoa.jpg"
   },
   {
    "n": "Dead Detective: Zombie Conspiracy",
@@ -6466,6 +6381,90 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvura.jpg"
   },
   {
+   "n": "Striker!",
+   "s": "",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "Esporte",
+   "h": 0,
+   "l": "https://www.igdb.com/games/striker--3",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lk8.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvzzt.jpg"
+  },
+  {
+   "n": "Nephelia: Through the Clouds",
+   "s": "Dieselduck",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/nephelia-through-the-clouds",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyc9.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvvij.jpg"
+  },
+  {
+   "n": "Cereal Reaper",
+   "s": "Team Tehdas",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/cereal-reaper",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kzw.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvvzd.jpg"
+  },
+  {
+   "n": "Immortal Boy",
+   "s": "IcarusDev",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "RPG",
+   "h": 0,
+   "l": "https://www.igdb.com/games/immortal-boy",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lhc.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scvzq6.jpg"
+  },
+  {
+   "n": "Hydraulic Slam",
+   "s": "",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "Simulação",
+   "h": 0,
+   "l": "https://www.igdb.com/games/hydraulic-slam",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1wo.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scw1nz.jpg"
+  },
+  {
+   "n": "Galago",
+   "s": "Ruben Cruy",
+   "d": "2026",
+   "pr": "t",
+   "p": [
+    "PC"
+   ],
+   "g": "Plataforma",
+   "h": 0,
+   "l": "https://www.igdb.com/games/galago",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa02r.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scxl6c.jpg"
+  },
+  {
    "n": "Aeterna Lucis",
    "s": "Aeternum Game Studios",
    "d": "2026-12-03",
@@ -6554,18 +6553,6 @@
  ],
  "promos": [
   {
-   "n": "Waltz and Jam",
-   "st": "Steam",
-   "o": 44,
-   "a": 24.1,
-   "b": 42.98,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D"
-  },
-  {
    "n": "F.I.S.H.",
    "st": "Epic Games Store",
    "o": 90,
@@ -6650,16 +6637,28 @@
    "l": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D"
   },
   {
-   "n": "Dungeon Clawler",
+   "n": "Fortune Seller",
    "st": "Epic Games Store",
    "o": 100,
    "a": 0.0,
-   "b": 14.99,
+   "b": 6.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=xWytuU7V0Dci0n62Fmme46pqcv7NCHkCqsl6fi4iAtk%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=h431UOKCN2yyjeAtPqvMPMNOKjmHSXiQsp9PE%2BtEr9Q%3D"
+  },
+  {
+   "n": "Shadow Tactics: Blades of the Shogun",
+   "st": "WinGameStore",
+   "o": 94,
+   "a": 2.49,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
   },
   {
    "n": "Disco Elysium - The Final Cut",
@@ -6770,6 +6769,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D"
   },
   {
+   "n": "Tainted Grail: Conquest",
+   "st": "GOG",
+   "o": 90,
+   "a": 1.99,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=23OA%2FiOkqSznAgI1oEl7RwgC7TARR4rRevxiXJ2Zpi8%3D"
+  },
+  {
    "n": "Aces and Adventures",
    "st": "GameBillet",
    "o": 90,
@@ -6792,18 +6803,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D"
-  },
-  {
-   "n": "Shadow Tactics: Blades of the Shogun",
-   "st": "WinGameStore",
-   "o": 90,
-   "a": 3.99,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D"
   },
   {
    "n": "Middle-earth: The Shadow Bundle",
@@ -6842,16 +6841,16 @@
    "l": "https://www.cheapshark.com/redirect?dealID=DAqawAUoAimmqjxuB3tpxGN8HUiRSWZpfJbql%2BoxTTk%3D"
   },
   {
-   "n": "Rhell: Warped Worlds and Troubled Times",
-   "st": "Steam",
-   "o": 79,
-   "a": 7.36,
-   "b": 34.98,
+   "n": "Fell Seal: Arbiter's Mark",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 3.0,
+   "b": 29.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=9aBYPCujOsCvkIr24wiBamiczpBcyAAKbN5%2BrJQy814%3D"
   },
   {
    "n": "Alan Wake",
@@ -6864,6 +6863,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D"
+  },
+  {
+   "n": "Rhell: Warped Worlds and Troubled Times",
+   "st": "Steam",
+   "o": 79,
+   "a": 7.36,
+   "b": 34.98,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D"
   },
   {
    "n": "BioShock",
@@ -7142,6 +7153,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=bOovlEqZw7JZlr3Hjeu%2FrTBEDOefbwqruM6yDEY0bOI%3D"
   },
   {
+   "n": "Men of War: Assault Squad",
+   "st": "GamersGate",
+   "o": 90,
+   "a": 1.0,
+   "b": 9.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=no6qmtr6ail2a4PgVM84CE6JVd7aQQf41jZwtQs1kHE%3D"
+  },
+  {
    "n": "Portal 2",
    "st": "Steam",
    "o": 80,
@@ -7248,30 +7271,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=%2FgNU7XVq4DEanFxQxG8ibD2kJl9EHuEY%2Bw%2FQHcgRYfc%3D"
-  },
-  {
-   "n": "Alan Wake",
-   "st": "GameBillet",
-   "o": 92,
-   "a": 1.2,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=1Lglhss2idRNmdqu1kRqJddplRkQD4j%2BKFLv%2BefD8YU%3D"
-  },
-  {
-   "n": "Impulsion",
-   "st": "Gamesplanet",
-   "o": 91,
-   "a": 1.13,
-   "b": 12.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=2oyvj72TWf3AQeCpl9Jan%2FCTOprrVn8Tau%2FgavIFaGc%3D"
   }
  ]
 }
