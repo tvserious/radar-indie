@@ -1,5 +1,5 @@
 {
- "atualizado": "25/12/2026 06:43",
+ "atualizado": "26/12/2026 06:30",
  "jogos": [
   {
    "n": "Ontos",
@@ -2269,115 +2269,99 @@
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15ash.jpg"
   },
   {
-   "n": "Cartomancy",
-   "s": "",
-   "d": "2026-12-25",
+   "n": "Stonestack: Skysplit",
+   "s": "Wang Peng",
+   "d": "2026-12-26",
    "pr": "d",
    "p": [
     "PC"
    ],
    "g": "RPG",
    "h": 0,
-   "l": "https://www.igdb.com/games/cartomancy",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3nf.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc10yr7.jpg",
-   "r": "Experiência no estilo JRPG com toques de formação de equipes e estratégia. Desvende um mistério metafísico a partir de uma herança improvável. Decifre o código e enfrente os poderes que podem existir.",
+   "l": "https://www.igdb.com/games/stonestack-skysplit",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe278.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qec.jpg",
+   "r": "Stonestack: Skysplit é uma aventura de sobrevivência para um jogador na qual os jogadores acordam em um corpo mecânico selado sob uma câmara de pedra. Durante o dia, eles coletam recursos e fabricam equipamentos para ficarem mais fortes e, à noite, retornam para defender seu caixão.",
    "ra": 1
   },
   {
-   "n": "Asteroid Patrol",
-   "s": "",
-   "d": "2026-12-25",
+   "n": "Splitbeat",
+   "s": "Studio King",
+   "d": "2026-12-26",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Plataforma",
+   "h": 0,
+   "l": "https://www.igdb.com/games/splitbeat",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe279.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qei.jpg",
+   "r": "Splitbeat é um jogo de plataforma de precisão 2D para um jogador no qual os jogadores correm, pulam, correm e deslizam por desafios criados para testar seus limites. O nível se transforma em tempo real à medida que os jogadores aceleram o coração, e as provas podem ser repetidas para obter pontuações mais altas e tempos mais rápidos.",
+   "ra": 1
+  },
+  {
+   "n": "Bubba Peg Survivors",
+   "s": "Big Bubba Productions",
+   "d": "2026-12-26",
    "pr": "d",
    "p": [
     "PC"
    ],
    "g": "Indie",
    "h": 0,
-   "l": "https://www.igdb.com/games/asteroid-patrol",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobk0q.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc122l7.jpg",
-   "r": "Pá pá! Atire em asteroides que caem do céu, desvie dos ataques de insetos voadores e lute contra monstros gigantescos e estranhos! Ganhe experiência, suba de nível, escolha uma vantagem e depois repita o processo. História? Ninguém se importa. Se você está procurando um jogo difícil e desafiador, não vá embora sem jogar este.",
+   "l": "https://www.igdb.com/games/bubba-peg-survivors",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe27k.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qf5.jpg",
+   "r": "Bubba Peg Survivors é um roguelite cooperativo online de sobreviventes com um toque de pinball para até quatro jogadores, que pode ser jogado sozinho ou com amigos. As armas atacam automaticamente enquanto os jogadores se esquivam dos inimigos, sobem de nível, abrem baús e criam equipamentos mais poderosos.",
    "ra": 1
   },
   {
-   "n": "Null",
-   "s": "",
-   "d": "2026-12-25",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Puzzle",
-   "h": 1,
-   "l": "https://www.igdb.com/games/null--3",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc1or.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc139o5.jpg",
-   "r": "NULL é um jogo de terror psicológico em primeira pessoa sobre luto, obsessão e o que acontece quando o amor se recusa a aceitar um fim. Você explora um bairro que deixou de se comportar como tal.",
-   "ra": 1
-  },
-  {
-   "n": "Wishknot",
-   "s": "Guck",
-   "d": "2026-12-25",
+   "n": "Space Beans: Crystal Calamity",
+   "s": "Cheecrma",
+   "d": "2026-12-26",
    "pr": "d",
    "p": [
     "PC"
    ],
    "g": "Plataforma",
    "h": 0,
-   "l": "https://www.igdb.com/games/wishknot",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5ju.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc15vcj.jpg",
-   "r": "Você caiu em um poço dos desejos sem fim, com nada além de uma corda e muito impulso. Balance-se, prenda e esmague para sobreviver neste difícil jogo de plataforma baseado na física, com fases roguelite e segredos pelos quais vale a pena se apaixonar.",
+   "l": "https://www.igdb.com/games/space-beans-crystal-calamity",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe27j.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qew.jpg",
+   "r": "Um roguelike em pixel com rolagem lateral, no qual uma equipe de pequenos grãos verdes corre, atira e entra e sai de um robô que se move por cinco planetas. Combine armas, ganhe cristais planetários para obter novas habilidades e jogue sozinho ou em modo cooperativo para dois jogadores — em um único PC ou por meio do Remote Play Together.",
    "ra": 1
   },
   {
-   "n": "Makina",
-   "s": "",
-   "d": "2026-12-25",
-   "pr": "d",
-   "p": [
-    "PC"
-   ],
-   "g": "Plataforma",
-   "h": 0,
-   "l": "https://www.igdb.com/games/makina",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbjx.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16hs2.jpg",
-   "r": "Em um mundo onde a emoção é energia, um piloto vingativo entra em uma Makina perigosa, movida pelo desejo, e desce até a cidade viciada em emoções. Desafie os governantes perversos — um cientista, um arquiteto, um ídolo do K-pop e um diretor — para acabar com o grande plano deles. Uma aventura híbrida de ação com mechas e furtividade: Makina.",
-   "ra": 1
-  },
-  {
-   "n": "The Hero's Legacy",
-   "s": "CraftingBenchGames",
-   "d": "2026-12-25",
+   "n": "The Pyroxene Ages",
+   "s": "Akeo Games",
+   "d": "2026-12-26",
    "pr": "d",
    "p": [
     "PC"
    ],
    "g": "RPG",
    "h": 0,
-   "l": "https://www.igdb.com/games/the-heros-legacy",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddza.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16ssi.jpg",
-   "r": "Um ARPG em pixel que mistura o cooperativo bullet-hell de Realm of the Mad God com os loots e builds de Path of Exile e Diablo. Jogue sozinho, online, em LAN ou em modo cooperativo de tela dividida para 4 jogadores. Jogue no modo Softcore ou Hardcore.",
+   "l": "https://www.igdb.com/games/the-pyroxene-ages",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe27s.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qfo.jpg",
+   "r": "The Pyroxene Ages é um jogo de RPG roguelite para um jogador, com visão de cima para baixo e baseado em itens. Os jogadores constroem uma cidade, fabricam armas e as equipam com gemas e, em seguida, se aventuram por mapas que eles mesmos constroem. Entre as partidas, eles podem pescar, cultivar, criar animais e desbloquear novos edifícios e recursos da cidade.",
    "ra": 1
   },
   {
-   "n": "A Lot of Snow",
-   "s": "",
-   "d": "2026-12-25",
+   "n": "Montamon",
+   "s": "Chintara Tamaki",
+   "d": "2026-12-26",
    "pr": "d",
    "p": [
     "PC"
    ],
-   "g": "Simulação",
+   "g": "Estratégia",
    "h": 0,
-   "l": "https://www.igdb.com/games/a-lot-of-snow",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1yr.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17kci.jpg",
-   "r": "Um jogo incremental aconchegante sobre limpar a neve de um estacionamento.",
+   "l": "https://www.igdb.com/games/montamon",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe27t.jpg",
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17qfw.jpg",
+   "r": "Montamon é um jogo de monstros em pixel art retrô para um jogador, no qual os jogadores invocam monstros únicos a partir de IDs de contas do X, sendo que a mesma ID sempre produz o mesmo monstro.",
    "ra": 1
   },
   {
@@ -2408,7 +2392,9 @@
    "h": 0,
    "l": "https://www.igdb.com/games/bound-by-fate-cursed-soulmates",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhru.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16kyu.jpg"
+   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc16kyu.jpg",
+   "r": "Quebre o ciclo e encontre um novo amor, ou abrace sua bela (mas assustadora) alma gêmea Yandere nesta visual novel de romance de terror.",
+   "ra": 1
   },
   {
    "n": "Do the Dishes: Tidy Up the Restaurant",
@@ -2465,6 +2451,19 @@
    "l": "https://www.igdb.com/games/mutant-farm",
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ar.jpg",
    "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc17n67.jpg"
+  },
+  {
+   "n": "Suno Memo: Snowmelt Memory",
+   "s": "Tanabata Planet",
+   "d": "2026-12-28",
+   "pr": "d",
+   "p": [
+    "PC"
+   ],
+   "g": "Visual Novel",
+   "h": 0,
+   "l": "https://www.igdb.com/games/suno-memo-snowmelt-memory",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe22k.jpg"
   },
   {
    "n": "Delivery Survivors",
@@ -2704,18 +2703,17 @@
    "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzxs.jpg"
   },
   {
-   "n": "LSD: Revamped",
-   "s": "Figglewatts",
-   "d": "2026",
-   "pr": "t",
+   "n": "Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun",
+   "s": "",
+   "d": "2026-12-30",
+   "pr": "d",
    "p": [
     "PC"
    ],
-   "g": "Simulação",
+   "g": "Visual Novel",
    "h": 0,
-   "l": "https://www.igdb.com/games/lsd-revamped",
-   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3rlq.jpg",
-   "b": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sccwld.jpg"
+   "l": "https://www.igdb.com/games/hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun",
+   "c": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe22j.jpg"
   },
   {
    "n": "Port Valley",
@@ -6551,18 +6549,6 @@
  ],
  "promos": [
   {
-   "n": "Sea of Stars: Sunset Edition",
-   "st": "Epic Games Store",
-   "o": 100,
-   "a": 0.0,
-   "b": 34.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=SBHNYrVuxTxahGqelM6hW%2BNsuj1WJbY5BlBRT5SqBrw%3D"
-  },
-  {
    "n": "F.I.S.H.",
    "st": "Epic Games Store",
    "o": 90,
@@ -6623,6 +6609,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=5u2%2Brrz%2BTcuDR9HAefNkfN%2BJsj6LIP8YpMQLuI%2F%2B16o%3D"
   },
   {
+   "n": "Aces and Adventures",
+   "st": "GameBillet",
+   "o": 93,
+   "a": 1.44,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D"
+  },
+  {
    "n": "Disco Elysium - The Final Cut",
    "st": "Steam",
    "o": 90,
@@ -6635,18 +6633,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D"
   },
   {
-   "n": "Aces and Adventures",
-   "st": "GameBillet",
-   "o": 93,
-   "a": 1.42,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D"
-  },
-  {
    "n": "Deus Ex: Human Revolution - Director's Cut",
    "st": "WinGameStore",
    "o": 90,
@@ -6657,6 +6643,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D"
+  },
+  {
+   "n": "GUILTY GEAR Xrd -SIGN-",
+   "st": "GameBillet",
+   "o": 91,
+   "a": 2.69,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=Quc7hLS1e%2B0Zwsz0lx2e0ovkBhkBX2mzTJAdO%2FA271k%3D"
   },
   {
    "n": "Shadow Tactics: Blades of the Shogun",
@@ -6683,6 +6681,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=aymbLiXk9HqRzVGZS%2B2cilmOHdlPAnRyWpf6%2FrdJM%2Bg%3D"
   },
   {
+   "n": "RoboCop: Rogue City",
+   "st": "GreenManGaming",
+   "o": 93,
+   "a": 2.92,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=4WxA2jrKKV5Kpbb0dLgNu3QexvPVti65yLZJT1FF%2F0M%3D"
+  },
+  {
    "n": "Divinity: Original Sin - Enhanced Edition",
    "st": "Steam",
    "o": 90,
@@ -6695,16 +6705,16 @@
    "l": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D"
   },
   {
-   "n": "The Holy Gosh Darn",
-   "st": "GameBillet",
-   "o": 86,
-   "a": 2.88,
-   "b": 19.99,
+   "n": "Riders Republic",
+   "st": "GreenManGaming",
+   "o": 91,
+   "a": 3.48,
+   "b": 39.99,
    "p": [
     "PC"
    ],
    "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=pAfqTQTgW4JQm9pqTpHAKz1rBq2EEX15RRdPEOdaDt0%3D"
+   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
   },
   {
    "n": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
@@ -6719,6 +6729,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=EwCkD13oSTlPTicxREj1s1xj9pDUnrwE%2FBQqB03M4pw%3D"
   },
   {
+   "n": "Call of Juarez: Gunslinger",
+   "st": "GameBillet",
+   "o": 91,
+   "a": 1.29,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=9ZSgNa5eUmq9MiEp9i97g%2F4UqaJs6FmJykO8ksOhuc0%3D"
+  },
+  {
    "n": "Deus Ex: Human Revolution - Director's Cut",
    "st": "IndieGala",
    "o": 90,
@@ -6729,18 +6751,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=xy%2FYGF6%2B2Wg2FQYy29UgPvqj1%2FMm%2BzSNfLp%2FKfeykE0%3D"
-  },
-  {
-   "n": "Riders Republic",
-   "st": "GreenManGaming",
-   "o": 91,
-   "a": 3.48,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D"
   },
   {
    "n": "BioShock",
@@ -6791,6 +6801,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=%2B1lYrWi6PnDHiT1JAiTAvEuPgYhT0LA%2FEYnm2EAoOkQ%3D"
   },
   {
+   "n": "Huntdown",
+   "st": "GameBillet",
+   "o": 83,
+   "a": 3.46,
+   "b": 19.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=%2FmCHi8ICxFcivFhfNr31cHeW%2Fd9oBI94tSF3jV%2FqNPo%3D"
+  },
+  {
    "n": "Half-Life",
    "st": "Steam",
    "o": 80,
@@ -6813,6 +6835,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D"
+  },
+  {
+   "n": "Chef Life: A Restaurant Simulator",
+   "st": "GameBillet",
+   "o": 91,
+   "a": 2.69,
+   "b": 29.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=BUCMbfPch8I5iNnZP6xC9gs0epjOym%2B0LtacgIqYcWc%3D"
   },
   {
    "n": "Tainted Grail: Conquest",
@@ -6849,18 +6883,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=tZtWDm4EV8cRgKxuSlCxLJ3cIGJp2rdidQQA0CozlOE%3D"
-  },
-  {
-   "n": "Call of Juarez: Gunslinger",
-   "st": "GameBillet",
-   "o": 90,
-   "a": 1.5,
-   "b": 14.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=9ZSgNa5eUmq9MiEp9i97g%2F4UqaJs6FmJykO8ksOhuc0%3D"
   },
   {
    "n": "Fell Seal: Arbiter's Mark",
@@ -6911,18 +6933,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D"
   },
   {
-   "n": "Rhell: Warped Worlds and Troubled Times",
-   "st": "Steam",
-   "o": 79,
-   "a": 7.36,
-   "b": 34.98,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D"
-  },
-  {
    "n": "BioShock",
    "st": "IndieGala",
    "o": 80,
@@ -6933,6 +6943,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=skI63%2BeyPLLEkSKijXOMlOPOB%2FbImS7TMzSRfvfG%2BU8%3D"
+  },
+  {
+   "n": "Rhell: Warped Worlds and Troubled Times",
+   "st": "Steam",
+   "o": 79,
+   "a": 7.36,
+   "b": 34.98,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D"
   },
   {
    "n": "Deus Ex: Human Revolution - Director's Cut",
@@ -7067,6 +7089,18 @@
    "l": "https://www.cheapshark.com/redirect?dealID=PVRg%2FyHCMCE6vB37NrqoNsATrSJsc6bxNRAgzv8W72E%3D"
   },
   {
+   "n": "KeyWe",
+   "st": "GameBillet",
+   "o": 89,
+   "a": 2.72,
+   "b": 24.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=kyVxfqhsSxJmE%2FDXUs%2FYyZkcnUMQU61ot866ADr%2Bra8%3D"
+  },
+  {
    "n": "King's Bounty: Armored Princess",
    "st": "WinGameStore",
    "o": 89,
@@ -7089,6 +7123,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D"
+  },
+  {
+   "n": "Mafia : Definitive Edition",
+   "st": "GameBillet",
+   "o": 87,
+   "a": 5.18,
+   "b": 39.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=F1EYZPEVLcQst29kA0N4jV22Sg%2BVT6gmQybBxhK74Qk%3D"
   },
   {
    "n": "Shadow Tactics: Blades of the Shogun",
@@ -7137,6 +7183,18 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=Y4Ig3TxogTnj2Ny%2F18X5TjWcKlzA3%2FPBuquowYHoMtI%3D"
+  },
+  {
+   "n": "Hue",
+   "st": "GameBillet",
+   "o": 84,
+   "a": 2.38,
+   "b": 14.99,
+   "p": [
+    "PC"
+   ],
+   "g": "",
+   "l": "https://www.cheapshark.com/redirect?dealID=QiwJ0zmYpkOH31D4dNTU2jD%2BroHc73XoFBqSIWX9ihI%3D"
   },
   {
    "n": "Evil Genius",
@@ -7199,18 +7257,6 @@
    "l": "https://www.cheapshark.com/redirect?dealID=f7KQ%2BTIaltO%2F0V6EkxudAzwfbw5dzJ7nrPXmW2cc5JM%3D"
   },
   {
-   "n": "BioShock 2",
-   "st": "GameBillet",
-   "o": 92,
-   "a": 1.65,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=7BKG%2FE%2B1t%2FO%2FPO6pw0wAqXmrrYtrWAODL0urj14WMdM%3D"
-  },
-  {
    "n": "Fell Seal: Arbiter's Mark",
    "st": "Gamesplanet",
    "o": 91,
@@ -7221,54 +7267,6 @@
    ],
    "g": "",
    "l": "https://www.cheapshark.com/redirect?dealID=7jUzn8%2F%2FZmyBp%2FmBiVNqshOwuD8sgElv0jD5rhZhCpU%3D"
-  },
-  {
-   "n": "Disco Elysium - The Final Cut",
-   "st": "IndieGala",
-   "o": 80,
-   "a": 8.18,
-   "b": 39.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D"
-  },
-  {
-   "n": "Remnant II",
-   "st": "WinGameStore",
-   "o": 92,
-   "a": 4.19,
-   "b": 49.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=bOovlEqZw7JZlr3Hjeu%2FrTBEDOefbwqruM6yDEY0bOI%3D"
-  },
-  {
-   "n": "Men of War: Assault Squad",
-   "st": "GamersGate",
-   "o": 90,
-   "a": 1.0,
-   "b": 9.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=no6qmtr6ail2a4PgVM84CE6JVd7aQQf41jZwtQs1kHE%3D"
-  },
-  {
-   "n": "Battlezone 98 Redux",
-   "st": "GamersGate",
-   "o": 90,
-   "a": 2.0,
-   "b": 19.99,
-   "p": [
-    "PC"
-   ],
-   "g": "",
-   "l": "https://www.cheapshark.com/redirect?dealID=j9%2Fci4HAo8v0h271bMjMin9SXMqTGoJm%2BuV5Pr%2FKMa8%3D"
   }
  ]
 }
